@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-30T14:36:13.668Z",
+  "generatedAt": "2026-11-30T15:21:37.537Z",
   "asOf": "2026-11-30",
   "updatedAt": "2026/11/30 11:41:03",
   "matched": 1,
@@ -284,9 +284,9 @@
     "invalidConditions": [],
     "thesis": {
       "conclusion": "市場判定: 下降トレンド。市場スタイル: TOPIX・バリュー優位。資金循環と過熱を確認します。",
-      "riskPosture": "慎重",
-      "validation": "更新待ち",
-      "invalidation": "更新待ち"
+      "riskPosture": "過熱・イベント負荷を踏まえ、新規は小さく、現金余力と損切り条件を優先",
+      "validation": "普通配当、権利日、EPS・FCF、業種相対強度・売買高、月足・週足・日足を確認。成立条件: 内需・ディフェンシブ・資源・非鉄・素材・電気機器・機械の出来高増加、25日線回復、信用需給改善、個別候補の発動条件確認。",
+      "invalidation": "特別配当依存、減配リスク、信用悪化、反転の失敗。不成立条件: AI・半導体・データセンター は過熱・高値追いを警戒 / 高ボラ業種が5件あり、指数上昇でも急反転を警戒 / 見送りテーマ: IP・内需・インバウンド、化学・ヘルスケア / 内需・ディフェンシブ"
     },
     "themes": {
       "active": [
@@ -388,17 +388,78 @@
         "top": []
       },
       "stocks": {
-        "buyCandidates": [],
-        "watchCandidates": []
+        "buyCandidates": [
+          {
+            "code": "8697",
+            "name": "日本取引所グループ",
+            "judgment": "更新待ち",
+            "stage": "更新待ち",
+            "score": null,
+            "buyCondition": "更新待ち"
+          }
+        ],
+        "watchCandidates": [
+          {
+            "code": "8308",
+            "name": "りそなホールディングス",
+            "judgment": "更新待ち",
+            "stage": "更新待ち",
+            "score": null,
+            "buyCondition": "更新待ち"
+          },
+          {
+            "code": "8411",
+            "name": "みずほフィナンシャルグループ",
+            "judgment": "更新待ち",
+            "stage": "更新待ち",
+            "score": null,
+            "buyCondition": "更新待ち"
+          },
+          {
+            "code": "8725",
+            "name": "ＭＳ＆ＡＤインシュアランスグループホールディングス",
+            "judgment": "更新待ち",
+            "stage": "更新待ち",
+            "score": null,
+            "buyCondition": "更新待ち"
+          }
+        ]
       },
       "thesis": {
         "headline": "更新待ち",
-        "validation": "更新待ち",
-        "invalidation": "更新待ち",
-        "weeklyUse": "更新待ち"
+        "validation": "成立条件: 内需・ディフェンシブ・資源・非鉄・素材・電気機器・機械の出来高増加、25日線回復、信用需給改善、個別候補の発動条件確認。",
+        "invalidation": "不成立条件: AI・半導体・データセンター は過熱・高値追いを警戒 / 高ボラ業種が5件あり、指数上昇でも急反転を警戒 / 見送りテーマ: IP・内需・インバウンド、化学・ヘルスケア / 内需・ディフェンシブ",
+        "weeklyUse": "週次では「現在人気」ではなく「次に資金が向かう可能性」を仮説化し、月曜以降に出来高・価格・需給で検証する。"
       }
     },
-    "mondayChecklist": [],
+    "mondayChecklist": [
+      {
+        "time": "寄り付き前",
+        "checks": [
+          "CME日経先物、NASDAQ、SOX、VIX、USD/JPY、原油の方向と取得日時を確認。"
+        ]
+      },
+      {
+        "time": "寄り後30分",
+        "checks": [
+          "持続可能な配当と業種循環の主役株が寄り付き水準を維持し、出来高を伴っているか確認。",
+          "指数だけ高いのか、TOPIX・業種・関連銘柄へ上昇が広がるのかを確認。"
+        ]
+      },
+      {
+        "time": "前場引け前",
+        "checks": [
+          "高値更新失敗、上ヒゲ、出来高を伴う陰線、5日線割れの有無を確認。"
+        ]
+      },
+      {
+        "time": "後場",
+        "checks": [
+          "支持線、25日線、信用需給、決算・政策イベントを再確認して、持ち越しリスクを整理。",
+          "テーマの広がりがない場合は、主役株の高値追いではなく次の監視テーマへ戻す。"
+        ]
+      }
+    ],
     "scenarios": [
       {
         "name": "継続上昇: 主役テーマが地合いをけん引",
@@ -419,7 +480,74 @@
         "avoid": "条件が揃うまで判断を保留"
       }
     ],
-    "external": {}
+    "external": {
+      "cme": {
+        "value": 58970,
+        "status": "取得済み",
+        "direction": "上昇",
+        "asOf": "2026-11-27"
+      },
+      "fx": {
+        "usdJpy": {
+          "value": 159.515,
+          "status": "取得済み",
+          "direction": "円安",
+          "asOf": "2026-11-28"
+        },
+        "eurJpy": {
+          "value": 174.4,
+          "status": "取得済み",
+          "direction": "円高",
+          "asOf": "2026-11-28"
+        }
+      },
+      "usMarket": {
+        "nasdaq": {
+          "value": 24129.5,
+          "status": "取得済み",
+          "direction": "上昇",
+          "asOf": "2026-11-27"
+        },
+        "sox": {
+          "value": 9186.71,
+          "status": "取得済み",
+          "direction": "上昇",
+          "asOf": "2026-11-27"
+        },
+        "sp500": {
+          "value": 7297.49,
+          "status": "取得済み",
+          "direction": "上昇",
+          "asOf": "2026-11-27"
+        },
+        "vix": {
+          "value": 23.81,
+          "status": "取得済み",
+          "direction": "低下",
+          "asOf": "2026-11-27"
+        },
+        "us10y": {
+          "value": 4.936,
+          "status": "取得済み",
+          "direction": "上昇",
+          "asOf": "2026-11-27"
+        }
+      },
+      "commodities": {
+        "oil": {
+          "value": 83.08,
+          "status": "取得済み",
+          "direction": "低下",
+          "asOf": "2026-11-27"
+        },
+        "gold": {
+          "value": 3668.5,
+          "status": "取得済み",
+          "direction": "上昇",
+          "asOf": "2026-11-27"
+        }
+      }
+    }
   },
   "marketTabs": {
     "sentiment": {
