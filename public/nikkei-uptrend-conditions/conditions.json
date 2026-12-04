@@ -1,25 +1,25 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-30T15:21:37.537Z",
-  "asOf": "2026-11-30",
-  "updatedAt": "2026/11/30 11:41:03",
+  "generatedAt": "2026-12-04T03:04:57.262Z",
+  "asOf": "2026-12-04",
+  "updatedAt": "更新待ち",
   "matched": 1,
   "total": 6,
-  "summary": "自動取得できた範囲では、上昇条件の積み上がりはまだ限定的。",
-  "caution": "日本証券金融の制度信用取引貸借残高(東証全体レベルの信用売り残を、各銘柄の融券残高株数×基準価格で金額換算し、全銘柄合計したもの)は条件未達、日経レバ信用倍率は条件未達、日本株の優位性(米国株比較)は要確認、日経平均理論値(EPS)は条件未達、海外投資家の売買は要確認。",
+  "summary": "更新待ち",
+  "caution": "日本証券金融の制度信用取引貸借残高(東証全体レベルの信用売り残を、各銘柄の融券残高株数×基準価格で金額換算し、全銘柄合計したもの)は条件未達、日経レバ信用倍率は条件未達、日本株の優位性(米国株比較)は要確認、海外投資家の売買は要確認、WTI-Brentスプレッドは条件未達。",
   "tailwinds": [
-    "WTI-Brentスプレッドの縮小"
+    "日経平均理論値(EPS)の上方修正"
   ],
   "conditions": [
     {
       "label": "信用売り残",
       "status": "未達",
-      "value": "643,827百万円"
+      "value": "669,878百万円"
     },
     {
       "label": "日経レバ信用倍率",
       "status": "未達",
-      "value": "16.86倍"
+      "value": "10.04倍"
     },
     {
       "label": "日本株の相対優位",
@@ -28,8 +28,8 @@
     },
     {
       "label": "日経平均理論値（EPS）",
-      "status": "未達",
-      "value": "約3,904円"
+      "status": "達成",
+      "value": "約3,917円"
     },
     {
       "label": "海外投資家フロー",
@@ -38,17 +38,17 @@
     },
     {
       "label": "原油スプレッド",
-      "status": "達成",
-      "value": "約9.56ドル"
+      "status": "未達",
+      "value": "約11.56ドル"
     }
   ],
   "trend": {
-    "state": "下降トレンド",
-    "phase": "戻り売り優勢",
-    "shortTerm": "5日線上で短期は強め",
-    "mediumTerm": "25日線下で中期は再点検",
-    "longTerm": "75日線下で長期は弱含み",
-    "action": "見送り"
+    "state": "更新待ち",
+    "phase": "更新待ち",
+    "shortTerm": "更新待ち",
+    "mediumTerm": "更新待ち",
+    "longTerm": "更新待ち",
+    "action": "更新待ち"
   },
   "strategy": {
     "policy": "守り・現金厚め",
@@ -56,14 +56,14 @@
     "eventRisk": "高",
     "overheating": "低",
     "prefer": [
-      "半導体・AI",
-      "データセンター・電力インフラ",
+      "半導体・電子部品",
       "輸出大型・自動車・電機",
-      "グロース押し目",
+      "銀行・保険",
       "現金厚め",
       "高流動性",
       "保有整理",
-      "防御業種"
+      "防御業種",
+      "イベント通過待ち"
     ],
     "avoid": [
       "新規大玉",
@@ -72,107 +72,107 @@
       "買い理由が曖昧な銘柄"
     ],
     "watch": [
-      "日経平均先物(CME円建て): 59,450.00 / +0.81% / 上昇",
-      "NASDAQ: 24,129.50 / +2.31% / 上昇",
-      "SOX指数: 9,186.71 / +4.69% / 上昇",
+      "日経平均先物(CME円建て): 61,440.00 / -0.56% / 下落",
+      "NASDAQ: 24,773.02 / +0.34% / 上昇",
+      "SOX指数: 10,002.29 / +3.90% / 上昇",
       "イベント通過後に、主役が続くのか対角へ資金が移るのかを確認。",
       "グロースへ寄せる場合は、出来高増と決算通過を必須条件にする。"
     ]
   },
   "bondYieldEquityContext": {
-    "asOfDate": "2026-11-30",
-    "updatedAt": "2026/11/30 11:41:03",
+    "asOfDate": "2026-12-04",
+    "updatedAt": "2026/12/4 11:33:59",
     "status": "ready",
     "mode": "shadow",
     "scoreApplied": false,
-    "summary": "日米金利低下。日米10年金利が5営業日でともに低下。低下理由が景気懸念かを確認。",
+    "summary": "日米金利上昇。日米10年金利が5営業日でともに上昇。高PER株の株価反応を優先確認。",
     "stance": {
-      "label": "日米金利低下",
-      "riskLevel": "medium",
-      "reason": "日米10年金利が5営業日でともに低下。低下理由が景気懸念かを確認。"
+      "label": "日米金利上昇",
+      "riskLevel": "high",
+      "reason": "日米10年金利が5営業日でともに上昇。高PER株の株価反応を優先確認。"
     },
     "rates": {
       "us": {
         "2y": {
-          "value": 4.69,
-          "observationDate": "2026-11-27",
-          "direction": "低下",
+          "value": 4.86,
+          "observationDate": "2026-12-03",
+          "direction": "上昇",
           "changeBp": {
-            "oneDay": 8,
-            "fiveDay": -7,
-            "twentyDay": 2
+            "oneDay": 0,
+            "fiveDay": 25,
+            "twentyDay": 25
           }
         },
         "10y": {
-          "value": 4.94,
-          "observationDate": "2026-11-27",
-          "direction": "低下",
+          "value": 5.08,
+          "observationDate": "2026-12-03",
+          "direction": "上昇",
           "changeBp": {
-            "oneDay": 9,
-            "fiveDay": -10,
-            "twentyDay": -11
+            "oneDay": 1,
+            "fiveDay": 23,
+            "twentyDay": 13
           }
         },
         "30y": {
-          "value": 5.33,
-          "observationDate": "2026-11-27",
-          "direction": "低下",
+          "value": 5.42,
+          "observationDate": "2026-12-03",
+          "direction": "上昇",
           "changeBp": {
-            "oneDay": 9,
-            "fiveDay": -7,
-            "twentyDay": -4
+            "oneDay": 0,
+            "fiveDay": 18,
+            "twentyDay": 10
           }
         }
       },
       "japan": {
         "2y": {
-          "value": 1.761,
-          "observationDate": "2026-11-27",
-          "direction": "低下",
+          "value": 1.862,
+          "observationDate": "2026-12-03",
+          "direction": "上昇",
           "changeBp": {
-            "oneDay": 1.4,
-            "fiveDay": -9.2,
-            "twentyDay": -15.4
+            "oneDay": 1.1,
+            "fiveDay": 11.5,
+            "twentyDay": -2.9
           }
         },
         "5y": {
-          "value": 2.086,
-          "observationDate": "2026-11-27",
-          "direction": "低下",
+          "value": 2.193,
+          "observationDate": "2026-12-03",
+          "direction": "上昇",
           "changeBp": {
-            "oneDay": 1.3,
-            "fiveDay": -14.9,
-            "twentyDay": -19.5
+            "oneDay": 2.3,
+            "fiveDay": 12,
+            "twentyDay": -7.6
           }
         },
         "10y": {
-          "value": 2.709,
-          "observationDate": "2026-11-27",
-          "direction": "低下",
+          "value": 2.81,
+          "observationDate": "2026-12-03",
+          "direction": "上昇",
           "changeBp": {
-            "oneDay": 0.5,
-            "fiveDay": -16.1,
-            "twentyDay": -15.8
+            "oneDay": 2.7,
+            "fiveDay": 10.6,
+            "twentyDay": -4.5
           }
         },
         "20y": {
-          "value": 3.615,
-          "observationDate": "2026-11-27",
-          "direction": "低下",
+          "value": 3.726,
+          "observationDate": "2026-12-03",
+          "direction": "上昇",
           "changeBp": {
-            "oneDay": 0,
-            "fiveDay": -13,
-            "twentyDay": -7
+            "oneDay": 4.3,
+            "fiveDay": 11.1,
+            "twentyDay": 3.3
           }
         },
         "30y": {
-          "value": 3.931,
-          "observationDate": "2026-11-27",
-          "direction": "低下",
+          "value": 4.039,
+          "observationDate": "2026-12-03",
+          "direction": "上昇",
           "changeBp": {
-            "oneDay": -2.5,
-            "fiveDay": -9.9,
-            "twentyDay": -1
+            "oneDay": 4.3,
+            "fiveDay": 8.3,
+            "twentyDay": 6
           }
         }
       }
@@ -180,101 +180,85 @@
     "curves": {
       "us2y10y": {
         "label": "米国2年-10年",
-        "spreadBp": 25,
+        "spreadBp": 22,
         "direction": "横ばい",
         "changeBp": {
           "oneDay": 1,
-          "fiveDay": -3,
-          "twentyDay": -13
+          "fiveDay": -2,
+          "twentyDay": -12
         }
       },
       "us10y30y": {
         "label": "米国10年-30年",
-        "spreadBp": 39,
-        "direction": "横ばい",
+        "spreadBp": 34,
+        "direction": "フラット化",
         "changeBp": {
-          "oneDay": 0,
-          "fiveDay": 3,
-          "twentyDay": 7
+          "oneDay": -1,
+          "fiveDay": -5,
+          "twentyDay": -3
         }
       },
       "japan2y10y": {
         "label": "日本2年-10年",
         "spreadBp": 94.8,
-        "direction": "フラット化",
+        "direction": "横ばい",
         "changeBp": {
-          "oneDay": -0.9,
-          "fiveDay": -6.9,
-          "twentyDay": -0.4
+          "oneDay": 1.6,
+          "fiveDay": -0.9,
+          "twentyDay": -1.6
         }
       },
       "japan10y20y": {
         "label": "日本10年-20年",
-        "spreadBp": 90.6,
+        "spreadBp": 91.6,
         "direction": "横ばい",
         "changeBp": {
-          "oneDay": -0.5,
-          "fiveDay": 3.1,
-          "twentyDay": 8.8
+          "oneDay": 1.6,
+          "fiveDay": 0.5,
+          "twentyDay": 7.8
         }
       },
       "japan10y30y": {
         "label": "日本10年-30年",
-        "spreadBp": 122.2,
-        "direction": "スティープ化",
+        "spreadBp": 122.9,
+        "direction": "横ばい",
         "changeBp": {
-          "oneDay": -3,
-          "fiveDay": 6.2,
-          "twentyDay": 14.8
+          "oneDay": 1.6,
+          "fiveDay": -2.3,
+          "twentyDay": 10.5
         }
       }
     },
     "currency": {
-      "usdJpy": 159.39,
-      "changePct": 0.07,
+      "usdJpy": 160.89,
+      "changePct": 0.19,
       "direction": "円安"
     },
     "marketImpact": {
       "tailwind": [
-        "REIT",
-        "高PERグロース",
-        "AI・半導体",
-        "成長株",
+        "銀行",
+        "保険",
         "自動車・電機など輸出大型株",
         "半導体・AI"
       ],
       "headwind": [
-        "銀行",
-        "銀行・保険の利ざや改善期待は後退（日本2年-10年がフラット化）"
+        "REIT",
+        "高PERグロース",
+        "半導体高PER銘柄",
+        "赤字グロース",
+        "長期デュレーション株"
       ],
       "watch": [
-        "日本金利低下が景気悪化懸念による場合は、グロース株を機械的に加点しない",
-        "米長期金利低下がリスクオフ起点なら、VIXと株価反応を優先"
+        "日本金利上昇を銀行株の追い風とみる前に、長短金利差と株価反応を確認",
+        "米長期金利上昇下ではNASDAQ・SOXの実際の反応を確認"
       ],
       "scoringPolicy": "試験運用中のため点数へ反映しません。"
     },
     "shadowValidation": {
-      "observations": 129,
+      "observations": 130,
       "minimumObservations": 10
     },
-    "sources": [
-      {
-        "name": "米国財務省 Daily Treasury Par Yield Curve Rates",
-        "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates"
-      },
-      {
-        "name": "財務省 国債金利情報",
-        "url": "https://www.mof.go.jp/jgbs/reference/interest_rate/"
-      },
-      {
-        "name": "FRED 実質金利・期待インフレ補完",
-        "url": "https://fred.stlouisfed.org/"
-      },
-      {
-        "name": "Yahoo Finance USD/JPY",
-        "url": "https://query1.finance.yahoo.com/v8/finance/chart/JPY%3DX?range=2mo&interval=1d"
-      }
-    ]
+    "sources": []
   },
   "weekly": {
     "headline": "更新待ち",
@@ -283,906 +267,71 @@
     "nextWeekActions": [],
     "invalidConditions": [],
     "thesis": {
-      "conclusion": "市場判定: 下降トレンド。市場スタイル: TOPIX・バリュー優位。資金循環と過熱を確認します。",
-      "riskPosture": "過熱・イベント負荷を踏まえ、新規は小さく、現金余力と損切り条件を優先",
-      "validation": "普通配当、権利日、EPS・FCF、業種相対強度・売買高、月足・週足・日足を確認。成立条件: 内需・ディフェンシブ・資源・非鉄・素材・電気機器・機械の出来高増加、25日線回復、信用需給改善、個別候補の発動条件確認。",
-      "invalidation": "特別配当依存、減配リスク、信用悪化、反転の失敗。不成立条件: AI・半導体・データセンター は過熱・高値追いを警戒 / 高ボラ業種が5件あり、指数上昇でも急反転を警戒 / 見送りテーマ: IP・内需・インバウンド、化学・ヘルスケア / 内需・ディフェンシブ"
+      "conclusion": "更新待ち",
+      "riskPosture": "更新待ち",
+      "validation": "更新待ち",
+      "invalidation": "更新待ち"
     },
     "themes": {
-      "active": [
-        "AI・半導体・データセンター",
-        "TOPIX主力・大型",
-        "資源・非鉄・素材",
-        "電気機器・機械",
-        "内需・ディフェンシブ",
-        "防衛・重工",
-        "金融・バリュー",
-        "建設・不動産",
-        "IP・内需・インバウンド",
-        "化学・ヘルスケア"
-      ],
-      "leading": [
-        "AI・半導体・データセンター",
-        "防衛・重工",
-        "資源・非鉄・素材",
-        "TOPIX主力・大型",
-        "電気機器・機械",
-        "内需・ディフェンシブ",
-        "建設・不動産",
-        "IP・内需・インバウンド",
-        "化学・ヘルスケア",
-        "金融・バリュー"
-      ],
-      "consider": [
-        "電力インフラ・電線",
-        "半導体材料・電子部品",
-        "防衛・重工",
-        "金融・バリュー",
-        "資源・非鉄・素材"
-      ],
-      "overheated": [
-        "AI・半導体・データセンター",
-        "内需・ディフェンシブ",
-        "資源・非鉄・素材",
-        "電気機器・機械",
-        "化学・ヘルスケア",
-        "IP・内需・インバウンド",
-        "建設・不動産",
-        "TOPIX主力・大型",
-        "金融・バリュー",
-        "防衛・重工"
-      ]
+      "active": [],
+      "leading": [],
+      "consider": [],
+      "overheated": []
     },
     "marketStructure": {
-      "state": "下降トレンド",
-      "strength": 24,
-      "phase": "戻り売り優勢",
-      "style": "TOPIX・バリュー優位",
+      "state": "更新待ち",
+      "strength": null,
+      "phase": "更新待ち",
+      "style": "更新待ち",
       "fxSummary": "更新待ち"
     },
     "momentumRotation": {
       "market": {
-        "style": "TOPIX・バリュー優位",
-        "status": "見送り",
-        "score": 65,
-        "nextDestinationCandidates": [
-          {
-            "name": "資源・非鉄・素材",
-            "score": null,
-            "reason": "更新待ち"
-          },
-          {
-            "name": "防衛・重工",
-            "score": null,
-            "reason": "更新待ち"
-          },
-          {
-            "name": "金融・バリュー",
-            "score": null,
-            "reason": "更新待ち"
-          },
-          {
-            "name": "電力インフラ・電線",
-            "score": null,
-            "reason": "更新待ち"
-          },
-          {
-            "name": "半導体材料・電子部品",
-            "score": null,
-            "reason": "更新待ち"
-          }
-        ],
+        "style": "更新待ち",
+        "status": "更新待ち",
+        "score": null,
+        "nextDestinationCandidates": [],
         "risks": []
       },
       "sectors": {
         "priority": [],
         "watch": [],
-        "avoid": [
-          "内需・ディフェンシブ",
-          "資源・非鉄・素材",
-          "電気機器・機械",
-          "化学・ヘルスケア",
-          "IP・内需・インバウンド",
-          "建設・不動産"
-        ],
+        "avoid": [],
         "top": []
       },
       "stocks": {
-        "buyCandidates": [
-          {
-            "code": "8697",
-            "name": "日本取引所グループ",
-            "judgment": "更新待ち",
-            "stage": "更新待ち",
-            "score": null,
-            "buyCondition": "更新待ち"
-          }
-        ],
-        "watchCandidates": [
-          {
-            "code": "8308",
-            "name": "りそなホールディングス",
-            "judgment": "更新待ち",
-            "stage": "更新待ち",
-            "score": null,
-            "buyCondition": "更新待ち"
-          },
-          {
-            "code": "8411",
-            "name": "みずほフィナンシャルグループ",
-            "judgment": "更新待ち",
-            "stage": "更新待ち",
-            "score": null,
-            "buyCondition": "更新待ち"
-          },
-          {
-            "code": "8725",
-            "name": "ＭＳ＆ＡＤインシュアランスグループホールディングス",
-            "judgment": "更新待ち",
-            "stage": "更新待ち",
-            "score": null,
-            "buyCondition": "更新待ち"
-          }
-        ]
+        "buyCandidates": [],
+        "watchCandidates": []
       },
       "thesis": {
         "headline": "更新待ち",
-        "validation": "成立条件: 内需・ディフェンシブ・資源・非鉄・素材・電気機器・機械の出来高増加、25日線回復、信用需給改善、個別候補の発動条件確認。",
-        "invalidation": "不成立条件: AI・半導体・データセンター は過熱・高値追いを警戒 / 高ボラ業種が5件あり、指数上昇でも急反転を警戒 / 見送りテーマ: IP・内需・インバウンド、化学・ヘルスケア / 内需・ディフェンシブ",
-        "weeklyUse": "週次では「現在人気」ではなく「次に資金が向かう可能性」を仮説化し、月曜以降に出来高・価格・需給で検証する。"
+        "validation": "更新待ち",
+        "invalidation": "更新待ち",
+        "weeklyUse": "更新待ち"
       }
     },
-    "mondayChecklist": [
-      {
-        "time": "寄り付き前",
-        "checks": [
-          "CME日経先物、NASDAQ、SOX、VIX、USD/JPY、原油の方向と取得日時を確認。"
-        ]
-      },
-      {
-        "time": "寄り後30分",
-        "checks": [
-          "持続可能な配当と業種循環の主役株が寄り付き水準を維持し、出来高を伴っているか確認。",
-          "指数だけ高いのか、TOPIX・業種・関連銘柄へ上昇が広がるのかを確認。"
-        ]
-      },
-      {
-        "time": "前場引け前",
-        "checks": [
-          "高値更新失敗、上ヒゲ、出来高を伴う陰線、5日線割れの有無を確認。"
-        ]
-      },
-      {
-        "time": "後場",
-        "checks": [
-          "支持線、25日線、信用需給、決算・政策イベントを再確認して、持ち越しリスクを整理。",
-          "テーマの広がりがない場合は、主役株の高値追いではなく次の監視テーマへ戻す。"
-        ]
-      }
-    ],
-    "scenarios": [
-      {
-        "name": "継続上昇: 主役テーマが地合いをけん引",
-        "condition": "CME日経先物が金曜水準に対して底堅い（現状 上昇）。 / NASDAQ・SOXが同方向で、主役テーマの寄り後30分の出来高が続く。 / 持続可能な配当と業種循環で主役だけでなく周辺銘柄にも広がりがある。",
-        "action": "市場全体の条件を確認",
-        "avoid": "条件が揃うまで判断を保留"
-      },
-      {
-        "name": "寄り天・高値更新失敗: 過熱の解消を警戒",
-        "condition": "指数または主役株が高く始まる一方、寄り後30分で高値を維持できない。 / 高値更新に出来高が伴わない、または上ヒゲ・出来高増の陰線が出る。 / 過熱テーマ（AI・半導体・データセンター）の主役株が失速する。",
-        "action": "市場全体の条件を確認",
-        "avoid": "条件が揃うまで判断を保留"
-      },
-      {
-        "name": "ギャップダウン・リスクオフ: 守りと確認を優先",
-        "condition": "CME日経先物、NASDAQ、SOX、VIX、為替（USD/JPY 円安）の複数が逆風。 / 地政学・政策ニュースが事実確認を待つ状況で、原油・金・VIXが同時に上振れる。",
-        "action": "市場全体の条件を確認",
-        "avoid": "条件が揃うまで判断を保留"
-      }
-    ],
-    "external": {
-      "cme": {
-        "value": 58970,
-        "status": "取得済み",
-        "direction": "上昇",
-        "asOf": "2026-11-27"
-      },
-      "fx": {
-        "usdJpy": {
-          "value": 159.515,
-          "status": "取得済み",
-          "direction": "円安",
-          "asOf": "2026-11-28"
-        },
-        "eurJpy": {
-          "value": 174.4,
-          "status": "取得済み",
-          "direction": "円高",
-          "asOf": "2026-11-28"
-        }
-      },
-      "usMarket": {
-        "nasdaq": {
-          "value": 24129.5,
-          "status": "取得済み",
-          "direction": "上昇",
-          "asOf": "2026-11-27"
-        },
-        "sox": {
-          "value": 9186.71,
-          "status": "取得済み",
-          "direction": "上昇",
-          "asOf": "2026-11-27"
-        },
-        "sp500": {
-          "value": 7297.49,
-          "status": "取得済み",
-          "direction": "上昇",
-          "asOf": "2026-11-27"
-        },
-        "vix": {
-          "value": 23.81,
-          "status": "取得済み",
-          "direction": "低下",
-          "asOf": "2026-11-27"
-        },
-        "us10y": {
-          "value": 4.936,
-          "status": "取得済み",
-          "direction": "上昇",
-          "asOf": "2026-11-27"
-        }
-      },
-      "commodities": {
-        "oil": {
-          "value": 83.08,
-          "status": "取得済み",
-          "direction": "低下",
-          "asOf": "2026-11-27"
-        },
-        "gold": {
-          "value": 3668.5,
-          "status": "取得済み",
-          "direction": "上昇",
-          "asOf": "2026-11-27"
-        }
-      }
-    }
+    "mondayChecklist": [],
+    "scenarios": [],
+    "external": {}
   },
   "marketTabs": {
     "sentiment": {
-      "investorFlow": "海外 売り越し -9,188.4億円 / 個人 買い越し +1,228.1億円 / 投信 売り越し -783.0億円 / 信託銀行 買い越し +1,610.4億円 / 証券自己 買い越し +4,230.4億円",
-      "investorFlowSeries": [
-        {
-          "periodLabel": "2026-11-16 - 2026-11-20",
-          "categories": {
-            "foreign": {
-              "label": "海外投資家",
-              "direction": "売り越し",
-              "netAmountOkuYen": -9188.4
-            },
-            "individual": {
-              "label": "個人",
-              "direction": "買い越し",
-              "netAmountOkuYen": 1228.1
-            },
-            "investmentTrust": {
-              "label": "投資信託",
-              "direction": "売り越し",
-              "netAmountOkuYen": -783
-            },
-            "trustBank": {
-              "label": "信託銀行",
-              "direction": "買い越し",
-              "netAmountOkuYen": 1610.4
-            },
-            "proprietary": {
-              "label": "証券自己",
-              "direction": "買い越し",
-              "netAmountOkuYen": 4230.4
-            }
-          }
-        },
-        {
-          "periodLabel": "2026-11-09 - 2026-11-13",
-          "categories": {
-            "foreign": {
-              "label": "海外投資家",
-              "direction": "売り越し",
-              "netAmountOkuYen": -3124.9
-            },
-            "individual": {
-              "label": "個人",
-              "direction": "売り越し",
-              "netAmountOkuYen": -3614.7
-            },
-            "investmentTrust": {
-              "label": "投資信託",
-              "direction": "売り越し",
-              "netAmountOkuYen": -176.8
-            },
-            "trustBank": {
-              "label": "信託銀行",
-              "direction": "買い越し",
-              "netAmountOkuYen": 3933.9
-            },
-            "proprietary": {
-              "label": "証券自己",
-              "direction": "買い越し",
-              "netAmountOkuYen": 1532
-            }
-          }
-        },
-        {
-          "periodLabel": "2026-11-02 - 2026-11-06",
-          "categories": {
-            "foreign": {
-              "label": "海外投資家",
-              "direction": "売り越し",
-              "netAmountOkuYen": -714
-            },
-            "individual": {
-              "label": "個人",
-              "direction": "売り越し",
-              "netAmountOkuYen": -4802.6
-            },
-            "investmentTrust": {
-              "label": "投資信託",
-              "direction": "買い越し",
-              "netAmountOkuYen": 1052.3
-            },
-            "trustBank": {
-              "label": "信託銀行",
-              "direction": "買い越し",
-              "netAmountOkuYen": 2306
-            },
-            "proprietary": {
-              "label": "証券自己",
-              "direction": "買い越し",
-              "netAmountOkuYen": 878.9
-            }
-          }
-        },
-        {
-          "periodLabel": "2026-10-26 - 2026-10-30",
-          "categories": {
-            "foreign": {
-              "label": "海外投資家",
-              "direction": "売り越し",
-              "netAmountOkuYen": -2176.2
-            },
-            "individual": {
-              "label": "個人",
-              "direction": "売り越し",
-              "netAmountOkuYen": -332.4
-            },
-            "investmentTrust": {
-              "label": "投資信託",
-              "direction": "買い越し",
-              "netAmountOkuYen": 1568.3
-            },
-            "trustBank": {
-              "label": "信託銀行",
-              "direction": "売り越し",
-              "netAmountOkuYen": -565.3
-            },
-            "proprietary": {
-              "label": "証券自己",
-              "direction": "買い越し",
-              "netAmountOkuYen": 2750
-            }
-          }
-        },
-        {
-          "periodLabel": "2026-10-19 - 2026-10-23",
-          "categories": {
-            "foreign": {
-              "label": "海外投資家",
-              "direction": "買い越し",
-              "netAmountOkuYen": 244.2
-            },
-            "individual": {
-              "label": "個人",
-              "direction": "売り越し",
-              "netAmountOkuYen": -716.3
-            },
-            "investmentTrust": {
-              "label": "投資信託",
-              "direction": "買い越し",
-              "netAmountOkuYen": 391.6
-            },
-            "trustBank": {
-              "label": "信託銀行",
-              "direction": "売り越し",
-              "netAmountOkuYen": -2242.8
-            },
-            "proprietary": {
-              "label": "証券自己",
-              "direction": "買い越し",
-              "netAmountOkuYen": 664.7
-            }
-          }
-        },
-        {
-          "periodLabel": "2026-10-13 - 2026-10-16",
-          "categories": {
-            "foreign": {
-              "label": "海外投資家",
-              "direction": "売り越し",
-              "netAmountOkuYen": -3654
-            },
-            "individual": {
-              "label": "個人",
-              "direction": "買い越し",
-              "netAmountOkuYen": 2192.6
-            },
-            "investmentTrust": {
-              "label": "投資信託",
-              "direction": "買い越し",
-              "netAmountOkuYen": 1379.1
-            },
-            "trustBank": {
-              "label": "信託銀行",
-              "direction": "売り越し",
-              "netAmountOkuYen": -772.4
-            },
-            "proprietary": {
-              "label": "証券自己",
-              "direction": "売り越し",
-              "netAmountOkuYen": -102.6
-            }
-          }
-        },
-        {
-          "periodLabel": "2026-10-05 - 2026-10-09",
-          "categories": {
-            "foreign": {
-              "label": "海外投資家",
-              "direction": "買い越し",
-              "netAmountOkuYen": 14318
-            },
-            "individual": {
-              "label": "個人",
-              "direction": "買い越し",
-              "netAmountOkuYen": 881
-            },
-            "investmentTrust": {
-              "label": "投資信託",
-              "direction": "売り越し",
-              "netAmountOkuYen": -1555.6
-            },
-            "trustBank": {
-              "label": "信託銀行",
-              "direction": "売り越し",
-              "netAmountOkuYen": -359.9
-            },
-            "proprietary": {
-              "label": "証券自己",
-              "direction": "売り越し",
-              "netAmountOkuYen": -12685.4
-            }
-          }
-        },
-        {
-          "periodLabel": "2026-09-28 - 2026-10-02",
-          "categories": {
-            "foreign": {
-              "label": "海外投資家",
-              "direction": "買い越し",
-              "netAmountOkuYen": 9559.1
-            },
-            "individual": {
-              "label": "個人",
-              "direction": "買い越し",
-              "netAmountOkuYen": 2229.3
-            },
-            "investmentTrust": {
-              "label": "投資信託",
-              "direction": "売り越し",
-              "netAmountOkuYen": -143.2
-            },
-            "trustBank": {
-              "label": "信託銀行",
-              "direction": "買い越し",
-              "netAmountOkuYen": 1764.2
-            },
-            "proprietary": {
-              "label": "証券自己",
-              "direction": "売り越し",
-              "netAmountOkuYen": -12225.7
-            }
-          }
-        },
-        {
-          "periodLabel": "2026-09-24 - 2026-09-25",
-          "categories": {
-            "foreign": {
-              "label": "海外投資家",
-              "direction": "売り越し",
-              "netAmountOkuYen": -930.1
-            },
-            "individual": {
-              "label": "個人",
-              "direction": "売り越し",
-              "netAmountOkuYen": -86.4
-            },
-            "investmentTrust": {
-              "label": "投資信託",
-              "direction": "売り越し",
-              "netAmountOkuYen": -501.6
-            },
-            "trustBank": {
-              "label": "信託銀行",
-              "direction": "売り越し",
-              "netAmountOkuYen": -3673
-            },
-            "proprietary": {
-              "label": "証券自己",
-              "direction": "買い越し",
-              "netAmountOkuYen": 6520.4
-            }
-          }
-        },
-        {
-          "periodLabel": "2026-09-14 - 2026-09-18",
-          "categories": {
-            "foreign": {
-              "label": "海外投資家",
-              "direction": "売り越し",
-              "netAmountOkuYen": -6425.1
-            },
-            "individual": {
-              "label": "個人",
-              "direction": "売り越し",
-              "netAmountOkuYen": -3117.5
-            },
-            "investmentTrust": {
-              "label": "投資信託",
-              "direction": "売り越し",
-              "netAmountOkuYen": -1416.6
-            },
-            "trustBank": {
-              "label": "信託銀行",
-              "direction": "売り越し",
-              "netAmountOkuYen": -2943
-            },
-            "proprietary": {
-              "label": "証券自己",
-              "direction": "買い越し",
-              "netAmountOkuYen": 15120.4
-            }
-          }
-        },
-        {
-          "periodLabel": "2026-09-07 - 2026-09-11",
-          "categories": {
-            "foreign": {
-              "label": "海外投資家",
-              "direction": "売り越し",
-              "netAmountOkuYen": -3036.8
-            },
-            "individual": {
-              "label": "個人",
-              "direction": "買い越し",
-              "netAmountOkuYen": 4491.4
-            },
-            "investmentTrust": {
-              "label": "投資信託",
-              "direction": "買い越し",
-              "netAmountOkuYen": 844.8
-            },
-            "trustBank": {
-              "label": "信託銀行",
-              "direction": "売り越し",
-              "netAmountOkuYen": -5506.7
-            },
-            "proprietary": {
-              "label": "証券自己",
-              "direction": "買い越し",
-              "netAmountOkuYen": 3150.8
-            }
-          }
-        },
-        {
-          "periodLabel": "2026-08-31 - 2026-09-04",
-          "categories": {
-            "foreign": {
-              "label": "海外投資家",
-              "direction": "買い越し",
-              "netAmountOkuYen": 6893.4
-            },
-            "individual": {
-              "label": "個人",
-              "direction": "売り越し",
-              "netAmountOkuYen": -18.7
-            },
-            "investmentTrust": {
-              "label": "投資信託",
-              "direction": "売り越し",
-              "netAmountOkuYen": -3038.3
-            },
-            "trustBank": {
-              "label": "信託銀行",
-              "direction": "売り越し",
-              "netAmountOkuYen": -4469.2
-            },
-            "proprietary": {
-              "label": "証券自己",
-              "direction": "売り越し",
-              "netAmountOkuYen": -821.9
-            }
-          }
-        },
-        {
-          "periodLabel": "2026-08-24 - 2026-08-28",
-          "categories": {
-            "foreign": {
-              "label": "海外投資家",
-              "direction": "売り越し",
-              "netAmountOkuYen": -1319.4
-            },
-            "individual": {
-              "label": "個人",
-              "direction": "売り越し",
-              "netAmountOkuYen": -1155.7
-            },
-            "investmentTrust": {
-              "label": "投資信託",
-              "direction": "売り越し",
-              "netAmountOkuYen": -545.2
-            },
-            "trustBank": {
-              "label": "信託銀行",
-              "direction": "売り越し",
-              "netAmountOkuYen": -1916
-            },
-            "proprietary": {
-              "label": "証券自己",
-              "direction": "買い越し",
-              "netAmountOkuYen": 3166.5
-            }
-          }
-        },
-        {
-          "periodLabel": "2026-08-17 - 2026-08-21",
-          "categories": {
-            "foreign": {
-              "label": "海外投資家",
-              "direction": "売り越し",
-              "netAmountOkuYen": -4378.1
-            },
-            "individual": {
-              "label": "個人",
-              "direction": "買い越し",
-              "netAmountOkuYen": 6977.5
-            },
-            "investmentTrust": {
-              "label": "投資信託",
-              "direction": "売り越し",
-              "netAmountOkuYen": -639.1
-            },
-            "trustBank": {
-              "label": "信託銀行",
-              "direction": "売り越し",
-              "netAmountOkuYen": -5082.9
-            },
-            "proprietary": {
-              "label": "証券自己",
-              "direction": "買い越し",
-              "netAmountOkuYen": 1474.4
-            }
-          }
-        },
-        {
-          "periodLabel": "2026-08-10 - 2026-08-14",
-          "categories": {
-            "foreign": {
-              "label": "海外投資家",
-              "direction": "買い越し",
-              "netAmountOkuYen": 2134.7
-            },
-            "individual": {
-              "label": "個人",
-              "direction": "売り越し",
-              "netAmountOkuYen": -6557.9
-            },
-            "investmentTrust": {
-              "label": "投資信託",
-              "direction": "買い越し",
-              "netAmountOkuYen": 255.8
-            },
-            "trustBank": {
-              "label": "信託銀行",
-              "direction": "売り越し",
-              "netAmountOkuYen": -824
-            },
-            "proprietary": {
-              "label": "証券自己",
-              "direction": "買い越し",
-              "netAmountOkuYen": 4654.4
-            }
-          }
-        },
-        {
-          "periodLabel": "2026-08-03 - 2026-08-07",
-          "categories": {
-            "foreign": {
-              "label": "海外投資家",
-              "direction": "売り越し",
-              "netAmountOkuYen": -3827.8
-            },
-            "individual": {
-              "label": "個人",
-              "direction": "売り越し",
-              "netAmountOkuYen": -1566.7
-            },
-            "investmentTrust": {
-              "label": "投資信託",
-              "direction": "売り越し",
-              "netAmountOkuYen": -781.5
-            },
-            "trustBank": {
-              "label": "信託銀行",
-              "direction": "買い越し",
-              "netAmountOkuYen": 1697.4
-            },
-            "proprietary": {
-              "label": "証券自己",
-              "direction": "売り越し",
-              "netAmountOkuYen": -4384.3
-            }
-          }
-        },
-        {
-          "periodLabel": "2026-07-27 - 2026-07-31",
-          "categories": {
-            "foreign": {
-              "label": "海外投資家",
-              "direction": "売り越し",
-              "netAmountOkuYen": -4921.6
-            },
-            "individual": {
-              "label": "個人",
-              "direction": "売り越し",
-              "netAmountOkuYen": -4167.4
-            },
-            "investmentTrust": {
-              "label": "投資信託",
-              "direction": "買い越し",
-              "netAmountOkuYen": 116
-            },
-            "trustBank": {
-              "label": "信託銀行",
-              "direction": "売り越し",
-              "netAmountOkuYen": -3182.9
-            },
-            "proprietary": {
-              "label": "証券自己",
-              "direction": "買い越し",
-              "netAmountOkuYen": 9388.4
-            }
-          }
-        },
-        {
-          "periodLabel": "2026-07-21 - 2026-07-24",
-          "categories": {
-            "foreign": {
-              "label": "海外投資家",
-              "direction": "買い越し",
-              "netAmountOkuYen": 3514.6
-            },
-            "individual": {
-              "label": "個人",
-              "direction": "売り越し",
-              "netAmountOkuYen": -4568.1
-            },
-            "investmentTrust": {
-              "label": "投資信託",
-              "direction": "買い越し",
-              "netAmountOkuYen": 408.1
-            },
-            "trustBank": {
-              "label": "信託銀行",
-              "direction": "買い越し",
-              "netAmountOkuYen": 1932.8
-            },
-            "proprietary": {
-              "label": "証券自己",
-              "direction": "売り越し",
-              "netAmountOkuYen": -1488.6
-            }
-          }
-        },
-        {
-          "periodLabel": "2026-07-13 - 2026-07-17",
-          "categories": {
-            "foreign": {
-              "label": "海外投資家",
-              "direction": "売り越し",
-              "netAmountOkuYen": -2863
-            },
-            "individual": {
-              "label": "個人",
-              "direction": "買い越し",
-              "netAmountOkuYen": 4074.8
-            },
-            "investmentTrust": {
-              "label": "投資信託",
-              "direction": "売り越し",
-              "netAmountOkuYen": -754.8
-            },
-            "trustBank": {
-              "label": "信託銀行",
-              "direction": "買い越し",
-              "netAmountOkuYen": 588
-            },
-            "proprietary": {
-              "label": "証券自己",
-              "direction": "売り越し",
-              "netAmountOkuYen": -1171.3
-            }
-          }
-        },
-        {
-          "periodLabel": "2026-07-06 - 2026-07-10",
-          "categories": {
-            "foreign": {
-              "label": "海外投資家",
-              "direction": "買い越し",
-              "netAmountOkuYen": 4929.7
-            },
-            "individual": {
-              "label": "個人",
-              "direction": "売り越し",
-              "netAmountOkuYen": -637.9
-            },
-            "investmentTrust": {
-              "label": "投資信託",
-              "direction": "売り越し",
-              "netAmountOkuYen": -6273.4
-            },
-            "trustBank": {
-              "label": "信託銀行",
-              "direction": "買い越し",
-              "netAmountOkuYen": 2315.2
-            },
-            "proprietary": {
-              "label": "証券自己",
-              "direction": "売り越し",
-              "netAmountOkuYen": -420.3
-            }
-          }
-        }
-      ],
-      "advanceDecline": "25日 87.9 (中立) / 15日 92.54 (中立) / 10日 75.36 (売られすぎ) / 6日 90.46 (中立)。10日が80未満で売られすぎ。",
-      "vixSqRisk": "VIX 23.81、MACDはゴールデンクロス継続。今月はメジャーSQ月ではない。 SQ荒れ警戒は中。"
+      "investorFlow": "海外 売り越し -3,948.1億円 / 個人 売り越し -5,396.5億円 / 投信 売り越し -125.7億円 / 信託銀行 買い越し +5,492.7億円 / 証券自己 買い越し +1,678.6億円",
+      "investorFlowSeries": [],
+      "advanceDecline": "25日 98.64 (中立) / 15日 99.73 (中立) / 10日 117.7 (中立) / 6日 157.81 (過熱)。6日が120超で過熱。",
+      "vixSqRisk": "VIX 18.46、MACDはデッドクロス継続。メジャーSQ日を算出できず要確認。 SQ荒れ警戒は低い。"
     },
     "technical": {
-      "action": "見送り",
-      "bandWalk": "通常",
-      "wallDon": "壁ドン発生",
-      "crashRisk": "高",
-      "confirmations": [
-        "5日線上で短期は強め",
-        "25日線下で中期は再点検",
-        "NT倍率の優位性は要継続確認。",
-        "6条件は 1 / 6 で追い風は限定的。",
-        "USD/JPYは円安方向で輸出大型の追い風を確認。"
-      ],
-      "cautions": [
-        "25日線乖離は極端ではないが継続確認。",
-        "行動方針は 見送り。追い買いより押し目や支持確認を優先。",
-        "当落レシオは売られすぎ。25日 87.90、投げ売り一巡を確認。",
-        "投資主体別では海外投資家が売り越し（-9,188.4億円）で上値の重さを確認。",
-        "バンドウォーク判定: 通常",
-        "大暴落リスク: 高。空売り不足、信用買い圧力、評価損、テクニカル悪化が重なる大暴落条件を強く警戒。",
-        "VIX/SQリスク: VIX 23.81、MACDはゴールデンクロス継続。今月はメジャーSQ月ではない。 SQ荒れ警戒は中。",
-        "ダイバージェンス: 明確な逆行なし（弱気3点 / 強気6点）。"
-      ]
+      "action": "更新待ち",
+      "bandWalk": "更新待ち",
+      "wallDon": "更新待ち",
+      "crashRisk": "更新待ち",
+      "confirmations": [],
+      "cautions": []
     },
     "ratio": {
-      "ntTrend": "要確認",
-      "bias": "弱気寄り"
+      "ntTrend": "更新待ち",
+      "bias": "更新待ち"
     },
     "diagnosis": []
   },
