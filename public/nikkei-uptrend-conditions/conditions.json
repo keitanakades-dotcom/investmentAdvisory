@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T07:06:06.570Z",
-  "asOf": "2026-12-05",
+  "generatedAt": "2026-12-07T02:50:02.419Z",
+  "asOf": "2026-12-07",
   "updatedAt": "更新待ち",
   "matched": 0,
   "total": 6,
@@ -52,11 +52,10 @@
   },
   "strategy": {
     "policy": "守り・現金厚め",
-    "target": "TOPIX主力・バリュー",
+    "target": "中立・現金優先",
     "eventRisk": "高",
     "overheating": "低",
     "prefer": [
-      "輸出大型・自動車・電機",
       "銀行・保険",
       "現金厚め",
       "高流動性",
@@ -67,6 +66,7 @@
     "avoid": [
       "グロース・高PER",
       "半導体・電子部品",
+      "輸出大型・自動車・電機",
       "高ベータ・信用買い残が多い銘柄",
       "新規大玉",
       "信用でのイベント跨ぎ",
@@ -74,7 +74,7 @@
       "買い理由が曖昧な銘柄"
     ],
     "watch": [
-      "日経平均先物(CME円建て): 60,150.00 / -2.65% / 下落",
+      "日経平均先物(CME円建て): 59,945.00 / -0.34% / 下落",
       "NASDAQ: 24,186.78 / -2.37% / 下落",
       "SOX指数: 9,362.48 / -6.40% / 下落",
       "イベント通過後に、主役が続くのか対角へ資金が移るのかを確認。",
@@ -82,16 +82,16 @@
     ]
   },
   "bondYieldEquityContext": {
-    "asOfDate": "2026-12-05",
-    "updatedAt": "2026/12/5 15:37:41",
+    "asOfDate": "2026-12-07",
+    "updatedAt": "2026/12/7 11:21:41",
     "status": "ready",
     "mode": "shadow",
     "scoreApplied": false,
-    "summary": "日米金利上昇。日米10年金利が5営業日でともに上昇。高PER株の株価反応を優先確認。",
+    "summary": "金利方向は中立。5営業日の変化は限定的。株価・出来高・業種別反応を優先。",
     "stance": {
-      "label": "日米金利上昇",
-      "riskLevel": "high",
-      "reason": "日米10年金利が5営業日でともに上昇。高PER株の株価反応を優先確認。"
+      "label": "金利方向は中立",
+      "riskLevel": "low",
+      "reason": "5営業日の変化は限定的。株価・出来高・業種別反応を優先。"
     },
     "rates": {
       "us": {
@@ -128,53 +128,53 @@
       },
       "japan": {
         "2y": {
-          "value": 1.862,
-          "observationDate": "2026-12-03",
+          "value": 1.852,
+          "observationDate": "2026-12-04",
           "direction": "上昇",
           "changeBp": {
-            "oneDay": 1.1,
-            "fiveDay": 11.5,
-            "twentyDay": -2.9
+            "oneDay": -1,
+            "fiveDay": 9.1,
+            "twentyDay": -0.8
           }
         },
         "5y": {
-          "value": 2.193,
-          "observationDate": "2026-12-03",
+          "value": 2.17,
+          "observationDate": "2026-12-04",
           "direction": "上昇",
           "changeBp": {
-            "oneDay": 2.3,
-            "fiveDay": 12,
-            "twentyDay": -7.6
+            "oneDay": -2.3,
+            "fiveDay": 8.4,
+            "twentyDay": -4
           }
         },
         "10y": {
-          "value": 2.81,
-          "observationDate": "2026-12-03",
+          "value": 2.783,
+          "observationDate": "2026-12-04",
           "direction": "上昇",
           "changeBp": {
-            "oneDay": 2.7,
-            "fiveDay": 10.6,
-            "twentyDay": -4.5
+            "oneDay": -2.7,
+            "fiveDay": 7.4,
+            "twentyDay": -2.3
           }
         },
         "20y": {
-          "value": 3.726,
-          "observationDate": "2026-12-03",
+          "value": 3.717,
+          "observationDate": "2026-12-04",
           "direction": "上昇",
           "changeBp": {
-            "oneDay": 4.3,
-            "fiveDay": 11.1,
-            "twentyDay": 3.3
+            "oneDay": -0.9,
+            "fiveDay": 10.2,
+            "twentyDay": 7.7
           }
         },
         "30y": {
-          "value": 4.039,
-          "observationDate": "2026-12-03",
+          "value": 4.043,
+          "observationDate": "2026-12-04",
           "direction": "上昇",
           "changeBp": {
-            "oneDay": 4.3,
-            "fiveDay": 8.3,
-            "twentyDay": 6
+            "oneDay": 0.4,
+            "fiveDay": 11.2,
+            "twentyDay": 12.8
           }
         }
       }
@@ -202,56 +202,52 @@
       },
       "japan2y10y": {
         "label": "日本2年-10年",
-        "spreadBp": 94.8,
+        "spreadBp": 93.1,
         "direction": "横ばい",
         "changeBp": {
-          "oneDay": 1.6,
-          "fiveDay": -0.9,
-          "twentyDay": -1.6
+          "oneDay": -1.7,
+          "fiveDay": -1.7,
+          "twentyDay": -1.5
         }
       },
       "japan10y20y": {
         "label": "日本10年-20年",
-        "spreadBp": 91.6,
+        "spreadBp": 93.4,
         "direction": "横ばい",
         "changeBp": {
-          "oneDay": 1.6,
-          "fiveDay": 0.5,
-          "twentyDay": 7.8
+          "oneDay": 1.8,
+          "fiveDay": 2.8,
+          "twentyDay": 10
         }
       },
       "japan10y30y": {
         "label": "日本10年-30年",
-        "spreadBp": 122.9,
+        "spreadBp": 126,
         "direction": "横ばい",
         "changeBp": {
-          "oneDay": 1.6,
-          "fiveDay": -2.3,
-          "twentyDay": 10.5
+          "oneDay": 3.1,
+          "fiveDay": 3.8,
+          "twentyDay": 15.1
         }
       }
     },
     "currency": {
-      "usdJpy": 160.93,
-      "changePct": 0.22,
-      "direction": "円安"
+      "usdJpy": 160.89,
+      "changePct": -0.02,
+      "direction": "円高"
     },
     "marketImpact": {
       "tailwind": [
-        "銀行",
-        "保険",
-        "自動車・電機など輸出大型株"
+        "内需・小売・電力ガス"
       ],
       "headwind": [
-        "REIT",
-        "高PERグロース",
         "半導体高PER銘柄",
         "赤字グロース",
         "長期デュレーション株",
+        "自動車・電機など輸出大型株",
         "半導体・AI"
       ],
       "watch": [
-        "日本金利上昇を銀行株の追い風とみる前に、長短金利差と株価反応を確認",
         "米長期金利上昇下ではNASDAQ・SOXの実際の反応を確認",
         "VIX上昇中は金利低下を成長株の買い材料と即断しない"
       ],
