@@ -1,20 +1,20 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T07:27:30.958Z",
+  "generatedAt": "2026-12-08T13:53:11.108Z",
   "asOf": "2026-12-08",
-  "updatedAt": "2026/12/8 16:02:25",
+  "updatedAt": "2026/12/8 22:33:27",
   "marketState": "様子見",
   "summary": "自動取得できた範囲では、上昇条件の積み上がりはまだ限定的。",
-  "marketView": "要確認を追い風にしつつ、夜間市場は弱気として、信用倍率、海外資金、NT倍率、25日線、出来高の向きを確認します。今日の候補抽出は守り・現金厚めを重心にし、テクニカルは見送りの補助として使います。",
-  "caution": "日本証券金融の制度信用取引貸借残高(東証全体レベルの信用売り残を、各銘柄の融券残高株数×基準価格で金額換算し、全銘柄合計したもの)は条件未達、日経レバ信用倍率は条件未達、日本株の優位性(米国株比較)は要確認、日経平均理論値(EPS)は条件未達、海外投資家の売買は要確認、WTI-Brentスプレッドは条件未達。",
+  "marketView": "日経平均理論値(EPS)の上方修正を追い風にしつつ、夜間市場は中立として、信用倍率、海外資金、NT倍率、25日線、出来高の向きを確認します。今日の候補抽出は守り・現金厚めを重心にし、テクニカルは見送りの補助として使います。",
+  "caution": "日本証券金融の制度信用取引貸借残高(東証全体レベルの信用売り残を、各銘柄の融券残高株数×基準価格で金額換算し、全銘柄合計したもの)は条件未達、日経レバ信用倍率は条件未達、日本株の優位性(米国株比較)は要確認、海外投資家の売買は要確認、WTI-Brentスプレッドは条件未達。",
   "actions": [
-    "夜間市場: 弱気寄り。日経平均先物(CME円建て): 59,890.00 / +1.40% / 上昇。NASDAQ: 23,826.04 / -1.49% / 下落。SOX指数: 8,991.85 / -3.96% / 下落。USD/JPY: 160.430円 / -0.19% / 円高。米10年債利回り: 5.01% / -7.0bp / 低下。",
+    "夜間市場: 中立寄り。日経平均先物(CME円建て): 59,775.00 / +1.20% / 上昇。NASDAQ: 23,826.04 / -1.49% / 下落。SOX指数: 8,991.85 / -3.96% / 下落。USD/JPY: 160.620円 / -0.07% / 円高。米10年債利回り: 5.01% / -7.0bp / 低下。",
     "金利・為替の資金循環: 金利方向は中立。5営業日の変化は限定的。株価・出来高・業種別反応を優先。（シャドー運用・点数反映なし）",
-    "主戦略: 守り・現金厚め。夜間市場: 弱気寄り。日経平均先物(CME円建て): 59,890.00 / +1.40% / 上昇。NASDAQ: 23,826.04 / -1.49% / 下落。SOX指数: 8,991.85 / -3.96% / 下落。USD/JPY: 160.430円 / -0.19% / 円高。米10年債利回り: 5.01% / -7.0bp / 低下。",
+    "主戦略: 守り・現金厚め。夜間市場: 中立寄り。日経平均先物(CME円建て): 59,775.00 / +1.20% / 上昇。NASDAQ: 23,826.04 / -1.49% / 下落。SOX指数: 8,991.85 / -3.96% / 下落。USD/JPY: 160.620円 / -0.07% / 円高。米10年債利回り: 5.01% / -7.0bp / 低下。",
     "保有株の優先確認: 損失限定・縮小候補: 7416 はるやまホールディングス・5108 ブリヂストン・4661 オリエンタルランド 最大リスク: 4661 オリエンタルランド 信用100株。含み損益 ▲20,300円 (▲5.4%)。テーマ性が残っても、信用100株は依然重い。戻りで整理する戦略を持つ必要があります。",
     "新規候補の扱い: サテライトは候補を絞り、イベント通過と出来高確認後に判断。",
-    "避ける行動: グロース・高PER・半導体・電子部品・輸出大型・自動車・電機・高ベータ・信用買い残が多い銘柄",
-    "今日の確認条件: 日経平均先物(CME円建て): 59,890.00 / +1.40% / 上昇 / NASDAQ: 23,826.04 / -1.49% / 下落 / SOX指数: 8,991.85 / -3.96% / 下落",
+    "避ける行動: グロース・高PER・半導体・電子部品・輸出大型・自動車・電機・新規大玉",
+    "今日の確認条件: 日経平均先物(CME円建て): 59,775.00 / +1.20% / 上昇 / NASDAQ: 23,826.04 / -1.49% / 下落 / SOX指数: 8,991.85 / -3.96% / 下落",
     "日柄・テクニカル: 通常日。ポイントの日とSQ、20日前後、月末月初を重ねて確認。テクニカルは見送りを補助材料にする。"
   ],
   "dailyPolicy": {
@@ -30,14 +30,13 @@
       "グロース・高PER",
       "半導体・電子部品",
       "輸出大型・自動車・電機",
-      "高ベータ・信用買い残が多い銘柄",
       "新規大玉",
       "信用でのイベント跨ぎ",
       "薄商い銘柄",
       "買い理由が曖昧な銘柄"
     ],
     "reasons": [
-      "夜間市場: 弱気寄り。日経平均先物(CME円建て): 59,890.00 / +1.40% / 上昇。NASDAQ: 23,826.04 / -1.49% / 下落。SOX指数: 8,991.85 / -3.96% / 下落。USD/JPY: 160.430円 / -0.19% / 円高。米10年債利回り: 5.01% / -7.0bp / 低下。",
+      "夜間市場: 中立寄り。日経平均先物(CME円建て): 59,775.00 / +1.20% / 上昇。NASDAQ: 23,826.04 / -1.49% / 下落。SOX指数: 8,991.85 / -3.96% / 下落。USD/JPY: 160.620円 / -0.07% / 円高。米10年債利回り: 5.01% / -7.0bp / 低下。",
       "NT倍率はTOPIX優位で、金融・バリュー・幅広い銘柄群も確認。",
       "25日線乖離は+0.44%で、過熱は限定的。",
       "イベント負荷は高め: 投資カレンダー ポイントの日 12/9。",
@@ -45,7 +44,7 @@
       "当落レシオは過熱。追い買いより押し目と出来高確認。"
     ],
     "watchConditions": [
-      "日経平均先物(CME円建て): 59,890.00 / +1.40% / 上昇",
+      "日経平均先物(CME円建て): 59,775.00 / +1.20% / 上昇",
       "NASDAQ: 23,826.04 / -1.49% / 下落",
       "SOX指数: 8,991.85 / -3.96% / 下落",
       "イベント通過後に、主役が続くのか対角へ資金が移るのかを確認。",
@@ -61,15 +60,15 @@
     "reasons": [
       "日次方針: 守り・現金厚め",
       "NT倍率: TOPIX優位",
-      "市場スタイル得点: 大型1 / グロース1 / 対角11 / 守り12",
-      "6条件は0 / 6で、守りを優先。",
-      "夜間市場: 弱気寄り。日経平均先物(CME円建て): 59,890.00 / +1.40% / 上昇。NASDAQ: 23,826.04 / -1.49% / 下落。SOX指数: 8,991.85 / -3.96% / 下落。USD/JPY: 160.430円 / -0.19% / 円高。米10年債利回り: 5.01% / -7.0bp / 低下。",
+      "市場スタイル得点: 大型2 / グロース1 / 対角10 / 守り9",
+      "6条件は1 / 6で、守りを優先。",
+      "夜間市場: 中立寄り。日経平均先物(CME円建て): 59,775.00 / +1.20% / 上昇。NASDAQ: 23,826.04 / -1.49% / 下落。SOX指数: 8,991.85 / -3.96% / 下落。USD/JPY: 160.620円 / -0.07% / 円高。米10年債利回り: 5.01% / -7.0bp / 低下。",
       "NT倍率はTOPIX優位で、金融・バリュー・幅広い銘柄群も確認。"
     ]
   },
   "bondYieldEquityContext": {
     "asOfDate": "2026-12-08",
-    "updatedAt": "2026/12/8 16:02:25",
+    "updatedAt": "2026/12/8 22:33:27",
     "status": "ready",
     "mode": "shadow",
     "scoreApplied": false,
@@ -218,8 +217,8 @@
       }
     },
     "currency": {
-      "usdJpy": 160.43,
-      "changePct": -0.19,
+      "usdJpy": 160.62,
+      "changePct": -0.07,
       "direction": "円高"
     },
     "marketImpact": {
@@ -231,8 +230,7 @@
         "半導体・AI"
       ],
       "watch": [
-        "金利変化が小さいため、指数・業種別の実際の資金移動を優先",
-        "VIX上昇中は金利低下を成長株の買い材料と即断しない"
+        "金利変化が小さいため、指数・業種別の実際の資金移動を優先"
       ],
       "scoringPolicy": "試験運用中のため点数へ反映しません。"
     },
@@ -243,14 +241,14 @@
     "sources": []
   },
   "marketThemeContext": {
-    "asOf": "2026-12-08 / 2026/12/8 16:02:25",
+    "asOf": "2026-12-08 / 2026/12/8 22:33:27",
     "sourceStatus": "取得済み",
     "rankingContextSummary": "更新待ち",
     "marketBreadth": {
       "nikkei": "弱い",
       "topix": "強い",
       "growth250": "弱い",
-      "advancersDecliners": "25日 98.25 (中立) / 15日 90.02 (中立) / 10日 126.96 (過熱) / 6日 125.96 (過熱)。10日・6日が120超で過熱。",
+      "advancersDecliners": "25日 98.25 (中立) / 15日 90.02 (中立) / 10日 126.94 (過熱) / 6日 125.94 (過熱)。10日・6日が120超で過熱。",
       "concentration": "要確認"
     },
     "morningPolicyHints": {
@@ -402,8 +400,8 @@
         "stopArea": "3,800円割れはテーマ失速または押し目失敗として再確認",
         "risks": [
           "変動率が高く、買い候補ではなくボラティリティ警戒として確認。",
-          "テーマ判定は業種・事業内容の補完であり、資金流入は出来高・ランキングで再確認。",
-          "市場全体で壁ドン発生"
+          "値下がり率上位: 6736 サン電子(株)",
+          "変動率上位: 6838 (株)多摩川ホールディングス 変動率9.3%"
         ],
         "leaders": [
           {
@@ -731,12 +729,11 @@
     }
   },
   "marketRotationContext": {
-    "asOf": "2026-12-08 / 2026/12/8 16:02:25",
+    "asOf": "2026-12-08 / 2026/12/8 22:33:27",
     "status": "見送り",
     "marketStyle": "TOPIX・バリュー優位",
     "risks": [
       "AI・半導体・データセンター は過熱・高値追いを警戒",
-      "夜間市場が弱気寄りのため寄り付きの飛びつき禁止",
       "見送りテーマ: 内需・ディフェンシブ、IP・内需・インバウンド、化学・ヘルスケア"
     ],
     "note": "市場全体の資金循環を先に確認し、人気テーマの追随ではなく次の資金移動候補をセクター分析へ渡す。",
@@ -746,7 +743,7 @@
       "growthTheme": 15
     },
     "score": {
-      "total": 47,
+      "total": 56,
       "label": "見送り"
     },
     "currentFocusThemes": [
@@ -855,14 +852,14 @@
     ]
   },
   "sectorRotationContext": {
-    "asOf": "2026-12-08 / 2026/12/8 16:02:25",
+    "asOf": "2026-12-08 / 2026/12/8 22:33:27",
     "marketStyle": "TOPIX・バリュー優位",
     "note": "セクター内で主役、二次・三次受益者、出遅れへ資金が波及しているかを確認し、個別銘柄スコアへ渡す。",
     "sectors": [
       {
         "name": "資源・非鉄・素材",
-        "score": 59,
-        "propagationScore": 59,
+        "score": 60,
+        "propagationScore": 60,
         "label": "監視",
         "currentWave": "主役中心"
       },
@@ -870,13 +867,6 @@
         "name": "内需・ディフェンシブ",
         "score": 25,
         "propagationScore": 25,
-        "label": "見送り",
-        "currentWave": "出遅れ監視"
-      },
-      {
-        "name": "電気機器・機械",
-        "score": 22,
-        "propagationScore": 22,
         "label": "見送り",
         "currentWave": "出遅れ監視"
       },
@@ -895,6 +885,13 @@
         "currentWave": "出遅れ監視"
       },
       {
+        "name": "IP・内需・インバウンド",
+        "score": 5,
+        "propagationScore": 5,
+        "label": "見送り",
+        "currentWave": "出遅れ監視"
+      },
+      {
         "name": "建設・不動産",
         "score": 4,
         "propagationScore": 4,
@@ -905,13 +902,6 @@
         "name": "化学・ヘルスケア",
         "score": 3,
         "propagationScore": 3,
-        "label": "見送り",
-        "currentWave": "出遅れ監視"
-      },
-      {
-        "name": "IP・内需・インバウンド",
-        "score": 0,
-        "propagationScore": 0,
         "label": "見送り",
         "currentWave": "出遅れ監視"
       },
@@ -986,7 +976,7 @@
           "role": "コア候補",
           "fundFlow": "資金集中テーマ中心",
           "rotationStage": "利益確定局面",
-          "rotationScore": 39
+          "rotationScore": 41
         },
         "stockWave": {
           "wave": "A波〜C波移行警戒",
@@ -1547,7 +1537,7 @@
           "role": "コア候補",
           "fundFlow": "資金集中テーマ中心",
           "rotationStage": "利益確定局面",
-          "rotationScore": 54
+          "rotationScore": 56
         },
         "stockWave": {
           "wave": "第2波または第4波の押し目候補",
@@ -1589,7 +1579,7 @@
       "ichimokuPriceTargetContext": {
         "asOf": "2026-12-04",
         "status": "算出済み",
-        "currentPrice": 593.2999877929688,
+        "currentPrice": 593.3,
         "nValue": 759.8,
         "eValue": 786.7,
         "ntValue": 732.9,
@@ -1743,7 +1733,7 @@
         "confluenceScore": 71,
         "confidence": "中",
         "currentPrice": {
-          "value": 593.2999877929688,
+          "value": 593.3,
           "quoteDate": "2026-12-04",
           "stale": false
         },
@@ -2060,7 +2050,7 @@
           "role": "準コア",
           "fundFlow": "資金集中テーマ周辺",
           "rotationStage": "利益確定局面",
-          "rotationScore": 51
+          "rotationScore": 53
         },
         "stockWave": {
           "wave": "A波〜C波移行警戒",
@@ -2506,7 +2496,7 @@
           "role": "コア候補",
           "fundFlow": "資金集中テーマ中心",
           "rotationStage": "利益確定局面",
-          "rotationScore": 57
+          "rotationScore": 59
         },
         "stockWave": {
           "wave": "第3波初期候補",
@@ -3067,7 +3057,7 @@
           "role": "準コア",
           "fundFlow": "資金集中テーマ周辺",
           "rotationStage": "利益確定局面",
-          "rotationScore": 41
+          "rotationScore": 43
         },
         "stockWave": {
           "wave": "波動判定の信頼度は低い",
@@ -3690,7 +3680,7 @@
           "role": "サテライト",
           "fundFlow": "資金集中テーマ周辺",
           "rotationStage": "利益確定局面",
-          "rotationScore": 33
+          "rotationScore": 35
         },
         "stockWave": {
           "wave": "波動判定の信頼度は低い",
@@ -4179,7 +4169,7 @@
           "role": "準コア",
           "fundFlow": "資金集中テーマ周辺",
           "rotationStage": "利益確定局面",
-          "rotationScore": 34
+          "rotationScore": 36
         },
         "stockWave": {
           "wave": "波動判定の信頼度は低い",
@@ -4723,7 +4713,7 @@
           "role": "準コア",
           "fundFlow": "資金集中テーマ周辺",
           "rotationStage": "利益確定局面",
-          "rotationScore": 40
+          "rotationScore": 42
         },
         "stockWave": {
           "wave": "第3波初期候補",
@@ -5239,7 +5229,7 @@
           "role": "準コア",
           "fundFlow": "資金集中テーマ周辺",
           "rotationStage": "利益確定局面",
-          "rotationScore": 34
+          "rotationScore": 36
         },
         "stockWave": {
           "wave": "第3波初期候補",
@@ -5769,7 +5759,7 @@
           "role": "コア候補",
           "fundFlow": "資金集中テーマ中心",
           "rotationStage": "利益確定局面",
-          "rotationScore": 52
+          "rotationScore": 54
         },
         "stockWave": {
           "wave": "波動判定の信頼度は低い",
@@ -6321,7 +6311,7 @@
           "role": "準コア",
           "fundFlow": "資金集中テーマ周辺",
           "rotationStage": "利益確定局面",
-          "rotationScore": 51
+          "rotationScore": 53
         },
         "stockWave": {
           "wave": "波動判定の信頼度は低い",
@@ -6864,7 +6854,7 @@
           "role": "要確認",
           "fundFlow": "対象外",
           "rotationStage": "利益確定局面",
-          "rotationScore": 44
+          "rotationScore": 46
         },
         "stockWave": {
           "wave": "波動判定の信頼度は低い",
@@ -7418,7 +7408,7 @@
           "role": "準コア",
           "fundFlow": "資金集中テーマ周辺",
           "rotationStage": "利益確定局面",
-          "rotationScore": 46
+          "rotationScore": 48
         },
         "stockWave": {
           "wave": "波動判定の信頼度は低い",
@@ -7938,7 +7928,7 @@
           "role": "準コア",
           "fundFlow": "資金集中テーマ周辺",
           "rotationStage": "利益確定局面",
-          "rotationScore": 47
+          "rotationScore": 49
         },
         "stockWave": {
           "wave": "波動判定の信頼度は低い",
@@ -8452,7 +8442,7 @@
           "role": "準コア",
           "fundFlow": "資金集中テーマ周辺",
           "rotationStage": "利益確定局面",
-          "rotationScore": 43
+          "rotationScore": 45
         },
         "stockWave": {
           "wave": "C波候補（信用整理局面）",
@@ -8971,7 +8961,7 @@
           "role": "準コア",
           "fundFlow": "資金集中テーマ周辺",
           "rotationStage": "利益確定局面",
-          "rotationScore": 43
+          "rotationScore": 45
         },
         "stockWave": {
           "wave": "C波候補（信用整理局面）",
@@ -9541,7 +9531,7 @@
           "role": "コア候補",
           "fundFlow": "資金集中テーマ中心",
           "rotationStage": "利益確定局面",
-          "rotationScore": 50
+          "rotationScore": 52
         },
         "stockWave": {
           "wave": "第3波初期候補",
@@ -10082,7 +10072,7 @@
           "role": "要確認",
           "fundFlow": "対象外",
           "rotationStage": "利益確定局面",
-          "rotationScore": 48
+          "rotationScore": 59
         },
         "stockWave": {
           "wave": "第1波〜第3波移行候補",
@@ -10556,7 +10546,7 @@
           "role": "要確認",
           "fundFlow": "対象外",
           "rotationStage": "利益確定局面",
-          "rotationScore": 33
+          "rotationScore": 44
         },
         "stockWave": {
           "wave": "A波〜C波移行警戒",
@@ -11075,7 +11065,7 @@
           "role": "要確認",
           "fundFlow": "対象外",
           "rotationStage": "利益確定局面",
-          "rotationScore": 40
+          "rotationScore": 51
         },
         "stockWave": {
           "wave": "第3波初期候補",
@@ -11604,7 +11594,7 @@
           "role": "要確認",
           "fundFlow": "対象外",
           "rotationStage": "利益確定局面",
-          "rotationScore": 32
+          "rotationScore": 43
         },
         "stockWave": {
           "wave": "波動判定の信頼度は低い",
@@ -12149,7 +12139,7 @@
           "role": "要確認",
           "fundFlow": "対象外",
           "rotationStage": "利益確定局面",
-          "rotationScore": 34
+          "rotationScore": 45
         },
         "stockWave": {
           "wave": "波動判定の信頼度は低い",
@@ -12704,7 +12694,7 @@
           "role": "要確認",
           "fundFlow": "対象外",
           "rotationStage": "利益確定局面",
-          "rotationScore": 44
+          "rotationScore": 55
         },
         "stockWave": {
           "wave": "波動判定の信頼度は低い",
@@ -13218,7 +13208,7 @@
           "role": "要確認",
           "fundFlow": "対象外",
           "rotationStage": "利益確定局面",
-          "rotationScore": 44
+          "rotationScore": 46
         },
         "stockWave": {
           "wave": "第3波初期候補",
@@ -13788,7 +13778,7 @@
           "role": "要確認",
           "fundFlow": "対象外",
           "rotationStage": "利益確定局面",
-          "rotationScore": 34
+          "rotationScore": 36
         },
         "stockWave": {
           "wave": "波動判定の信頼度は低い",
@@ -14315,7 +14305,7 @@
           "role": "要確認",
           "fundFlow": "対象外",
           "rotationStage": "利益確定局面",
-          "rotationScore": 39
+          "rotationScore": 41
         },
         "stockWave": {
           "wave": "第3波初期候補",
@@ -14832,7 +14822,7 @@
           "role": "要確認",
           "fundFlow": "対象外",
           "rotationStage": "利益確定局面",
-          "rotationScore": 34
+          "rotationScore": 36
         },
         "stockWave": {
           "wave": "波動判定の信頼度は低い",
@@ -15356,7 +15346,7 @@
           "role": "要確認",
           "fundFlow": "対象外",
           "rotationStage": "利益確定局面",
-          "rotationScore": 29
+          "rotationScore": 31
         },
         "stockWave": {
           "wave": "A波〜C波移行警戒",
@@ -15957,7 +15947,7 @@
           "role": "要確認",
           "fundFlow": "対象外",
           "rotationStage": "利益確定局面",
-          "rotationScore": 32
+          "rotationScore": 34
         },
         "stockWave": {
           "wave": "A波〜C波移行警戒",
@@ -16530,7 +16520,7 @@
           "role": "要確認",
           "fundFlow": "対象外",
           "rotationStage": "利益確定局面",
-          "rotationScore": 35
+          "rotationScore": 37
         },
         "stockWave": {
           "wave": "A波〜C波移行警戒",
@@ -16988,7 +16978,7 @@
           "role": "要確認",
           "fundFlow": "対象外",
           "rotationStage": "利益確定局面",
-          "rotationScore": 44
+          "rotationScore": 46
         },
         "stockWave": {
           "wave": "波動判定の信頼度は低い",
@@ -17578,7 +17568,7 @@
           "role": "要確認",
           "fundFlow": "対象外",
           "rotationStage": "利益確定局面",
-          "rotationScore": 51
+          "rotationScore": 53
         },
         "stockWave": {
           "wave": "第2波または第4波の押し目候補",
@@ -18106,7 +18096,7 @@
           "role": "要確認",
           "fundFlow": "対象外",
           "rotationStage": "利益確定局面",
-          "rotationScore": 45
+          "rotationScore": 47
         },
         "stockWave": {
           "wave": "第3波初期候補",
@@ -18666,7 +18656,7 @@
           "role": "要確認",
           "fundFlow": "対象外",
           "rotationStage": "利益確定局面",
-          "rotationScore": 41
+          "rotationScore": 43
         },
         "stockWave": {
           "wave": "第3波初期候補",
@@ -19232,7 +19222,7 @@
           "role": "要確認",
           "fundFlow": "対象外",
           "rotationStage": "利益確定局面",
-          "rotationScore": 26
+          "rotationScore": 28
         },
         "stockWave": {
           "wave": "波動判定の信頼度は低い",
@@ -19789,7 +19779,7 @@
           "role": "要確認",
           "fundFlow": "対象外",
           "rotationStage": "利益確定局面",
-          "rotationScore": 26
+          "rotationScore": 28
         },
         "stockWave": {
           "wave": "第1波〜第3波移行候補",
@@ -20359,7 +20349,7 @@
           "role": "要確認",
           "fundFlow": "対象外",
           "rotationStage": "利益確定局面",
-          "rotationScore": 36
+          "rotationScore": 38
         },
         "stockWave": {
           "wave": "A波〜C波移行警戒",
@@ -20396,7 +20386,7 @@
       "ichimokuPriceTargetContext": {
         "asOf": "2026-12-04",
         "status": "算出済み",
-        "currentPrice": 413.8999938964844,
+        "currentPrice": 413.9,
         "nValue": 464.6,
         "eValue": 520.8,
         "ntValue": 408.4,
@@ -20539,7 +20529,7 @@
         "confluenceScore": 75,
         "confidence": "中",
         "currentPrice": {
-          "value": 413.8999938964844,
+          "value": 413.9,
           "quoteDate": "2026-12-04",
           "stale": false
         },
@@ -20913,7 +20903,7 @@
           "role": "要確認",
           "fundFlow": "対象外",
           "rotationStage": "利益確定局面",
-          "rotationScore": 49
+          "rotationScore": 39
         },
         "stockWave": {
           "wave": "A波〜C波移行警戒",
@@ -21439,7 +21429,7 @@
           "role": "要確認",
           "fundFlow": "対象外",
           "rotationStage": "利益確定局面",
-          "rotationScore": 41
+          "rotationScore": 31
         },
         "stockWave": {
           "wave": "A波〜C波移行警戒",
@@ -21975,7 +21965,7 @@
           "role": "要確認",
           "fundFlow": "対象外",
           "rotationStage": "利益確定局面",
-          "rotationScore": 44
+          "rotationScore": 46
         },
         "stockWave": {
           "wave": "第1波〜第3波移行候補",
@@ -22558,7 +22548,7 @@
           "role": "要確認",
           "fundFlow": "対象外",
           "rotationStage": "利益確定局面",
-          "rotationScore": 35
+          "rotationScore": 37
         },
         "stockWave": {
           "wave": "波動判定の信頼度は低い",
@@ -23158,7 +23148,7 @@
           "role": "要確認",
           "fundFlow": "要確認",
           "rotationStage": "見送り",
-          "rotationScore": 50
+          "rotationScore": 52
         },
         "stockWave": {
           "wave": "要確認",
@@ -23213,7 +23203,7 @@
           "role": "コア候補",
           "fundFlow": "資金集中テーマ中心",
           "rotationStage": "利益確定局面",
-          "rotationScore": 65
+          "rotationScore": 67
         },
         "stockWave": {
           "wave": "第3波初期候補",
@@ -23804,7 +23794,7 @@
           "role": "コア候補",
           "fundFlow": "資金集中テーマ中心",
           "rotationStage": "利益確定局面",
-          "rotationScore": 54
+          "rotationScore": 56
         },
         "stockWave": {
           "wave": "A波〜C波移行警戒",
