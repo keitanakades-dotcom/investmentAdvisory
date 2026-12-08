@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T15:00:16.432Z",
-  "asOf": "2026-12-07",
-  "updatedAt": "2026/12/7 20:54:33",
+  "generatedAt": "2026-12-08T03:04:40.931Z",
+  "asOf": "2026-12-08",
+  "updatedAt": "2026/12/8 11:33:19",
   "matched": 0,
   "total": 6,
   "summary": "自動取得できた範囲では、上昇条件の積み上がりはまだ限定的。",
@@ -52,11 +52,10 @@
   },
   "strategy": {
     "policy": "守り・現金厚め",
-    "target": "TOPIX主力・バリュー",
+    "target": "中立・現金優先",
     "eventRisk": "高",
     "overheating": "低",
     "prefer": [
-      "銀行・保険",
       "現金厚め",
       "高流動性",
       "保有整理",
@@ -67,22 +66,23 @@
       "グロース・高PER",
       "半導体・電子部品",
       "輸出大型・自動車・電機",
+      "高ベータ・信用買い残が多い銘柄",
       "新規大玉",
       "信用でのイベント跨ぎ",
       "薄商い銘柄",
       "買い理由が曖昧な銘柄"
     ],
     "watch": [
-      "日経平均先物(CME円建て): 59,860.00 / -0.48% / 下落",
-      "NASDAQ: 24,186.78 / -2.37% / 下落",
-      "SOX指数: 9,362.48 / -6.40% / 下落",
+      "日経平均先物(CME円建て): 59,170.00 / +0.18% / 上昇",
+      "NASDAQ: 23,826.04 / -1.49% / 下落",
+      "SOX指数: 8,991.85 / -3.96% / 下落",
       "イベント通過後に、主役が続くのか対角へ資金が移るのかを確認。",
       "グロースへ寄せる場合は、出来高増と決算通過を必須条件にする。"
     ]
   },
   "bondYieldEquityContext": {
-    "asOfDate": "2026-12-07",
-    "updatedAt": "2026/12/7 20:54:33",
+    "asOfDate": "2026-12-08",
+    "updatedAt": "2026/12/8 11:33:19",
     "status": "ready",
     "mode": "shadow",
     "scoreApplied": false,
@@ -95,85 +95,85 @@
     "rates": {
       "us": {
         "2y": {
-          "value": 4.86,
-          "observationDate": "2026-12-03",
+          "value": 4.79,
+          "observationDate": "2026-12-07",
           "direction": "上昇",
           "changeBp": {
             "oneDay": 0,
-            "fiveDay": 25,
-            "twentyDay": 25
+            "fiveDay": 5,
+            "twentyDay": 33
           }
         },
         "10y": {
-          "value": 5.08,
-          "observationDate": "2026-12-03",
-          "direction": "上昇",
-          "changeBp": {
-            "oneDay": 1,
-            "fiveDay": 23,
-            "twentyDay": 13
-          }
-        },
-        "30y": {
-          "value": 5.42,
-          "observationDate": "2026-12-03",
+          "value": 5.01,
+          "observationDate": "2026-12-07",
           "direction": "上昇",
           "changeBp": {
             "oneDay": 0,
-            "fiveDay": 18,
-            "twentyDay": 10
+            "fiveDay": 8,
+            "twentyDay": 17
+          }
+        },
+        "30y": {
+          "value": 5.37,
+          "observationDate": "2026-12-07",
+          "direction": "上昇",
+          "changeBp": {
+            "oneDay": 0,
+            "fiveDay": 6,
+            "twentyDay": 12
           }
         }
       },
       "japan": {
         "2y": {
-          "value": 1.852,
-          "observationDate": "2026-12-04",
+          "value": 1.858,
+          "observationDate": "2026-12-07",
           "direction": "上昇",
           "changeBp": {
-            "oneDay": -1,
-            "fiveDay": 9.1,
-            "twentyDay": -0.8
+            "oneDay": 0.6,
+            "fiveDay": 5.4,
+            "twentyDay": 12.6
           }
         },
         "5y": {
-          "value": 2.17,
-          "observationDate": "2026-12-04",
+          "value": 2.167,
+          "observationDate": "2026-12-07",
           "direction": "上昇",
           "changeBp": {
-            "oneDay": -2.3,
-            "fiveDay": 8.4,
-            "twentyDay": -4
+            "oneDay": -0.3,
+            "fiveDay": 8,
+            "twentyDay": 9.7
           }
         },
         "10y": {
-          "value": 2.783,
-          "observationDate": "2026-12-04",
+          "value": 2.771,
+          "observationDate": "2026-12-07",
           "direction": "上昇",
           "changeBp": {
-            "oneDay": -2.7,
-            "fiveDay": 7.4,
-            "twentyDay": -2.3
+            "oneDay": -1.2,
+            "fiveDay": 6.1,
+            "twentyDay": 7.5
           }
         },
         "20y": {
-          "value": 3.717,
-          "observationDate": "2026-12-04",
+          "value": 3.701,
+          "observationDate": "2026-12-07",
           "direction": "上昇",
           "changeBp": {
-            "oneDay": -0.9,
-            "fiveDay": 10.2,
-            "twentyDay": 7.7
+            "oneDay": -1.6,
+            "fiveDay": 8.9,
+            "twentyDay": 10.2
           }
         },
         "30y": {
-          "value": 4.043,
-          "observationDate": "2026-12-04",
+          "value": 4.019,
+          "observationDate": "2026-12-07",
           "direction": "上昇",
           "changeBp": {
-            "oneDay": 0.4,
-            "fiveDay": 11.2,
-            "twentyDay": 12.8
+            "oneDay": -2.4,
+            "fiveDay": 7.5,
+            "twentyDay": 12.1
           }
         }
       }
@@ -184,55 +184,55 @@
         "spreadBp": 22,
         "direction": "横ばい",
         "changeBp": {
-          "oneDay": 1,
-          "fiveDay": -2,
-          "twentyDay": -12
+          "oneDay": 0,
+          "fiveDay": 3,
+          "twentyDay": -16
         }
       },
       "us10y30y": {
         "label": "米国10年-30年",
-        "spreadBp": 34,
-        "direction": "フラット化",
+        "spreadBp": 36,
+        "direction": "横ばい",
         "changeBp": {
-          "oneDay": -1,
-          "fiveDay": -5,
-          "twentyDay": -3
+          "oneDay": 0,
+          "fiveDay": -2,
+          "twentyDay": -5
         }
       },
       "japan2y10y": {
         "label": "日本2年-10年",
-        "spreadBp": 93.1,
+        "spreadBp": 91.3,
         "direction": "横ばい",
         "changeBp": {
-          "oneDay": -1.7,
-          "fiveDay": -1.7,
-          "twentyDay": -1.5
+          "oneDay": -1.8,
+          "fiveDay": 0.7,
+          "twentyDay": -5.1
         }
       },
       "japan10y20y": {
         "label": "日本10年-20年",
-        "spreadBp": 93.4,
+        "spreadBp": 93,
         "direction": "横ばい",
         "changeBp": {
-          "oneDay": 1.8,
+          "oneDay": -0.4,
           "fiveDay": 2.8,
-          "twentyDay": 10
+          "twentyDay": 2.7
         }
       },
       "japan10y30y": {
         "label": "日本10年-30年",
-        "spreadBp": 126,
+        "spreadBp": 124.8,
         "direction": "横ばい",
         "changeBp": {
-          "oneDay": 3.1,
-          "fiveDay": 3.8,
-          "twentyDay": 15.1
+          "oneDay": -1.2,
+          "fiveDay": 1.4,
+          "twentyDay": 4.6
         }
       }
     },
     "currency": {
-      "usdJpy": 160.38,
-      "changePct": -0.34,
+      "usdJpy": 160.43,
+      "changePct": -0.19,
       "direction": "円高"
     },
     "marketImpact": {
@@ -240,19 +240,17 @@
         "内需・小売・電力ガス"
       ],
       "headwind": [
-        "半導体高PER銘柄",
-        "赤字グロース",
-        "長期デュレーション株",
         "自動車・電機など輸出大型株",
         "半導体・AI"
       ],
       "watch": [
-        "米長期金利上昇下ではNASDAQ・SOXの実際の反応を確認"
+        "金利変化が小さいため、指数・業種別の実際の資金移動を優先",
+        "VIX上昇中は金利低下を成長株の買い材料と即断しない"
       ],
       "scoringPolicy": "試験運用中のため点数へ反映しません。"
     },
     "shadowValidation": {
-      "observations": 131,
+      "observations": 132,
       "minimumObservations": 10
     },
     "sources": [
@@ -275,39 +273,39 @@
     ]
   },
   "weekly": {
-    "headline": "守り・現金厚め。TOPIX・バリュー優位。資源・非鉄・素材・金融・バリュー・防衛・重工への資金移動を検証する。主役テーマの押し目と次の資金流入候補は、価格・出来高・需給で確認する。",
+    "headline": "守り・現金厚め。中立。資源・非鉄・素材・金融・バリュー・防衛・重工への資金移動を検証する。主役テーマの押し目と次の資金流入候補は、価格・出来高・需給で確認する。",
     "status": "下書き",
     "primaryPolicy": "更新待ち",
     "nextWeekActions": [],
     "invalidConditions": [],
     "thesis": {
-      "conclusion": "守り・現金厚め。TOPIX・バリュー優位。資源・非鉄・素材・金融・バリュー・防衛・重工への資金移動を検証する。主役テーマの押し目と次の資金流入候補は、価格・出来高・需給で確認する。",
+      "conclusion": "守り・現金厚め。中立。資源・非鉄・素材・金融・バリュー・防衛・重工への資金移動を検証する。主役テーマの押し目と次の資金流入候補は、価格・出来高・需給で確認する。",
       "riskPosture": "過熱・イベント負荷を踏まえ、新規は小さく、現金余力と損切り条件を優先",
-      "validation": "更新待ち",
-      "invalidation": "更新待ち"
+      "validation": "出来高、25日線、関連銘柄の広がりを確認。成立条件: 資源・非鉄・素材・内需・ディフェンシブ・TOPIX主力・大型の出来高増加、25日線回復、信用需給改善、個別候補の発動条件確認。",
+      "invalidation": "高値更新失敗、出来高を伴う失速、地合い悪化を確認。不成立条件: AI・半導体・データセンター は過熱・高値追いを警戒 / 夜間市場が弱気寄りのため寄り付きの飛びつき禁止 / 見送りテーマ: IP・内需・インバウンド、化学・ヘルスケア、金融・バリュー / 資源・非鉄・素材"
     },
     "themes": {
       "active": [
         "AI・半導体・データセンター",
-        "TOPIX主力・大型",
         "資源・非鉄・素材",
+        "電気機器・機械",
+        "TOPIX主力・大型",
         "金融・バリュー",
-        "IP・内需・インバウンド",
+        "防衛・重工",
         "建設・不動産",
         "内需・ディフェンシブ",
-        "電気機器・機械",
-        "防衛・重工",
+        "IP・内需・インバウンド",
         "化学・ヘルスケア"
       ],
       "leading": [
         "AI・半導体・データセンター",
         "防衛・重工",
         "資源・非鉄・素材",
+        "電気機器・機械",
         "TOPIX主力・大型",
-        "IP・内需・インバウンド",
         "建設・不動産",
         "内需・ディフェンシブ",
-        "電気機器・機械",
+        "IP・内需・インバウンド",
         "化学・ヘルスケア",
         "金融・バリュー"
       ],
@@ -320,28 +318,29 @@
       ],
       "overheated": [
         "AI・半導体・データセンター",
-        "電気機器・機械",
-        "IP・内需・インバウンド",
-        "金融・バリュー",
+        "資源・非鉄・素材",
         "内需・ディフェンシブ",
         "TOPIX主力・大型",
-        "建設・不動産",
+        "IP・内需・インバウンド",
+        "電気機器・機械",
         "化学・ヘルスケア",
+        "金融・バリュー",
+        "建設・不動産",
         "防衛・重工"
       ]
     },
     "marketStructure": {
       "state": "下降トレンド",
-      "strength": 24,
+      "strength": 28,
       "phase": "戻り売り優勢",
-      "style": "TOPIX・バリュー優位",
+      "style": "中立",
       "fxSummary": "更新待ち"
     },
     "momentumRotation": {
       "market": {
-        "style": "TOPIX・バリュー優位",
+        "style": "中立",
         "status": "見送り",
-        "score": 45,
+        "score": 43,
         "nextDestinationCandidates": [
           {
             "name": "資源・非鉄・素材",
@@ -373,16 +372,14 @@
       },
       "sectors": {
         "priority": [],
-        "watch": [
-          "資源・非鉄・素材"
-        ],
+        "watch": [],
         "avoid": [
-          "電気機器・機械",
-          "IP・内需・インバウンド",
-          "金融・バリュー",
+          "資源・非鉄・素材",
           "内需・ディフェンシブ",
+          "TOPIX主力・大型",
+          "IP・内需・インバウンド",
           "AI・半導体・データセンター",
-          "TOPIX主力・大型"
+          "電気機器・機械"
         ],
         "top": []
       },
@@ -390,24 +387,24 @@
         "buyCandidates": [],
         "watchCandidates": [
           {
-            "code": "6857",
-            "name": "アドバンテスト",
+            "code": "8697",
+            "name": "日本取引所グループ",
             "judgment": "更新待ち",
             "stage": "更新待ち",
             "score": null,
             "buyCondition": "更新待ち"
           },
           {
-            "code": "6752",
-            "name": "パナソニック　ホールディングス",
+            "code": "8411",
+            "name": "みずほフィナンシャルグループ",
             "judgment": "更新待ち",
             "stage": "更新待ち",
             "score": null,
             "buyCondition": "更新待ち"
           },
           {
-            "code": "367A",
-            "name": "プリモグローバルホールディングス",
+            "code": "8308",
+            "name": "りそなホールディングス",
             "judgment": "更新待ち",
             "stage": "更新待ち",
             "score": null,
@@ -453,7 +450,7 @@
     "scenarios": [
       {
         "name": "継続上昇: 主役テーマが地合いをけん引",
-        "condition": "CME日経先物が金曜水準に対して底堅い（現状 下落）。 / NASDAQ・SOXが同方向で、主役テーマの寄り後30分の出来高が続く。 / AI・半導体・データセンターで主役だけでなく周辺銘柄にも広がりがある。",
+        "condition": "CME日経先物が金曜水準に対して底堅い（現状 上昇）。 / NASDAQ・SOXが同方向で、主役テーマの寄り後30分の出来高が続く。 / AI・半導体・データセンターで主役だけでなく周辺銘柄にも広がりがある。",
         "action": "市場全体の条件を確認",
         "avoid": "条件が揃うまで判断を保留"
       },
@@ -472,23 +469,23 @@
     ],
     "external": {
       "cme": {
-        "value": 59860,
+        "value": 59170,
         "status": "取得済み",
-        "direction": "要確認",
-        "asOf": "2026-12-07"
+        "direction": "上昇",
+        "asOf": "2026-12-08"
       },
       "fx": {
         "usdJpy": {
-          "value": 160.38,
+          "value": 160.43,
           "status": "取得済み",
           "direction": "円高",
-          "asOf": "2026-12-07"
+          "asOf": "2026-12-08"
         },
         "eurJpy": {
-          "value": 174.38,
+          "value": 174.31,
           "status": "取得済み",
           "direction": "円安",
-          "asOf": "2026-12-07"
+          "asOf": "2026-12-08"
         }
       },
       "usMarket": {
@@ -517,10 +514,10 @@
           "asOf": null
         },
         "us10y": {
-          "value": 5.08,
+          "value": 5.01,
           "status": "取得済み",
-          "direction": "上昇",
-          "asOf": "2026-12-03"
+          "direction": "低下",
+          "asOf": "2026-12-04"
         }
       },
       "commodities": {
@@ -1145,7 +1142,7 @@
         }
       ],
       "advanceDecline": "25日 98.83 (中立) / 15日 88.57 (中立) / 10日 134.25 (過熱) / 6日 125.17 (過熱)。10日・6日が120超で過熱。",
-      "vixSqRisk": "VIX 21.70、MACDはデッドクロス継続。メジャーSQ日を算出できず要確認。 SQ荒れ警戒は低い。"
+      "vixSqRisk": "VIX 23.26、MACDはデッドクロス継続。メジャーSQ日を算出できず要確認。 SQ荒れ警戒は低い。"
     },
     "technical": {
       "action": "見送り",
@@ -1167,11 +1164,11 @@
         "USD/JPYは円高方向。輸出大型の戻りの弱さを確認。",
         "バンドウォーク判定: 通常",
         "大暴落リスク: 高。空売り不足、信用買い圧力、評価損、テクニカル悪化が重なる大暴落条件を強く警戒。",
-        "VIX/SQリスク: VIX 21.70、MACDはデッドクロス継続。メジャーSQ日を算出できず要確認。 SQ荒れ警戒は低い。"
+        "VIX/SQリスク: VIX 23.26、MACDはデッドクロス継続。メジャーSQ日を算出できず要確認。 SQ荒れ警戒は低い。"
       ]
     },
     "ratio": {
-      "ntTrend": "TOPIX優位",
+      "ntTrend": "要確認",
       "bias": "弱気寄り"
     },
     "diagnosis": []
