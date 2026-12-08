@@ -1,7 +1,7 @@
 {
   "status": "observed",
   "data_scope": "自動銘柄診断の対象銘柄のみ。全上場銘柄の網羅一覧ではありません。",
-  "as_of": "2026-12-08",
+  "as_of": "2026-12-09",
   "cross": "ALL",
   "match_count": 0,
   "records": []
