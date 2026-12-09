@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T15:44:43.013Z",
+  "generatedAt": "2026-12-09T21:22:41.591Z",
   "asOf": "2026-12-10",
-  "updatedAt": "2026/12/10 0:15:41",
+  "updatedAt": "2026/12/10 6:04:50",
   "matched": 0,
   "total": 6,
   "summary": "自動取得できた範囲では、上昇条件の積み上がりはまだ限定的。",
@@ -39,7 +39,7 @@
     {
       "label": "原油スプレッド",
       "status": "未達",
-      "value": "約11.56ドル"
+      "value": "約17.15ドル"
     }
   ],
   "trend": {
@@ -71,16 +71,16 @@
       "買い理由が曖昧な銘柄"
     ],
     "watch": [
-      "日経平均先物(CME円建て): 60,200.00 / +0.97% / 上昇",
-      "NASDAQ: 24,134.48 / +0.45% / 上昇",
-      "SOX指数: 9,147.45 / +2.39% / 上昇",
+      "日経平均先物(CME円建て): 60,170.00 / +0.92% / 上昇",
+      "NASDAQ: 24,063.38 / +0.16% / 上昇",
+      "SOX指数: 9,228.14 / +3.29% / 上昇",
       "イベント通過後に、主役が続くのか対角へ資金が移るのかを確認。",
       "グロースへ寄せる場合は、出来高増と決算通過を必須条件にする。"
     ]
   },
   "bondYieldEquityContext": {
     "asOfDate": "2026-12-10",
-    "updatedAt": "2026/12/10 0:15:41",
+    "updatedAt": "2026/12/10 6:04:50",
     "status": "ready",
     "mode": "shadow",
     "scoreApplied": false,
@@ -93,33 +93,33 @@
     "rates": {
       "us": {
         "2y": {
-          "value": 4.83,
-          "observationDate": "2026-12-08",
-          "direction": "横ばい",
+          "value": 4.78,
+          "observationDate": "2026-12-09",
+          "direction": "低下",
           "changeBp": {
-            "oneDay": 4,
-            "fiveDay": -1,
-            "twentyDay": 32
+            "oneDay": -5,
+            "fiveDay": -8,
+            "twentyDay": 22
           }
         },
         "10y": {
-          "value": 5.01,
-          "observationDate": "2026-12-08",
+          "value": 4.92,
+          "observationDate": "2026-12-09",
           "direction": "低下",
           "changeBp": {
-            "oneDay": 0,
-            "fiveDay": -5,
-            "twentyDay": 15
+            "oneDay": -9,
+            "fiveDay": -15,
+            "twentyDay": 4
           }
         },
         "30y": {
-          "value": 5.38,
-          "observationDate": "2026-12-08",
-          "direction": "横ばい",
+          "value": 5.31,
+          "observationDate": "2026-12-09",
+          "direction": "低下",
           "changeBp": {
-            "oneDay": 1,
-            "fiveDay": -3,
-            "twentyDay": 12
+            "oneDay": -7,
+            "fiveDay": -11,
+            "twentyDay": 5
           }
         }
       },
@@ -179,22 +179,22 @@
     "curves": {
       "us2y10y": {
         "label": "米国2年-10年",
-        "spreadBp": 18,
-        "direction": "横ばい",
+        "spreadBp": 14,
+        "direction": "フラット化",
         "changeBp": {
           "oneDay": -4,
-          "fiveDay": -4,
-          "twentyDay": -17
+          "fiveDay": -7,
+          "twentyDay": -18
         }
       },
       "us10y30y": {
         "label": "米国10年-30年",
-        "spreadBp": 37,
+        "spreadBp": 39,
         "direction": "横ばい",
         "changeBp": {
-          "oneDay": 1,
-          "fiveDay": 2,
-          "twentyDay": -3
+          "oneDay": 2,
+          "fiveDay": 4,
+          "twentyDay": 1
         }
       },
       "japan2y10y": {
@@ -229,18 +229,20 @@
       }
     },
     "currency": {
-      "usdJpy": 161.16,
-      "changePct": 0.52,
+      "usdJpy": 161.11,
+      "changePct": 0.49,
       "direction": "円安"
     },
     "marketImpact": {
       "tailwind": [
+        "AI・半導体",
+        "成長株",
         "自動車・電機など輸出大型株",
         "半導体・AI"
       ],
       "headwind": [],
       "watch": [
-        "金利変化が小さいため、指数・業種別の実際の資金移動を優先"
+        "米長期金利低下がリスクオフ起点なら、VIXと株価反応を優先"
       ],
       "scoringPolicy": "試験運用中のため点数へ反映しません。"
     },
@@ -1137,7 +1139,7 @@
         }
       ],
       "advanceDecline": "25日 101.42 (中立) / 15日 99.31 (中立) / 10日 120.97 (過熱) / 6日 113.35 (中立)。10日が120超で過熱。",
-      "vixSqRisk": "VIX 20.69、MACDはデッドクロス継続。メジャーSQ日を算出できず要確認。 SQ荒れ警戒は低い。"
+      "vixSqRisk": "VIX 21.50、MACDはデッドクロス継続。メジャーSQ日を算出できず要確認。 SQ荒れ警戒は低い。"
     },
     "technical": {
       "action": "見送り",
@@ -1158,7 +1160,7 @@
         "投資主体別では海外投資家が売り越し（-3,948.1億円）で上値の重さを確認。",
         "バンドウォーク判定: 通常",
         "大暴落リスク: 中。現時点の自動取得範囲では大暴落条件の重なりは限定的。",
-        "VIX/SQリスク: VIX 20.69、MACDはデッドクロス継続。メジャーSQ日を算出できず要確認。 SQ荒れ警戒は低い。",
+        "VIX/SQリスク: VIX 21.50、MACDはデッドクロス継続。メジャーSQ日を算出できず要確認。 SQ荒れ警戒は低い。",
         "ダイバージェンス: 明確な逆行なし（弱気5点 / 強気6点）。"
       ]
     },

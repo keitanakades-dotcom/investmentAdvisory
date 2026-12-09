@@ -1,20 +1,20 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T15:44:42.945Z",
+  "generatedAt": "2026-12-09T21:22:41.548Z",
   "asOf": "2026-12-10",
-  "updatedAt": "2026/12/10 0:15:41",
+  "updatedAt": "2026/12/10 6:04:50",
   "marketState": "様子見",
   "summary": "自動取得できた範囲では、上昇条件の積み上がりはまだ限定的。",
   "marketView": "要確認を追い風にしつつ、夜間市場は強気として、信用倍率、海外資金、NT倍率、25日線、出来高の向きを確認します。今日の候補抽出は守り・現金厚めを重心にし、テクニカルは見送りの補助として使います。",
   "caution": "日本証券金融の制度信用取引貸借残高(東証全体レベルの信用売り残を、各銘柄の融券残高株数×基準価格で金額換算し、全銘柄合計したもの)は条件未達、日経レバ信用倍率は条件未達、日本株の優位性(米国株比較)は要確認、日経平均理論値(EPS)は条件未達、海外投資家の売買は要確認、WTI-Brentスプレッドは条件未達。",
   "actions": [
-    "夜間市場: 強気寄り。日経平均先物(CME円建て): 60,200.00 / +0.97% / 上昇。NASDAQ: 24,134.48 / +0.45% / 上昇。SOX指数: 9,147.45 / +2.39% / 上昇。USD/JPY: 161.160円 / +0.52% / 円安。米10年債利回り: 5.01% / 0.0bp / 横ばい。",
+    "夜間市場: 強気寄り。日経平均先物(CME円建て): 60,170.00 / +0.92% / 上昇。NASDAQ: 24,063.38 / +0.16% / 上昇。SOX指数: 9,228.14 / +3.29% / 上昇。USD/JPY: 161.110円 / +0.49% / 円安。米10年債利回り: 5.01% / 0.0bp / 横ばい。",
     "金利・為替の資金循環: 金利方向は中立。5営業日の変化は限定的。株価・出来高・業種別反応を優先。（シャドー運用・点数反映なし）",
-    "主戦略: 守り・現金厚め。夜間市場: 強気寄り。日経平均先物(CME円建て): 60,200.00 / +0.97% / 上昇。NASDAQ: 24,134.48 / +0.45% / 上昇。SOX指数: 9,147.45 / +2.39% / 上昇。USD/JPY: 161.160円 / +0.52% / 円安。米10年債利回り: 5.01% / 0.0bp / 横ばい。",
+    "主戦略: 守り・現金厚め。夜間市場: 強気寄り。日経平均先物(CME円建て): 60,170.00 / +0.92% / 上昇。NASDAQ: 24,063.38 / +0.16% / 上昇。SOX指数: 9,228.14 / +3.29% / 上昇。USD/JPY: 161.110円 / +0.49% / 円安。米10年債利回り: 5.01% / 0.0bp / 横ばい。",
     "保有株の優先確認: 損失限定・縮小候補: 7416 はるやまホールディングス・4661 オリエンタルランド・7203 トヨタ自動車 最大リスク: 4661 オリエンタルランド 信用100株。含み損益 ▲14,400円 (▲3.8%)。テーマ性が残っても、信用100株は依然重い。戻りで整理する戦略を持つ必要があります。",
     "新規候補の扱い: サテライトは候補を絞り、イベント通過と出来高確認後に判断。",
     "避ける行動: 新規大玉・信用でのイベント跨ぎ・薄商い銘柄・買い理由が曖昧な銘柄",
-    "今日の確認条件: 日経平均先物(CME円建て): 60,200.00 / +0.97% / 上昇 / NASDAQ: 24,134.48 / +0.45% / 上昇 / SOX指数: 9,147.45 / +2.39% / 上昇",
+    "今日の確認条件: 日経平均先物(CME円建て): 60,170.00 / +0.92% / 上昇 / NASDAQ: 24,063.38 / +0.16% / 上昇 / SOX指数: 9,228.14 / +3.29% / 上昇",
     "日柄・テクニカル: ポイントの日。相場のエネルギーが方向転換または加速として出るか確認。テクニカルは見送りを補助材料にする。"
   ],
   "dailyPolicy": {
@@ -35,7 +35,7 @@
       "買い理由が曖昧な銘柄"
     ],
     "reasons": [
-      "夜間市場: 強気寄り。日経平均先物(CME円建て): 60,200.00 / +0.97% / 上昇。NASDAQ: 24,134.48 / +0.45% / 上昇。SOX指数: 9,147.45 / +2.39% / 上昇。USD/JPY: 161.160円 / +0.52% / 円安。米10年債利回り: 5.01% / 0.0bp / 横ばい。",
+      "夜間市場: 強気寄り。日経平均先物(CME円建て): 60,170.00 / +0.92% / 上昇。NASDAQ: 24,063.38 / +0.16% / 上昇。SOX指数: 9,228.14 / +3.29% / 上昇。USD/JPY: 161.110円 / +0.49% / 円安。米10年債利回り: 5.01% / 0.0bp / 横ばい。",
       "NT倍率はTOPIX優位で、金融・バリュー・幅広い銘柄群も確認。",
       "25日線乖離は-0.41%で、過熱は限定的。",
       "イベント負荷は高め: 投資カレンダー ポイントの日 12/9。",
@@ -45,9 +45,9 @@
       "当落レシオは過熱。追い買いより押し目と出来高確認。"
     ],
     "watchConditions": [
-      "日経平均先物(CME円建て): 60,200.00 / +0.97% / 上昇",
-      "NASDAQ: 24,134.48 / +0.45% / 上昇",
-      "SOX指数: 9,147.45 / +2.39% / 上昇",
+      "日経平均先物(CME円建て): 60,170.00 / +0.92% / 上昇",
+      "NASDAQ: 24,063.38 / +0.16% / 上昇",
+      "SOX指数: 9,228.14 / +3.29% / 上昇",
       "イベント通過後に、主役が続くのか対角へ資金が移るのかを確認。",
       "25日線乖離、出来高、NT倍率、外部相場メモの視点タグを毎朝更新。",
       "グロースへ寄せる場合は、出来高増と決算通過を必須条件にする。",
@@ -63,13 +63,13 @@
       "NT倍率: TOPIX優位",
       "市場スタイル得点: 大型3 / グロース4 / 対角12 / 守り9",
       "6条件は0 / 6で、守りを優先。",
-      "夜間市場: 強気寄り。日経平均先物(CME円建て): 60,200.00 / +0.97% / 上昇。NASDAQ: 24,134.48 / +0.45% / 上昇。SOX指数: 9,147.45 / +2.39% / 上昇。USD/JPY: 161.160円 / +0.52% / 円安。米10年債利回り: 5.01% / 0.0bp / 横ばい。",
+      "夜間市場: 強気寄り。日経平均先物(CME円建て): 60,170.00 / +0.92% / 上昇。NASDAQ: 24,063.38 / +0.16% / 上昇。SOX指数: 9,228.14 / +3.29% / 上昇。USD/JPY: 161.110円 / +0.49% / 円安。米10年債利回り: 5.01% / 0.0bp / 横ばい。",
       "NT倍率はTOPIX優位で、金融・バリュー・幅広い銘柄群も確認。"
     ]
   },
   "bondYieldEquityContext": {
     "asOfDate": "2026-12-10",
-    "updatedAt": "2026/12/10 0:15:41",
+    "updatedAt": "2026/12/10 6:04:50",
     "status": "ready",
     "mode": "shadow",
     "scoreApplied": false,
@@ -82,33 +82,33 @@
     "rates": {
       "us": {
         "2y": {
-          "value": 4.83,
-          "observationDate": "2026-12-08",
-          "direction": "横ばい",
+          "value": 4.78,
+          "observationDate": "2026-12-09",
+          "direction": "低下",
           "changeBp": {
-            "oneDay": 4,
-            "fiveDay": -1,
-            "twentyDay": 32
+            "oneDay": -5,
+            "fiveDay": -8,
+            "twentyDay": 22
           }
         },
         "10y": {
-          "value": 5.01,
-          "observationDate": "2026-12-08",
+          "value": 4.92,
+          "observationDate": "2026-12-09",
           "direction": "低下",
           "changeBp": {
-            "oneDay": 0,
-            "fiveDay": -5,
-            "twentyDay": 15
+            "oneDay": -9,
+            "fiveDay": -15,
+            "twentyDay": 4
           }
         },
         "30y": {
-          "value": 5.38,
-          "observationDate": "2026-12-08",
-          "direction": "横ばい",
+          "value": 5.31,
+          "observationDate": "2026-12-09",
+          "direction": "低下",
           "changeBp": {
-            "oneDay": 1,
-            "fiveDay": -3,
-            "twentyDay": 12
+            "oneDay": -7,
+            "fiveDay": -11,
+            "twentyDay": 5
           }
         }
       },
@@ -168,22 +168,22 @@
     "curves": {
       "us2y10y": {
         "label": "米国2年-10年",
-        "spreadBp": 18,
-        "direction": "横ばい",
+        "spreadBp": 14,
+        "direction": "フラット化",
         "changeBp": {
           "oneDay": -4,
-          "fiveDay": -4,
-          "twentyDay": -17
+          "fiveDay": -7,
+          "twentyDay": -18
         }
       },
       "us10y30y": {
         "label": "米国10年-30年",
-        "spreadBp": 37,
+        "spreadBp": 39,
         "direction": "横ばい",
         "changeBp": {
-          "oneDay": 1,
-          "fiveDay": 2,
-          "twentyDay": -3
+          "oneDay": 2,
+          "fiveDay": 4,
+          "twentyDay": 1
         }
       },
       "japan2y10y": {
@@ -218,18 +218,20 @@
       }
     },
     "currency": {
-      "usdJpy": 161.16,
-      "changePct": 0.52,
+      "usdJpy": 161.11,
+      "changePct": 0.49,
       "direction": "円安"
     },
     "marketImpact": {
       "tailwind": [
+        "AI・半導体",
+        "成長株",
         "自動車・電機など輸出大型株",
         "半導体・AI"
       ],
       "headwind": [],
       "watch": [
-        "金利変化が小さいため、指数・業種別の実際の資金移動を優先"
+        "米長期金利低下がリスクオフ起点なら、VIXと株価反応を優先"
       ],
       "scoringPolicy": "試験運用中のため点数へ反映しません。"
     },
@@ -240,7 +242,7 @@
     "sources": []
   },
   "marketThemeContext": {
-    "asOf": "2026-12-10 / 2026/12/10 0:15:41",
+    "asOf": "2026-12-10 / 2026/12/10 6:04:50",
     "sourceStatus": "取得済み",
     "rankingContextSummary": "更新待ち",
     "marketBreadth": {
@@ -431,6 +433,49 @@
         ]
       },
       {
+        "name": "内需・ディフェンシブ",
+        "themeGroup": "個別テーマ",
+        "score": 90,
+        "rank": "有望テーマ",
+        "continuity": "高い",
+        "candidatePolicy": "値上がり率、出来高、売買代金、関連銘柄3銘柄以上の広がりを確認。",
+        "buyArea": "2875 東洋水産(株) を基準に、11,800円前後の押し目確認",
+        "profitArea": "12,800円前後から短期利確または逆指値引き上げを検討",
+        "stopArea": "11,400円割れはテーマ失速または押し目失敗として再確認",
+        "risks": [
+          "変動率が高く、買い候補ではなくボラティリティ警戒として確認。",
+          "値下がり率ランキングに同一テーマが複数あり、資金流出または投げ売りを確認。",
+          "テーマ判定は業種・事業内容の補完であり、資金流入は出来高・ランキングで再確認。"
+        ],
+        "leaders": [
+          {
+            "code": "2875",
+            "name": "東洋水産(株)",
+            "role": "主役"
+          },
+          {
+            "code": "4563",
+            "name": "アンジェス(株)",
+            "role": "主役"
+          },
+          {
+            "code": "4582",
+            "name": "シンバイオ製薬(株)",
+            "role": "主役"
+          },
+          {
+            "code": "4890",
+            "name": "(株)坪田ラボ",
+            "role": "主役"
+          },
+          {
+            "code": "504A",
+            "name": "イノバセル(株)",
+            "role": "主役"
+          }
+        ]
+      },
+      {
         "name": "TOPIX主力・大型",
         "themeGroup": "個別テーマ",
         "score": 88,
@@ -470,49 +515,6 @@
             "code": "7267",
             "name": "本田技研工業",
             "role": "連想"
-          }
-        ]
-      },
-      {
-        "name": "内需・ディフェンシブ",
-        "themeGroup": "個別テーマ",
-        "score": 85,
-        "rank": "有望テーマ",
-        "continuity": "高い",
-        "candidatePolicy": "値上がり率、出来高、売買代金、関連銘柄3銘柄以上の広がりを確認。",
-        "buyArea": "2875 東洋水産(株) を基準に、11,800円前後の押し目確認",
-        "profitArea": "12,800円前後から短期利確または逆指値引き上げを検討",
-        "stopArea": "11,400円割れはテーマ失速または押し目失敗として再確認",
-        "risks": [
-          "変動率が高く、買い候補ではなくボラティリティ警戒として確認。",
-          "値下がり率ランキングに同一テーマが複数あり、資金流出または投げ売りを確認。",
-          "テーマ判定は業種・事業内容の補完であり、資金流入は出来高・ランキングで再確認。"
-        ],
-        "leaders": [
-          {
-            "code": "2875",
-            "name": "東洋水産(株)",
-            "role": "主役"
-          },
-          {
-            "code": "4563",
-            "name": "アンジェス(株)",
-            "role": "主役"
-          },
-          {
-            "code": "4582",
-            "name": "シンバイオ製薬(株)",
-            "role": "主役"
-          },
-          {
-            "code": "4890",
-            "name": "(株)坪田ラボ",
-            "role": "主役"
-          },
-          {
-            "code": "504A",
-            "name": "イノバセル(株)",
-            "role": "主役"
           }
         ]
       },
@@ -689,8 +691,8 @@
       "includeThemes": [
         "AI・半導体・データセンター",
         "電気機器・機械",
-        "TOPIX主力・大型",
         "内需・ディフェンシブ",
+        "TOPIX主力・大型",
         "IP・内需・インバウンド",
         "建設・不動産"
       ],
@@ -724,7 +726,7 @@
     }
   },
   "marketRotationContext": {
-    "asOf": "2026-12-10 / 2026/12/10 0:15:41",
+    "asOf": "2026-12-10 / 2026/12/10 6:04:50",
     "status": "見送り",
     "marketStyle": "TOPIX・バリュー優位",
     "risks": [
@@ -757,6 +759,13 @@
         "group": "個別テーマ"
       },
       {
+        "name": "内需・ディフェンシブ",
+        "score": 90,
+        "concentrationScore": 90,
+        "rank": "有望テーマ",
+        "group": "個別テーマ"
+      },
+      {
         "name": "AI・半導体・データセンター",
         "score": 88,
         "concentrationScore": 88,
@@ -767,13 +776,6 @@
         "name": "TOPIX主力・大型",
         "score": 88,
         "concentrationScore": 88,
-        "rank": "有望テーマ",
-        "group": "個別テーマ"
-      },
-      {
-        "name": "内需・ディフェンシブ",
-        "score": 85,
-        "concentrationScore": 85,
         "rank": "有望テーマ",
         "group": "個別テーマ"
       },
@@ -847,14 +849,14 @@
     ]
   },
   "sectorRotationContext": {
-    "asOf": "2026-12-10 / 2026/12/10 0:15:41",
+    "asOf": "2026-12-10 / 2026/12/10 6:04:50",
     "marketStyle": "TOPIX・バリュー優位",
     "note": "セクター内で主役、二次・三次受益者、出遅れへ資金が波及しているかを確認し、個別銘柄スコアへ渡す。",
     "sectors": [
       {
         "name": "資源・非鉄・素材",
-        "score": 58,
-        "propagationScore": 58,
+        "score": 60,
+        "propagationScore": 60,
         "label": "監視",
         "currentWave": "主役中心"
       },
@@ -867,15 +869,15 @@
       },
       {
         "name": "内需・ディフェンシブ",
-        "score": 39,
-        "propagationScore": 39,
+        "score": 45,
+        "propagationScore": 45,
         "label": "見送り",
         "currentWave": "出遅れ監視"
       },
       {
         "name": "IP・内需・インバウンド",
-        "score": 25,
-        "propagationScore": 25,
+        "score": 34,
+        "propagationScore": 34,
         "label": "見送り",
         "currentWave": "主役中心"
       },
@@ -902,8 +904,8 @@
       },
       {
         "name": "化学・ヘルスケア",
-        "score": 7,
-        "propagationScore": 7,
+        "score": 0,
+        "propagationScore": 0,
         "label": "見送り",
         "currentWave": "出遅れ監視"
       },
@@ -1538,10 +1540,10 @@
       "market": "確認中",
       "industry": "保険業",
       "referencePrice": null,
-      "score": 25,
+      "score": 17,
       "rating": "見送り",
       "action": "監視",
-      "summary": "見送り評価（行動25点 / 企業68点 / 今買う0点） / 需給は中立 / 保有/注目理由は再確認 / 現物のため支持線確認で余裕を持って判断 / 属性: プライム / 保険業 / TOPIX Core30 / 地合い: 様子見 / ダイバージェンス: 弱気 / 高値追い禁止 / 信用需給・壁: 弱気 / 新規買い見送り。保有株は戻り売り、支持線割れ、出来高増の陰線で縮小を検討。 / 波動: A波〜C波移行警戒 / 利益確定 / 値幅観測: N値 760円 / 余地 29.1% / フィボナッチ: 上昇押し目 / 支持候補 576円 / 一致度 77点 / 決算: EDINETデータ待ちのため総合スコアへ未反映 / 押し目スクリーニング: SCREENING_ONLY / STOP_GATE / FO・SB 5点 / 三段階選定: 見送り",
+      "summary": "見送り評価（行動17点 / 企業48点 / 今買う0点） / 業績に注意 / 需給は中立 / 保有/注目理由は再確認 / 現物のため支持線確認で余裕を持って判断 / 属性: プライム / 保険業 / TOPIX Core30 / 地合い: 様子見 / ダイバージェンス: 弱気 / 高値追い禁止 / 信用需給・壁: 弱気 / 新規買い見送り。保有株は戻り売り、支持線割れ、出来高増の陰線で縮小を検討。 / 波動: A波〜C波移行警戒 / 利益確定 / 値幅観測: N値 760円 / 余地 29.1% / フィボナッチ: 上昇押し目 / 支持候補 576円 / 一致度 77点 / 決算: null点（基準日 2026-03-31 / 充足 68.4%） / 押し目スクリーニング: SCREENING_ONLY / STOP_GATE / FO・SB 5点 / 三段階選定: 見送り",
       "elliottWaveContext": {
         "asOf": "2026-12-07",
         "currentWave": "A波〜C波移行警戒",
@@ -1558,7 +1560,7 @@
           "role": "コア候補",
           "fundFlow": "資金集中テーマ中心",
           "rotationStage": "資金流入前",
-          "rotationScore": 59
+          "rotationScore": 57
         },
         "stockWave": {
           "wave": "A波〜C波移行警戒",
@@ -5312,7 +5314,7 @@
       "score": 0,
       "rating": "見送り",
       "action": "監視",
-      "summary": "見送り評価（総合70点 / 行動0点 / 企業93点 / 今買う0点） / 業績面は強い / 需給は中立 / 保有/注目理由は再確認 / 現物のため支持線確認で余裕を持って判断 / 属性: プライム / 輸送用機器 / TOPIX Large70 / 地合い: 様子見 / ダイバージェンス: なし / 通常監視 / 信用期日需給: 中 / 今買う評価 0点 / 信用需給・壁: やや弱気 / 追い買い禁止。需給の壁突破、信用買残減少、出来高を伴う陽線を待つ。 / 波動: 第3波初期候補 / 保有 / 値幅観測: N値 2,214円 / 余地 12.8% / フィボナッチ: 下降戻り / 支持候補 1,925円 / 一致度 83点 / 決算: 92点（基準日 2026-03-31 / 充足 73.7%） / 押し目スクリーニング: SCREENING_ONLY / SCREENING_ONLY / FO・SB 30点 / 三段階選定: 見送り",
+      "summary": "見送り評価（総合67点 / 行動0点 / 企業93点 / 今買う0点） / 業績面は強い / 需給は中立 / 保有/注目理由は再確認 / 現物のため支持線確認で余裕を持って判断 / 属性: プライム / 輸送用機器 / TOPIX Large70 / 地合い: 様子見 / ダイバージェンス: なし / 通常監視 / 信用期日需給: 中 / 今買う評価 0点 / 信用需給・壁: 弱気 / 新規買い見送り。保有株は戻り売り、支持線割れ、出来高増の陰線で縮小を検討。 / 波動: 第3波初期候補 / 保有 / 値幅観測: N値 2,214円 / 余地 12.8% / フィボナッチ: 下降戻り / 支持候補 1,925円 / 一致度 83点 / 決算: 92点（基準日 2026-03-31 / 充足 73.7%） / 押し目スクリーニング: SCREENING_ONLY / SCREENING_ONLY / FO・SB 30点 / 三段階選定: 見送り",
       "elliottWaveContext": {
         "asOf": "2026-12-07",
         "currentWave": "第3波初期候補",
@@ -5329,7 +5331,7 @@
           "role": "コア候補",
           "fundFlow": "資金集中テーマ中心",
           "rotationStage": "見送り",
-          "rotationScore": 49
+          "rotationScore": 47
         },
         "stockWave": {
           "wave": "第3波初期候補",
@@ -5339,7 +5341,7 @@
         "alternativeScenario": "25日線割れ、雲下抜け、出来高増の陰線が出ればA波入りを優先して見直す。",
         "creditExpiryRelation": "2024-09-12〜2024-11-12",
         "capitalRotationRelation": "資金集中テーマ中心 / コア候補 / 資金循環スコア: 見送り / 段階: 見送り",
-        "technicalConsistency": "BB: 上昇バンドウォーク / MA: 75日線/100日線 ゴールデンクロス接近 / ダイバージェンス: なし / 信用需給: やや弱気",
+        "technicalConsistency": "BB: 上昇バンドウォーク / MA: 75日線/100日線 ゴールデンクロス接近 / ダイバージェンス: なし / 信用需給: 弱気",
         "priceTargetSummary": {
           "nValue": 2214,
           "eValue": 2241,
@@ -5529,7 +5531,7 @@
         "upstreamAlignment": {
           "marketCapitalRotation": "TOPIX主力・バリュー",
           "themeSectorRotation": "資金集中テーマ中心",
-          "creditSupply": "やや弱気",
+          "creditSupply": "弱気",
           "creditExpiry": "中"
         },
         "daily": {
@@ -14665,7 +14667,7 @@
           "role": "要確認",
           "fundFlow": "対象外",
           "rotationStage": "見送り",
-          "rotationScore": 44
+          "rotationScore": 46
         },
         "stockWave": {
           "wave": "波動判定の信頼度は低い",
@@ -15201,7 +15203,7 @@
           "role": "要確認",
           "fundFlow": "対象外",
           "rotationStage": "見送り",
-          "rotationScore": 45
+          "rotationScore": 47
         },
         "stockWave": {
           "wave": "A波〜C波移行警戒",
@@ -15787,6 +15789,2234 @@
           ]
         }
       }
+    },
+    {
+      "ticker": "2875",
+      "name": "東洋水産",
+      "market": "確認中",
+      "industry": "食料品",
+      "referencePrice": null,
+      "score": 1,
+      "rating": "見送り",
+      "action": "監視",
+      "summary": "見送り評価（行動1点 / 企業55点 / 今買う1点） / 需給は中立 / 保有/注目理由は再確認 / 現物のため支持線確認で余裕を持って判断 / 属性: プライム / 食料品 / TOPIX Mid400 / 地合い: 様子見 / ダイバージェンス: 弱気 / 高値追い禁止 / 信用期日需給: 要確認 / 今買う評価 1点 / 信用需給・壁: やや強気 / 出来高を伴い需給の壁を維持できるなら押し目候補。高値追いは避ける。 / 波動: 第1波〜第3波移行候補 / 保有 / 値幅観測: N値 13,890円 / 余地 15.3% / フィボナッチ: 上昇延長 / 支持候補 11,250円 / 一致度 83点 / 決算: EDINETデータ待ちのため総合スコアへ未反映 / 押し目スクリーニング: SCREENING_ONLY / SCREENING_ONLY / FO・SB 23点 / 三段階選定: 見送り",
+      "elliottWaveContext": {
+        "asOf": "2026-12-07",
+        "currentWave": "第1波〜第3波移行候補",
+        "waveConfidence": "低",
+        "score": 20,
+        "recommendedAction": "保有",
+        "marketWave": {
+          "phase": "戻り売り優勢",
+          "capitalRotation": "TOPIX主力・バリュー",
+          "rotationStatus": "要確認"
+        },
+        "sectorWave": {
+          "sector": "日次方針 守り・現金厚め",
+          "role": "要確認",
+          "fundFlow": "対象外",
+          "rotationStage": "資金流入前",
+          "rotationScore": 55
+        },
+        "stockWave": {
+          "wave": "第1波〜第3波移行候補",
+          "nextWave": "第4波または第5波",
+          "invalidation": "第1波始点またはC点を明確に割った場合は波動カウントを見直す。"
+        },
+        "alternativeScenario": "波動判定の信頼度は低い。新高値・新安値、出来高、25日線、一目雲、信用残の更新でカウントを見直す。",
+        "creditExpiryRelation": "2026-08-02〜2026-10-02",
+        "capitalRotationRelation": "対象外 / 要確認 / 資金循環スコア: 見送り / 段階: 資金流入前",
+        "technicalConsistency": "BB: 上昇バンドウォーク / MA: 75日線/100日線 ゴールデンクロス接近 / ダイバージェンス: 弱気 / 信用需給: やや強気",
+        "priceTargetSummary": {
+          "nValue": 13890,
+          "eValue": 14230,
+          "ntValue": 13560,
+          "vValue": 12160,
+          "upsideToNValuePct": 15.3,
+          "upsideToEValuePct": null,
+          "upsideToNtValuePct": null,
+          "reachedTargets": [],
+          "confluenceZones": [
+            {
+              "price": 13960,
+              "label": "N値と週足N値が近接",
+              "diffPct": 1,
+              "importance": "高"
+            },
+            {
+              "price": 14130,
+              "label": "E値と週足N値が近接",
+              "diffPct": 1.4,
+              "importance": "高"
+            }
+          ],
+          "timeTarget": "2027-02-08〜2027-02-14（中心 2027-02-11）"
+        },
+        "reasons": [
+          "市場: TOPIX主力・バリュー",
+          "セクター: 日次方針 守り・現金厚め / 要確認",
+          "バンドウォーク: 上昇バンドウォーク",
+          "N値まで15.3%",
+          "弱気ダイバージェンス（弱気7点）"
+        ],
+        "note": "エリオット波動単独では判断しない。市場・資金循環、信用需給、信用期日、値幅観測、ボリンジャーバンド、一目均衡表、RSI/MACD/出来高を統合して確認する。"
+      },
+      "ichimokuPriceTargetContext": {
+        "asOf": "2026-12-07",
+        "status": "算出済み",
+        "currentPrice": 12050,
+        "nValue": 13890,
+        "eValue": 14230,
+        "ntValue": 13560,
+        "vValue": 12160,
+        "upsideToNValuePct": 15.3,
+        "upsideToEValuePct": 18,
+        "upsideToNtValuePct": 12.5,
+        "downsideToCValuePct": -4.7,
+        "riskReward": 3.26,
+        "targetRating": "★★★★★",
+        "reachedTargets": [],
+        "profitTakingCandidate": false,
+        "buyCandidate": true,
+        "daily": {
+          "timeframe": "日足",
+          "status": "算出済み",
+          "confidence": "低",
+          "anchors": {
+            "a": {
+              "date": "2026-10-02",
+              "price": 9415
+            },
+            "b": {
+              "date": "2026-12-07",
+              "price": 11820
+            },
+            "c": {
+              "date": "2026-12-07",
+              "price": 11490
+            },
+            "incompletePullback": {
+              "date": "要確認",
+              "price": null
+            }
+          },
+          "targets": {
+            "n": {
+              "price": 13890,
+              "formula": "C + (B - A)",
+              "reached": false
+            },
+            "e": {
+              "price": 14230,
+              "formula": "B + (B - A)",
+              "reached": false
+            },
+            "nt": {
+              "price": 13560,
+              "formula": "C + (C - A)",
+              "reached": false
+            },
+            "v": {
+              "price": 12160,
+              "formula": "B + (B - C)",
+              "reached": false
+            }
+          },
+          "upside": {
+            "n": 15.3,
+            "e": 18,
+            "nt": 12.5,
+            "v": 0.9
+          },
+          "timeTarget": {
+            "status": "暫定算出",
+            "window": "2027-02-08〜2027-02-14（中心 2027-02-11）",
+            "note": "一目均衡表の時間論は日柄の目安。価格到達を保証せず、出来高・需給・市場構造で再確認する。"
+          }
+        },
+        "weekly": {
+          "timeframe": "週足",
+          "status": "算出済み",
+          "confidence": "中",
+          "anchors": {
+            "a": {
+              "date": "2025-04-11",
+              "price": 7535
+            },
+            "b": {
+              "date": "2026-03-06",
+              "price": 12150
+            },
+            "c": {
+              "date": "2026-10-02",
+              "price": 9415
+            },
+            "incompletePullback": null
+          },
+          "targets": {
+            "n": {
+              "price": 14030,
+              "formula": "C + (B - A)",
+              "reached": false
+            },
+            "e": {
+              "price": 16760,
+              "formula": "B + (B - A)",
+              "reached": false
+            },
+            "nt": {
+              "price": 11300,
+              "formula": "C + (C - A)",
+              "reached": true
+            },
+            "v": {
+              "price": 14880,
+              "formula": "B + (B - C)",
+              "reached": false
+            }
+          },
+          "upside": {
+            "n": 16.4,
+            "e": 39.1,
+            "nt": -6.3,
+            "v": 23.5
+          },
+          "timeTarget": {
+            "status": "暫定算出",
+            "window": "2027-08-24〜2027-08-30（中心 2027-08-27）",
+            "note": "一目均衡表の時間論は日柄の目安。価格到達を保証せず、出来高・需給・市場構造で再確認する。"
+          }
+        },
+        "sixtyMinute": {
+          "timeframe": "60分足",
+          "status": "未取得",
+          "note": "現在の自動診断データは日足中心のため、60分足の値幅観測はTradingView等で別途確認。"
+        },
+        "confluenceZones": [
+          {
+            "price": 13960,
+            "label": "N値と週足N値が近接",
+            "diffPct": 1,
+            "importance": "高"
+          },
+          {
+            "price": 14130,
+            "label": "E値と週足N値が近接",
+            "diffPct": 1.4,
+            "importance": "高"
+          }
+        ],
+        "timeTarget": {
+          "status": "暫定算出",
+          "window": "2027-02-08〜2027-02-14（中心 2027-02-11）",
+          "note": "一目均衡表の時間論は日柄の目安。価格到達を保証せず、出来高・需給・市場構造で再確認する。"
+        },
+        "updateRule": "新しい高値・安値が形成されたらN値・E値・NT値・V値を再計算する。"
+      },
+      "fibonacciContext": {
+        "asOf": "2026-12-07",
+        "status": "算出済み",
+        "directionalBias": "上昇延長",
+        "considerationStatus": "見送り",
+        "confluenceScore": 83,
+        "confidence": "高",
+        "currentPrice": {
+          "value": 12050,
+          "quoteDate": "2026-12-07",
+          "stale": false
+        },
+        "upstreamAlignment": {
+          "marketCapitalRotation": "TOPIX主力・バリュー",
+          "themeSectorRotation": "対象外",
+          "creditSupply": "やや強気",
+          "creditExpiry": "要確認"
+        },
+        "daily": {
+          "timeframe": "日足",
+          "direction": "up",
+          "status": "算出済み",
+          "confidence": "低",
+          "anchor": {
+            "a": {
+              "label": "A 起点安値",
+              "date": "2026-10-02",
+              "price": 9415
+            },
+            "b": {
+              "label": "B 主要高値",
+              "date": "2026-12-07",
+              "price": 11820
+            },
+            "c": null,
+            "status": "provisional",
+            "selectedReason": "日足直近120本の主要高安を時系列で選定。C未形成のため拡張値は暫定停止。",
+            "recalculatedAt": "2026-12-07"
+          },
+          "retracement": {
+            "23.6": {
+              "price": 11250,
+              "distancePct": -6.6,
+              "role": "support"
+            },
+            "38.2": {
+              "price": 10900,
+              "distancePct": -9.5,
+              "role": "support"
+            },
+            "50.0": {
+              "price": 10620,
+              "distancePct": -11.9,
+              "role": "support"
+            },
+            "61.8": {
+              "price": 10330,
+              "distancePct": -14.2,
+              "role": "support"
+            },
+            "78.6": {
+              "price": 9930,
+              "distancePct": -17.6,
+              "role": "support"
+            }
+          },
+          "extension": {},
+          "nearestLevel": {
+            "type": "retracement",
+            "ratio": "23.6%",
+            "price": 11250,
+            "distancePct": -6.6
+          },
+          "atr14": 279.6,
+          "notes": [
+            "最新のC点が未確定のため信頼度を下げています。",
+            "新しい高値・安値、波動変更、壁ドン、信用期日後の安値形成で再計算します。"
+          ]
+        },
+        "weekly": {
+          "timeframe": "週足",
+          "direction": "up",
+          "status": "算出済み",
+          "confidence": "中",
+          "anchor": {
+            "a": {
+              "label": "A 起点安値",
+              "date": "2025-04-11",
+              "price": 7535
+            },
+            "b": {
+              "label": "B 主要高値",
+              "date": "2026-03-06",
+              "price": 12150
+            },
+            "c": {
+              "label": "C 押し目安値",
+              "date": "2026-10-02",
+              "price": 9415
+            },
+            "status": "confirmed",
+            "selectedReason": "週足直近120本の主要高安を時系列で選定。C形成後は新高値・新安値で再計算。",
+            "recalculatedAt": "2026-12-07"
+          },
+          "retracement": {
+            "23.6": {
+              "price": 11060,
+              "distancePct": -8.2,
+              "role": "support"
+            },
+            "38.2": {
+              "price": 10380,
+              "distancePct": -13.8,
+              "role": "support"
+            },
+            "50.0": {
+              "price": 9840,
+              "distancePct": -18.3,
+              "role": "support"
+            },
+            "61.8": {
+              "price": 9296,
+              "distancePct": -22.9,
+              "role": "support"
+            },
+            "78.6": {
+              "price": 8522,
+              "distancePct": -29.3,
+              "role": "support"
+            }
+          },
+          "extension": {
+            "100.0": {
+              "price": 14030,
+              "distancePct": 16.4,
+              "role": "target"
+            },
+            "127.2": {
+              "price": 15280,
+              "distancePct": 26.8,
+              "role": "target"
+            },
+            "161.8": {
+              "price": 16880,
+              "distancePct": 40.1,
+              "role": "target"
+            },
+            "200.0": {
+              "price": 18640,
+              "distancePct": 54.7,
+              "role": "target"
+            },
+            "261.8": {
+              "price": 21490,
+              "distancePct": 78.3,
+              "role": "target"
+            }
+          },
+          "nearestLevel": {
+            "type": "retracement",
+            "ratio": "23.6%",
+            "price": 11060,
+            "distancePct": -8.2
+          },
+          "atr14": 597.1,
+          "notes": [
+            "新しい高値・安値、波動変更、壁ドン、信用期日後の安値形成で再計算します。"
+          ]
+        },
+        "sixtyMinute": {
+          "timeframe": "60分足",
+          "direction": "unclear",
+          "status": "未取得",
+          "confidence": "低",
+          "anchor": {
+            "a": null,
+            "b": null,
+            "c": null,
+            "status": "unknown",
+            "selectedReason": "60分足OHLCVは現在の自動診断で未取得。",
+            "recalculatedAt": "要確認"
+          },
+          "retracement": {},
+          "extension": {},
+          "nearestLevel": null,
+          "atr14": null,
+          "notes": [
+            "TradingView等で日足候補帯への反応を確認します。"
+          ]
+        },
+        "nearestLevel": {
+          "type": "retracement",
+          "ratio": "23.6%",
+          "price": 11250,
+          "distancePct": -6.6
+        },
+        "nearestSupport": {
+          "price": 11250,
+          "zoneLow": null,
+          "zoneHigh": null,
+          "role": "support",
+          "confirmed": false,
+          "importance": "要確認",
+          "evidence": [
+            "日足23.6%リトレースメント"
+          ]
+        },
+        "nearestResistance": {
+          "price": 13960,
+          "zoneLow": 13860,
+          "zoneHigh": 14060,
+          "role": "target",
+          "confirmed": true,
+          "importance": "中",
+          "evidence": [
+            "N値",
+            "週足100.0%エクステンション"
+          ]
+        },
+        "confluenceZones": [
+          {
+            "price": 10950,
+            "zoneLow": 10860,
+            "zoneHigh": 11090,
+            "role": "support",
+            "confirmed": true,
+            "importance": "高",
+            "evidence": [
+              "25日線",
+              "日足38.2%リトレースメント",
+              "週足23.6%リトレースメント"
+            ]
+          },
+          {
+            "price": 10620,
+            "zoneLow": 10590,
+            "zoneHigh": 10660,
+            "role": "support",
+            "confirmed": true,
+            "importance": "中",
+            "evidence": [
+              "日足50.0%リトレースメント",
+              "200日線"
+            ]
+          },
+          {
+            "price": 10350,
+            "zoneLow": 10200,
+            "zoneHigh": 10490,
+            "role": "support",
+            "confirmed": true,
+            "importance": "高",
+            "evidence": [
+              "需給撤退ライン",
+              "日足61.8%リトレースメント",
+              "週足38.2%リトレースメント",
+              "75日線"
+            ]
+          },
+          {
+            "price": 13960,
+            "zoneLow": 13860,
+            "zoneHigh": 14060,
+            "role": "target",
+            "confirmed": true,
+            "importance": "中",
+            "evidence": [
+              "N値",
+              "週足100.0%エクステンション"
+            ]
+          },
+          {
+            "price": 9885,
+            "zoneLow": 9813,
+            "zoneHigh": 9957,
+            "role": "support",
+            "confirmed": true,
+            "importance": "中",
+            "evidence": [
+              "週足50.0%リトレースメント",
+              "日足78.6%リトレースメント"
+            ]
+          }
+        ],
+        "elliottAlignment": {
+          "wave": "第1波〜第3波移行候補",
+          "alignment": "一部一致",
+          "alternativeCount": "波動判定の信頼度は低い。新高値・新安値、出来高、25日線、一目雲、信用残の更新でカウントを見直す。"
+        },
+        "ichimokuPriceTargetAlignment": {
+          "matchedTargets": [
+            "N値"
+          ],
+          "alignment": "一部一致"
+        },
+        "confirmation": {
+          "movingAverage": "75日線/100日線 ゴールデンクロス接近",
+          "horizontalLevel": "候補帯あり",
+          "volume": "0.00倍",
+          "bollingerBand": "上昇バンドウォーク",
+          "ichimoku": "N値と近接",
+          "rsiMacd": "弱気",
+          "reversalCandle": "要確認",
+          "supplyWall": "要確認"
+        },
+        "riskGate": {
+          "stopped": true,
+          "reasons": [
+            "市場・資金循環の判定が見送り"
+          ]
+        }
+      }
+    },
+    {
+      "ticker": "4563",
+      "name": "アンジェス",
+      "market": "確認中",
+      "industry": "医薬品",
+      "referencePrice": null,
+      "score": 0,
+      "rating": "見送り",
+      "action": "監視",
+      "summary": "見送り評価（行動0点 / 企業45点 / 今買う0点） / 需給は中立 / 保有/注目理由は再確認 / 現物のため支持線確認で余裕を持って判断 / 属性: グロース / 医薬品 / 地合い: 様子見 / ダイバージェンス: 強気 / 反発確認 / 信用期日需給: 中 / 今買う評価 0点 / 波動: 第3波初期候補 / 利益確定 / 値幅観測: N値 46円 / 余地 39.4% / フィボナッチ: 下降戻り / 支持候補 31円 / 一致度 80点 / 決算: EDINETデータ待ちのため総合スコアへ未反映 / 押し目スクリーニング: SCREENING_ONLY / SCREENING_ONLY / FO・SB 10点",
+      "elliottWaveContext": {
+        "asOf": "2026-12-07",
+        "currentWave": "第3波初期候補",
+        "waveConfidence": "中",
+        "score": -10,
+        "recommendedAction": "利益確定",
+        "marketWave": {
+          "phase": "戻り売り優勢",
+          "capitalRotation": "TOPIX主力・バリュー",
+          "rotationStatus": "要確認"
+        },
+        "sectorWave": {
+          "sector": "日次方針 守り・現金厚め",
+          "role": "要確認",
+          "fundFlow": "対象外",
+          "rotationStage": "利益確定局面",
+          "rotationScore": 50
+        },
+        "stockWave": {
+          "wave": "第3波初期候補",
+          "nextWave": "第4波または第5波",
+          "invalidation": "第1波始点またはC点を明確に割った場合は波動カウントを見直す。"
+        },
+        "alternativeScenario": "25日線割れ、雲下抜け、出来高増の陰線が出ればA波入りを優先して見直す。",
+        "creditExpiryRelation": "2026-02-01〜2026-04-01",
+        "capitalRotationRelation": "対象外 / 要確認 / 資金循環スコア: 見送り / 段階: 利益確定局面",
+        "technicalConsistency": "BB: 終了警戒 / MA: 5日線/75日線 ゴールデンクロス接近 / ダイバージェンス: 強気 / 信用需給: 中立",
+        "priceTargetSummary": {
+          "nValue": 46,
+          "eValue": 55,
+          "ntValue": 37,
+          "vValue": 48,
+          "upsideToNValuePct": 39.4,
+          "upsideToEValuePct": null,
+          "upsideToNtValuePct": null,
+          "reachedTargets": [],
+          "confluenceZones": [
+            {
+              "price": 48,
+              "label": "V値と週足V値が近接",
+              "diffPct": 0,
+              "importance": "高"
+            }
+          ],
+          "timeTarget": "2026-12-17〜2026-12-23（中心 2026-12-20）"
+        },
+        "reasons": [
+          "市場: TOPIX主力・バリュー",
+          "セクター: 日次方針 守り・現金厚め / 要確認",
+          "N値まで39.4%",
+          "GMMA: 短期束上向き/縮小、長期束下向き/収束",
+          "GMMA停止: 短期束が長期束より下・株価が長期束を下回る"
+        ],
+        "note": "エリオット波動単独では判断しない。市場・資金循環、信用需給、信用期日、値幅観測、ボリンジャーバンド、一目均衡表、RSI/MACD/出来高を統合して確認する。"
+      },
+      "ichimokuPriceTargetContext": {
+        "asOf": "2026-12-07",
+        "status": "算出済み",
+        "currentPrice": 33,
+        "nValue": 46,
+        "eValue": 55,
+        "ntValue": 37,
+        "vValue": 48,
+        "upsideToNValuePct": 39.4,
+        "upsideToEValuePct": 66.7,
+        "upsideToNtValuePct": 12.1,
+        "downsideToCValuePct": -9.1,
+        "riskReward": 4.33,
+        "targetRating": "★★★★★",
+        "reachedTargets": [],
+        "profitTakingCandidate": false,
+        "buyCandidate": true,
+        "daily": {
+          "timeframe": "日足",
+          "status": "算出済み",
+          "confidence": "低",
+          "anchors": {
+            "a": {
+              "date": "2026-11-19",
+              "price": 23
+            },
+            "b": {
+              "date": "2026-12-02",
+              "price": 39
+            },
+            "c": {
+              "date": "2026-12-07",
+              "price": 30
+            },
+            "incompletePullback": null
+          },
+          "targets": {
+            "n": {
+              "price": 46,
+              "formula": "C + (B - A)",
+              "reached": false
+            },
+            "e": {
+              "price": 55,
+              "formula": "B + (B - A)",
+              "reached": false
+            },
+            "nt": {
+              "price": 37,
+              "formula": "C + (C - A)",
+              "reached": false
+            },
+            "v": {
+              "price": 48,
+              "formula": "B + (B - C)",
+              "reached": false
+            }
+          },
+          "upside": {
+            "n": 39.4,
+            "e": 66.7,
+            "nt": 12.1,
+            "v": 45.5
+          },
+          "timeTarget": {
+            "status": "暫定算出",
+            "window": "2026-12-17〜2026-12-23（中心 2026-12-20）",
+            "note": "一目均衡表の時間論は日柄の目安。価格到達を保証せず、出来高・需給・市場構造で再確認する。"
+          }
+        },
+        "weekly": {
+          "timeframe": "週足",
+          "status": "算出済み",
+          "confidence": "低",
+          "anchors": {
+            "a": {
+              "date": "2026-09-18",
+              "price": 34
+            },
+            "b": {
+              "date": "2026-12-04",
+              "price": 39
+            },
+            "c": {
+              "date": "2026-12-07",
+              "price": 30
+            },
+            "incompletePullback": {
+              "date": "要確認",
+              "price": null
+            }
+          },
+          "targets": {
+            "n": {
+              "price": 35,
+              "formula": "C + (B - A)",
+              "reached": false
+            },
+            "e": {
+              "price": 44,
+              "formula": "B + (B - A)",
+              "reached": false
+            },
+            "nt": {
+              "price": 26,
+              "formula": "C + (C - A)",
+              "reached": true
+            },
+            "v": {
+              "price": 48,
+              "formula": "B + (B - C)",
+              "reached": false
+            }
+          },
+          "upside": {
+            "n": 6.1,
+            "e": 33.3,
+            "nt": -21.2,
+            "v": 45.5
+          },
+          "timeTarget": {
+            "status": "暫定算出",
+            "window": "2027-02-19〜2027-02-25（中心 2027-02-22）",
+            "note": "一目均衡表の時間論は日柄の目安。価格到達を保証せず、出来高・需給・市場構造で再確認する。"
+          }
+        },
+        "sixtyMinute": {
+          "timeframe": "60分足",
+          "status": "未取得",
+          "note": "現在の自動診断データは日足中心のため、60分足の値幅観測はTradingView等で別途確認。"
+        },
+        "confluenceZones": [
+          {
+            "price": 48,
+            "label": "V値と週足V値が近接",
+            "diffPct": 0,
+            "importance": "高"
+          }
+        ],
+        "timeTarget": {
+          "status": "暫定算出",
+          "window": "2026-12-17〜2026-12-23（中心 2026-12-20）",
+          "note": "一目均衡表の時間論は日柄の目安。価格到達を保証せず、出来高・需給・市場構造で再確認する。"
+        },
+        "updateRule": "新しい高値・安値が形成されたらN値・E値・NT値・V値を再計算する。"
+      },
+      "fibonacciContext": {
+        "asOf": "2026-12-07",
+        "status": "算出済み",
+        "directionalBias": "下降戻り",
+        "considerationStatus": "見送り",
+        "confluenceScore": 80,
+        "confidence": "高",
+        "currentPrice": {
+          "value": 33,
+          "quoteDate": "2026-12-07",
+          "stale": false
+        },
+        "upstreamAlignment": {
+          "marketCapitalRotation": "TOPIX主力・バリュー",
+          "themeSectorRotation": "対象外",
+          "creditSupply": "中立",
+          "creditExpiry": "中"
+        },
+        "daily": {
+          "timeframe": "日足",
+          "direction": "down",
+          "status": "算出済み",
+          "confidence": "中",
+          "anchor": {
+            "a": {
+              "label": "A 起点高値",
+              "date": "2026-07-17",
+              "price": 56
+            },
+            "b": {
+              "label": "B 主要安値",
+              "date": "2026-11-19",
+              "price": 23
+            },
+            "c": {
+              "label": "C 戻り高値",
+              "date": "2026-12-02",
+              "price": 39
+            },
+            "status": "confirmed",
+            "selectedReason": "日足直近120本の主要高安を時系列で選定。C形成後は新高値・新安値で再計算。",
+            "recalculatedAt": "2026-12-07"
+          },
+          "retracement": {
+            "23.6": {
+              "price": 30.8,
+              "distancePct": -6.7,
+              "role": "resistance"
+            },
+            "38.2": {
+              "price": 35.6,
+              "distancePct": 7.9,
+              "role": "resistance"
+            },
+            "50.0": {
+              "price": 39.5,
+              "distancePct": 19.7,
+              "role": "resistance"
+            },
+            "61.8": {
+              "price": 43.4,
+              "distancePct": 31.5,
+              "role": "resistance"
+            },
+            "78.6": {
+              "price": 48.9,
+              "distancePct": 48.3,
+              "role": "resistance"
+            }
+          },
+          "extension": {
+            "100.0": {
+              "price": 6,
+              "distancePct": -81.8,
+              "role": "target"
+            },
+            "127.2": {
+              "price": -3,
+              "distancePct": -109,
+              "role": "target"
+            },
+            "161.8": {
+              "price": -14.4,
+              "distancePct": -143.6,
+              "role": "target"
+            },
+            "200.0": {
+              "price": -27,
+              "distancePct": -181.8,
+              "role": "target"
+            },
+            "261.8": {
+              "price": -47.4,
+              "distancePct": -243.6,
+              "role": "target"
+            }
+          },
+          "nearestLevel": {
+            "type": "retracement",
+            "ratio": "23.6%",
+            "price": 30.8,
+            "distancePct": -6.7
+          },
+          "atr14": 3,
+          "notes": [
+            "新しい高値・安値、波動変更、壁ドン、信用期日後の安値形成で再計算します。"
+          ]
+        },
+        "weekly": {
+          "timeframe": "週足",
+          "direction": "down",
+          "status": "算出済み",
+          "confidence": "中",
+          "anchor": {
+            "a": {
+              "label": "A 起点高値",
+              "date": "2025-09-05",
+              "price": 120
+            },
+            "b": {
+              "label": "B 主要安値",
+              "date": "2026-11-20",
+              "price": 23
+            },
+            "c": {
+              "label": "C 戻り高値",
+              "date": "2026-12-04",
+              "price": 39
+            },
+            "status": "confirmed",
+            "selectedReason": "週足直近120本の主要高安を時系列で選定。C形成後は新高値・新安値で再計算。",
+            "recalculatedAt": "2026-12-07"
+          },
+          "retracement": {
+            "23.6": {
+              "price": 45.9,
+              "distancePct": 39.1,
+              "role": "resistance"
+            },
+            "38.2": {
+              "price": 60.1,
+              "distancePct": 82,
+              "role": "resistance"
+            },
+            "50.0": {
+              "price": 71.5,
+              "distancePct": 116.7,
+              "role": "resistance"
+            },
+            "61.8": {
+              "price": 82.9,
+              "distancePct": 151.4,
+              "role": "resistance"
+            },
+            "78.6": {
+              "price": 99.2,
+              "distancePct": 200.7,
+              "role": "resistance"
+            }
+          },
+          "extension": {
+            "100.0": {
+              "price": -58,
+              "distancePct": -275.8,
+              "role": "target"
+            },
+            "127.2": {
+              "price": -84.4,
+              "distancePct": -355.7,
+              "role": "target"
+            },
+            "161.8": {
+              "price": -117.9,
+              "distancePct": -457.4,
+              "role": "target"
+            },
+            "200.0": {
+              "price": -155,
+              "distancePct": -569.7,
+              "role": "target"
+            },
+            "261.8": {
+              "price": -214.9,
+              "distancePct": -751.4,
+              "role": "target"
+            }
+          },
+          "nearestLevel": {
+            "type": "retracement",
+            "ratio": "23.6%",
+            "price": 45.9,
+            "distancePct": 39.1
+          },
+          "atr14": 4.1,
+          "notes": [
+            "新しい高値・安値、波動変更、壁ドン、信用期日後の安値形成で再計算します。"
+          ]
+        },
+        "sixtyMinute": {
+          "timeframe": "60分足",
+          "direction": "unclear",
+          "status": "未取得",
+          "confidence": "低",
+          "anchor": {
+            "a": null,
+            "b": null,
+            "c": null,
+            "status": "unknown",
+            "selectedReason": "60分足OHLCVは現在の自動診断で未取得。",
+            "recalculatedAt": "要確認"
+          },
+          "retracement": {},
+          "extension": {},
+          "nearestLevel": null,
+          "atr14": null,
+          "notes": [
+            "TradingView等で日足候補帯への反応を確認します。"
+          ]
+        },
+        "nearestLevel": {
+          "type": "retracement",
+          "ratio": "23.6%",
+          "price": 30.8,
+          "distancePct": -6.7
+        },
+        "nearestSupport": {
+          "price": 30.8,
+          "zoneLow": null,
+          "zoneHigh": null,
+          "role": "support",
+          "confirmed": false,
+          "importance": "要確認",
+          "evidence": [
+            "日足23.6%リトレースメント"
+          ]
+        },
+        "nearestResistance": {
+          "price": 35.6,
+          "zoneLow": null,
+          "zoneHigh": null,
+          "role": "resistance",
+          "confirmed": false,
+          "importance": "要確認",
+          "evidence": [
+            "日足38.2%リトレースメント"
+          ]
+        },
+        "confluenceZones": [
+          {
+            "price": 36.3,
+            "zoneLow": 35.4,
+            "zoneHigh": 37.2,
+            "role": "resistance",
+            "confirmed": true,
+            "importance": "中",
+            "evidence": [
+              "日足38.2%リトレースメント",
+              "NT値"
+            ]
+          },
+          {
+            "price": 45.7,
+            "zoneLow": 45,
+            "zoneHigh": 46.2,
+            "role": "resistance",
+            "confirmed": true,
+            "importance": "高",
+            "evidence": [
+              "200日線",
+              "週足23.6%リトレースメント",
+              "N値"
+            ]
+          },
+          {
+            "price": 48.5,
+            "zoneLow": 47.8,
+            "zoneHigh": 49.1,
+            "role": "resistance",
+            "confirmed": true,
+            "importance": "中",
+            "evidence": [
+              "V値",
+              "日足78.6%リトレースメント"
+            ]
+          }
+        ],
+        "elliottAlignment": {
+          "wave": "第3波初期候補",
+          "alignment": "一致",
+          "alternativeCount": "25日線割れ、雲下抜け、出来高増の陰線が出ればA波入りを優先して見直す。"
+        },
+        "ichimokuPriceTargetAlignment": {
+          "matchedTargets": [
+            "NT値",
+            "N値",
+            "V値"
+          ],
+          "alignment": "一致"
+        },
+        "confirmation": {
+          "movingAverage": "5日線/75日線 ゴールデンクロス接近",
+          "horizontalLevel": "候補帯あり",
+          "volume": "0.00倍",
+          "bollingerBand": "終了警戒",
+          "ichimoku": "NT値・N値・V値と近接",
+          "rsiMacd": "強気",
+          "reversalCandle": "要確認",
+          "supplyWall": "要確認"
+        },
+        "riskGate": {
+          "stopped": true,
+          "reasons": [
+            "市場・資金循環の判定が見送り"
+          ]
+        }
+      }
+    },
+    {
+      "ticker": "4582",
+      "name": "シンバイオ製薬",
+      "market": "確認中",
+      "industry": "医薬品",
+      "referencePrice": null,
+      "score": 0,
+      "rating": "見送り",
+      "action": "監視",
+      "summary": "見送り評価（行動0点 / 企業45点 / 今買う0点） / 需給は中立 / 保有/注目理由は再確認 / 現物のため支持線確認で余裕を持って判断 / 属性: グロース / 医薬品 / 地合い: 様子見 / ダイバージェンス: 弱気 / 高値追い禁止 / 信用期日需給: 中 / 今買う評価 0点 / 波動: 第1波〜第3波移行候補 / 利益確定 / 値幅観測: N値 151円 / 余地 45.2% / フィボナッチ: 上昇押し目 / 支持候補 104円 / 一致度 82点 / 決算: EDINETデータ待ちのため総合スコアへ未反映 / 押し目スクリーニング: SCREENING_ONLY / SCREENING_ONLY / FO・SB 5点 / 三段階選定: 見送り",
+      "elliottWaveContext": {
+        "asOf": "2026-12-07",
+        "currentWave": "第1波〜第3波移行候補",
+        "waveConfidence": "低",
+        "score": -40,
+        "recommendedAction": "利益確定",
+        "marketWave": {
+          "phase": "戻り売り優勢",
+          "capitalRotation": "TOPIX主力・バリュー",
+          "rotationStatus": "要確認"
+        },
+        "sectorWave": {
+          "sector": "日次方針 守り・現金厚め",
+          "role": "要確認",
+          "fundFlow": "対象外",
+          "rotationStage": "見送り",
+          "rotationScore": 48
+        },
+        "stockWave": {
+          "wave": "第1波〜第3波移行候補",
+          "nextWave": "第4波または第5波",
+          "invalidation": "第1波始点またはC点を明確に割った場合は波動カウントを見直す。"
+        },
+        "alternativeScenario": "波動判定の信頼度は低い。新高値・新安値、出来高、25日線、一目雲、信用残の更新でカウントを見直す。",
+        "creditExpiryRelation": "2024-12-19〜2025-02-19",
+        "capitalRotationRelation": "対象外 / 要確認 / 資金循環スコア: 見送り / 段階: 見送り",
+        "technicalConsistency": "BB: 単発+2σ接触または勢い不足 / MA: 並びは要確認 / ダイバージェンス: 弱気 / 信用需給: 中立",
+        "priceTargetSummary": {
+          "nValue": 151,
+          "eValue": 177,
+          "ntValue": 125,
+          "vValue": 135,
+          "upsideToNValuePct": 45.2,
+          "upsideToEValuePct": null,
+          "upsideToNtValuePct": null,
+          "reachedTargets": [],
+          "confluenceZones": [
+            {
+              "price": 137,
+              "label": "V値と週足N値が近接",
+              "diffPct": 3,
+              "importance": "中"
+            },
+            {
+              "price": 135,
+              "label": "V値と週足V値が近接",
+              "diffPct": 0,
+              "importance": "高"
+            }
+          ],
+          "timeTarget": "2027-01-02〜2027-01-08（中心 2027-01-05）"
+        },
+        "reasons": [
+          "市場: TOPIX主力・バリュー",
+          "セクター: 日次方針 守り・現金厚め / 要確認",
+          "N値まで45.2%",
+          "弱気ダイバージェンス（弱気8点）",
+          "GMMA: 短期束上向き/縮小、長期束上向き/縮小"
+        ],
+        "note": "エリオット波動単独では判断しない。市場・資金循環、信用需給、信用期日、値幅観測、ボリンジャーバンド、一目均衡表、RSI/MACD/出来高を統合して確認する。"
+      },
+      "ichimokuPriceTargetContext": {
+        "asOf": "2026-12-07",
+        "status": "算出済み",
+        "currentPrice": 104,
+        "nValue": 151,
+        "eValue": 177,
+        "ntValue": 125,
+        "vValue": 135,
+        "upsideToNValuePct": 45.2,
+        "upsideToEValuePct": 70.2,
+        "upsideToNtValuePct": 20.2,
+        "downsideToCValuePct": -20.2,
+        "riskReward": 2.24,
+        "targetRating": "★★★★★",
+        "reachedTargets": [],
+        "profitTakingCandidate": false,
+        "buyCandidate": true,
+        "daily": {
+          "timeframe": "日足",
+          "status": "算出済み",
+          "confidence": "低",
+          "anchors": {
+            "a": {
+              "date": "2026-11-04",
+              "price": 41
+            },
+            "b": {
+              "date": "2026-12-03",
+              "price": 109
+            },
+            "c": {
+              "date": "2026-12-07",
+              "price": 83
+            },
+            "incompletePullback": {
+              "date": "要確認",
+              "price": null
+            }
+          },
+          "targets": {
+            "n": {
+              "price": 151,
+              "formula": "C + (B - A)",
+              "reached": false
+            },
+            "e": {
+              "price": 177,
+              "formula": "B + (B - A)",
+              "reached": false
+            },
+            "nt": {
+              "price": 125,
+              "formula": "C + (C - A)",
+              "reached": false
+            },
+            "v": {
+              "price": 135,
+              "formula": "B + (B - C)",
+              "reached": false
+            }
+          },
+          "upside": {
+            "n": 45.2,
+            "e": 70.2,
+            "nt": 20.2,
+            "v": 29.8
+          },
+          "timeTarget": {
+            "status": "暫定算出",
+            "window": "2027-01-02〜2027-01-08（中心 2027-01-05）",
+            "note": "一目均衡表の時間論は日柄の目安。価格到達を保証せず、出来高・需給・市場構造で再確認する。"
+          }
+        },
+        "weekly": {
+          "timeframe": "週足",
+          "status": "算出済み",
+          "confidence": "低",
+          "anchors": {
+            "a": {
+              "date": "2026-09-18",
+              "price": 53
+            },
+            "b": {
+              "date": "2026-12-04",
+              "price": 109
+            },
+            "c": {
+              "date": "2026-12-07",
+              "price": 83
+            },
+            "incompletePullback": {
+              "date": "要確認",
+              "price": null
+            }
+          },
+          "targets": {
+            "n": {
+              "price": 139,
+              "formula": "C + (B - A)",
+              "reached": false
+            },
+            "e": {
+              "price": 165,
+              "formula": "B + (B - A)",
+              "reached": false
+            },
+            "nt": {
+              "price": 113,
+              "formula": "C + (C - A)",
+              "reached": false
+            },
+            "v": {
+              "price": 135,
+              "formula": "B + (B - C)",
+              "reached": false
+            }
+          },
+          "upside": {
+            "n": 33.7,
+            "e": 58.7,
+            "nt": 8.7,
+            "v": 29.8
+          },
+          "timeTarget": {
+            "status": "暫定算出",
+            "window": "2027-02-19〜2027-02-25（中心 2027-02-22）",
+            "note": "一目均衡表の時間論は日柄の目安。価格到達を保証せず、出来高・需給・市場構造で再確認する。"
+          }
+        },
+        "sixtyMinute": {
+          "timeframe": "60分足",
+          "status": "未取得",
+          "note": "現在の自動診断データは日足中心のため、60分足の値幅観測はTradingView等で別途確認。"
+        },
+        "confluenceZones": [
+          {
+            "price": 137,
+            "label": "V値と週足N値が近接",
+            "diffPct": 3,
+            "importance": "中"
+          },
+          {
+            "price": 135,
+            "label": "V値と週足V値が近接",
+            "diffPct": 0,
+            "importance": "高"
+          }
+        ],
+        "timeTarget": {
+          "status": "暫定算出",
+          "window": "2027-01-02〜2027-01-08（中心 2027-01-05）",
+          "note": "一目均衡表の時間論は日柄の目安。価格到達を保証せず、出来高・需給・市場構造で再確認する。"
+        },
+        "updateRule": "新しい高値・安値が形成されたらN値・E値・NT値・V値を再計算する。"
+      },
+      "fibonacciContext": {
+        "asOf": "2026-12-07",
+        "status": "算出済み",
+        "directionalBias": "上昇押し目",
+        "considerationStatus": "見送り",
+        "confluenceScore": 82,
+        "confidence": "高",
+        "currentPrice": {
+          "value": 104,
+          "quoteDate": "2026-12-07",
+          "stale": false
+        },
+        "upstreamAlignment": {
+          "marketCapitalRotation": "TOPIX主力・バリュー",
+          "themeSectorRotation": "対象外",
+          "creditSupply": "中立",
+          "creditExpiry": "中"
+        },
+        "daily": {
+          "timeframe": "日足",
+          "direction": "up",
+          "status": "算出済み",
+          "confidence": "低",
+          "anchor": {
+            "a": {
+              "label": "A 起点安値",
+              "date": "2026-11-04",
+              "price": 41
+            },
+            "b": {
+              "label": "B 主要高値",
+              "date": "2026-12-03",
+              "price": 109
+            },
+            "c": {
+              "label": "C 押し目安値",
+              "date": "2026-12-07",
+              "price": 83
+            },
+            "status": "provisional",
+            "selectedReason": "日足直近120本の主要高安を時系列で選定。C形成後は新高値・新安値で再計算。",
+            "recalculatedAt": "2026-12-07"
+          },
+          "retracement": {
+            "23.6": {
+              "price": 93,
+              "distancePct": -10.6,
+              "role": "support"
+            },
+            "38.2": {
+              "price": 83,
+              "distancePct": -20.2,
+              "role": "support"
+            },
+            "50.0": {
+              "price": 75,
+              "distancePct": -27.9,
+              "role": "support"
+            },
+            "61.8": {
+              "price": 67,
+              "distancePct": -35.6,
+              "role": "support"
+            },
+            "78.6": {
+              "price": 55.6,
+              "distancePct": -46.6,
+              "role": "support"
+            }
+          },
+          "extension": {
+            "100.0": {
+              "price": 151,
+              "distancePct": 45.2,
+              "role": "target"
+            },
+            "127.2": {
+              "price": 169.5,
+              "distancePct": 63,
+              "role": "target"
+            },
+            "161.8": {
+              "price": 193,
+              "distancePct": 85.6,
+              "role": "target"
+            },
+            "200.0": {
+              "price": 219,
+              "distancePct": 110.6,
+              "role": "target"
+            },
+            "261.8": {
+              "price": 261,
+              "distancePct": 151,
+              "role": "target"
+            }
+          },
+          "nearestLevel": {
+            "type": "retracement",
+            "ratio": "23.6%",
+            "price": 93,
+            "distancePct": -10.6
+          },
+          "atr14": 14.5,
+          "notes": [
+            "最新のC点が未確定のため信頼度を下げています。",
+            "新しい高値・安値、波動変更、壁ドン、信用期日後の安値形成で再計算します。"
+          ]
+        },
+        "weekly": {
+          "timeframe": "週足",
+          "direction": "down",
+          "status": "算出済み",
+          "confidence": "中",
+          "anchor": {
+            "a": {
+              "label": "A 起点高値",
+              "date": "2024-08-30",
+              "price": 307
+            },
+            "b": {
+              "label": "B 主要安値",
+              "date": "2026-11-06",
+              "price": 41
+            },
+            "c": {
+              "label": "C 戻り高値",
+              "date": "2026-12-04",
+              "price": 109
+            },
+            "status": "confirmed",
+            "selectedReason": "週足直近120本の主要高安を時系列で選定。C形成後は新高値・新安値で再計算。",
+            "recalculatedAt": "2026-12-07"
+          },
+          "retracement": {
+            "23.6": {
+              "price": 103.8,
+              "distancePct": -0.2,
+              "role": "resistance"
+            },
+            "38.2": {
+              "price": 142.6,
+              "distancePct": 37.1,
+              "role": "resistance"
+            },
+            "50.0": {
+              "price": 174,
+              "distancePct": 67.3,
+              "role": "resistance"
+            },
+            "61.8": {
+              "price": 205.4,
+              "distancePct": 97.5,
+              "role": "resistance"
+            },
+            "78.6": {
+              "price": 250.1,
+              "distancePct": 140.5,
+              "role": "resistance"
+            }
+          },
+          "extension": {
+            "100.0": {
+              "price": -157,
+              "distancePct": -251,
+              "role": "target"
+            },
+            "127.2": {
+              "price": -229.4,
+              "distancePct": -320.5,
+              "role": "target"
+            },
+            "161.8": {
+              "price": -321.4,
+              "distancePct": -409,
+              "role": "target"
+            },
+            "200.0": {
+              "price": -423,
+              "distancePct": -506.7,
+              "role": "target"
+            },
+            "261.8": {
+              "price": -587.4,
+              "distancePct": -664.8,
+              "role": "target"
+            }
+          },
+          "nearestLevel": {
+            "type": "retracement",
+            "ratio": "23.6%",
+            "price": 103.8,
+            "distancePct": -0.2
+          },
+          "atr14": 15.4,
+          "notes": [
+            "新しい高値・安値、波動変更、壁ドン、信用期日後の安値形成で再計算します。"
+          ]
+        },
+        "sixtyMinute": {
+          "timeframe": "60分足",
+          "direction": "unclear",
+          "status": "未取得",
+          "confidence": "低",
+          "anchor": {
+            "a": null,
+            "b": null,
+            "c": null,
+            "status": "unknown",
+            "selectedReason": "60分足OHLCVは現在の自動診断で未取得。",
+            "recalculatedAt": "要確認"
+          },
+          "retracement": {},
+          "extension": {},
+          "nearestLevel": null,
+          "atr14": null,
+          "notes": [
+            "TradingView等で日足候補帯への反応を確認します。"
+          ]
+        },
+        "nearestLevel": {
+          "type": "retracement",
+          "ratio": "23.6%",
+          "price": 93,
+          "distancePct": -10.6
+        },
+        "nearestSupport": {
+          "price": 103.8,
+          "zoneLow": null,
+          "zoneHigh": null,
+          "role": "support",
+          "confirmed": false,
+          "importance": "要確認",
+          "evidence": [
+            "週足23.6%リトレースメント"
+          ]
+        },
+        "nearestResistance": {
+          "price": 142.6,
+          "zoneLow": null,
+          "zoneHigh": null,
+          "role": "resistance",
+          "confirmed": false,
+          "importance": "要確認",
+          "evidence": [
+            "週足38.2%リトレースメント"
+          ]
+        },
+        "confluenceZones": [
+          {
+            "price": 79.4,
+            "zoneLow": 73.9,
+            "zoneHigh": 84.1,
+            "role": "support",
+            "confirmed": true,
+            "importance": "高",
+            "evidence": [
+              "日足50.0%リトレースメント",
+              "200日線",
+              "日足38.2%リトレースメント"
+            ]
+          },
+          {
+            "price": 66.2,
+            "zoneLow": 60.2,
+            "zoneHigh": 71.3,
+            "role": "support",
+            "confirmed": true,
+            "importance": "高",
+            "evidence": [
+              "75日線",
+              "日足61.8%リトレースメント",
+              "25日線"
+            ]
+          },
+          {
+            "price": 151,
+            "zoneLow": 149.9,
+            "zoneHigh": 152.1,
+            "role": "target",
+            "confirmed": true,
+            "importance": "中",
+            "evidence": [
+              "日足100.0%エクステンション",
+              "N値"
+            ]
+          },
+          {
+            "price": 53.3,
+            "zoneLow": 49.9,
+            "zoneHigh": 56.7,
+            "role": "support",
+            "confirmed": true,
+            "importance": "中",
+            "evidence": [
+              "需給撤退ライン",
+              "日足78.6%リトレースメント"
+            ]
+          },
+          {
+            "price": 173.5,
+            "zoneLow": 168.4,
+            "zoneHigh": 178.1,
+            "role": "target",
+            "confirmed": true,
+            "importance": "高",
+            "evidence": [
+              "日足127.2%エクステンション",
+              "週足50.0%リトレースメント",
+              "E値"
+            ]
+          }
+        ],
+        "elliottAlignment": {
+          "wave": "第1波〜第3波移行候補",
+          "alignment": "一致",
+          "alternativeCount": "波動判定の信頼度は低い。新高値・新安値、出来高、25日線、一目雲、信用残の更新でカウントを見直す。"
+        },
+        "ichimokuPriceTargetAlignment": {
+          "matchedTargets": [
+            "N値",
+            "E値"
+          ],
+          "alignment": "一致"
+        },
+        "confirmation": {
+          "movingAverage": "並びは要確認",
+          "horizontalLevel": "候補帯あり",
+          "volume": "0.00倍",
+          "bollingerBand": "単発+2σ接触または勢い不足",
+          "ichimoku": "N値・E値と近接",
+          "rsiMacd": "弱気",
+          "reversalCandle": "要確認",
+          "supplyWall": "要確認"
+        },
+        "riskGate": {
+          "stopped": true,
+          "reasons": [
+            "市場・資金循環の判定が見送り"
+          ]
+        }
+      }
+    },
+    {
+      "ticker": "4890",
+      "name": "坪田ラボ",
+      "market": "確認中",
+      "industry": "医薬品",
+      "referencePrice": null,
+      "score": 0,
+      "rating": "見送り",
+      "action": "監視",
+      "summary": "見送り評価（行動0点 / 企業45点 / 今買う0点） / 需給は中立 / 保有/注目理由は再確認 / 現物のため支持線確認で余裕を持って判断 / 属性: グロース / 医薬品 / 地合い: 様子見 / ダイバージェンス: なし / 通常監視 / 信用期日需給: 中 / 今買う評価 0点 / 波動: 波動判定の信頼度は低い / 利益確定 / 値幅観測: N値 266円 / 余地 22.6% / フィボナッチ: 下降戻り / 支持候補 210円 / 一致度 80点 / 決算: EDINETデータ待ちのため総合スコアへ未反映 / 押し目スクリーニング: SCREENING_ONLY / SCREENING_ONLY / FO・SB 5点",
+      "elliottWaveContext": {
+        "asOf": "2026-12-07",
+        "currentWave": "波動判定の信頼度は低い",
+        "waveConfidence": "低",
+        "score": -40,
+        "recommendedAction": "利益確定",
+        "marketWave": {
+          "phase": "戻り売り優勢",
+          "capitalRotation": "TOPIX主力・バリュー",
+          "rotationStatus": "要確認"
+        },
+        "sectorWave": {
+          "sector": "日次方針 守り・現金厚め",
+          "role": "要確認",
+          "fundFlow": "対象外",
+          "rotationStage": "見送り",
+          "rotationScore": 47
+        },
+        "stockWave": {
+          "wave": "波動判定の信頼度は低い",
+          "nextWave": "次の高値・安値更新で再判定",
+          "invalidation": "第1波始点またはC点を明確に割った場合は波動カウントを見直す。"
+        },
+        "alternativeScenario": "波動判定の信頼度は低い。新高値・新安値、出来高、25日線、一目雲、信用残の更新でカウントを見直す。",
+        "creditExpiryRelation": "2024-12-30〜2025-03-02",
+        "capitalRotationRelation": "対象外 / 要確認 / 資金循環スコア: 見送り / 段階: 見送り",
+        "technicalConsistency": "BB: 該当なし / MA: 75日線/100日線 デッドクロス / ダイバージェンス: なし / 信用需給: 中立",
+        "priceTargetSummary": {
+          "nValue": 266,
+          "eValue": 304,
+          "ntValue": 228,
+          "vValue": 281,
+          "upsideToNValuePct": 22.6,
+          "upsideToEValuePct": null,
+          "upsideToNtValuePct": null,
+          "reachedTargets": [],
+          "confluenceZones": [],
+          "timeTarget": "2026-12-17〜2026-12-23（中心 2026-12-20）"
+        },
+        "reasons": [
+          "市場: TOPIX主力・バリュー",
+          "セクター: 日次方針 守り・現金厚め / 要確認",
+          "N値まで22.6%",
+          "GMMA: 短期束上向き/縮小、長期束下向き/収束",
+          "GMMA停止: 短期束が長期束より下・株価が長期束を下回る"
+        ],
+        "note": "エリオット波動単独では判断しない。市場・資金循環、信用需給、信用期日、値幅観測、ボリンジャーバンド、一目均衡表、RSI/MACD/出来高を統合して確認する。"
+      },
+      "ichimokuPriceTargetContext": {
+        "asOf": "2026-12-07",
+        "status": "算出済み",
+        "currentPrice": 217,
+        "nValue": 266,
+        "eValue": 304,
+        "ntValue": 228,
+        "vValue": 281,
+        "upsideToNValuePct": 22.6,
+        "upsideToEValuePct": 40.1,
+        "upsideToNtValuePct": 5.1,
+        "downsideToCValuePct": -5.5,
+        "riskReward": 4.11,
+        "targetRating": "★★★★★",
+        "reachedTargets": [],
+        "profitTakingCandidate": false,
+        "buyCandidate": true,
+        "daily": {
+          "timeframe": "日足",
+          "status": "算出済み",
+          "confidence": "低",
+          "anchors": {
+            "a": {
+              "date": "2026-11-20",
+              "price": 182
+            },
+            "b": {
+              "date": "2026-12-03",
+              "price": 243
+            },
+            "c": {
+              "date": "2026-12-07",
+              "price": 205
+            },
+            "incompletePullback": {
+              "date": "要確認",
+              "price": null
+            }
+          },
+          "targets": {
+            "n": {
+              "price": 266,
+              "formula": "C + (B - A)",
+              "reached": false
+            },
+            "e": {
+              "price": 304,
+              "formula": "B + (B - A)",
+              "reached": false
+            },
+            "nt": {
+              "price": 228,
+              "formula": "C + (C - A)",
+              "reached": false
+            },
+            "v": {
+              "price": 281,
+              "formula": "B + (B - C)",
+              "reached": false
+            }
+          },
+          "upside": {
+            "n": 22.6,
+            "e": 40.1,
+            "nt": 5.1,
+            "v": 29.5
+          },
+          "timeTarget": {
+            "status": "暫定算出",
+            "window": "2026-12-17〜2026-12-23（中心 2026-12-20）",
+            "note": "一目均衡表の時間論は日柄の目安。価格到達を保証せず、出来高・需給・市場構造で再確認する。"
+          }
+        },
+        "weekly": {
+          "timeframe": "週足",
+          "status": "算出済み",
+          "confidence": "中",
+          "anchors": {
+            "a": {
+              "date": "2026-06-12",
+              "price": 210
+            },
+            "b": {
+              "date": "2026-09-04",
+              "price": 305
+            },
+            "c": {
+              "date": "2026-11-27",
+              "price": 151
+            },
+            "incompletePullback": null
+          },
+          "targets": {
+            "n": {
+              "price": 246,
+              "formula": "C + (B - A)",
+              "reached": false
+            },
+            "e": {
+              "price": 400,
+              "formula": "B + (B - A)",
+              "reached": false
+            },
+            "nt": {
+              "price": 92,
+              "formula": "C + (C - A)",
+              "reached": true
+            },
+            "v": {
+              "price": 459,
+              "formula": "B + (B - C)",
+              "reached": false
+            }
+          },
+          "upside": {
+            "n": 13.4,
+            "e": 84.3,
+            "nt": -57.6,
+            "v": 111.5
+          },
+          "timeTarget": {
+            "status": "暫定算出",
+            "window": "2027-02-16〜2027-02-22（中心 2027-02-19）",
+            "note": "一目均衡表の時間論は日柄の目安。価格到達を保証せず、出来高・需給・市場構造で再確認する。"
+          }
+        },
+        "sixtyMinute": {
+          "timeframe": "60分足",
+          "status": "未取得",
+          "note": "現在の自動診断データは日足中心のため、60分足の値幅観測はTradingView等で別途確認。"
+        },
+        "confluenceZones": [],
+        "timeTarget": {
+          "status": "暫定算出",
+          "window": "2026-12-17〜2026-12-23（中心 2026-12-20）",
+          "note": "一目均衡表の時間論は日柄の目安。価格到達を保証せず、出来高・需給・市場構造で再確認する。"
+        },
+        "updateRule": "新しい高値・安値が形成されたらN値・E値・NT値・V値を再計算する。"
+      },
+      "fibonacciContext": {
+        "asOf": "2026-12-07",
+        "status": "算出済み",
+        "directionalBias": "下降戻り",
+        "considerationStatus": "見送り",
+        "confluenceScore": 80,
+        "confidence": "高",
+        "currentPrice": {
+          "value": 217,
+          "quoteDate": "2026-12-07",
+          "stale": false
+        },
+        "upstreamAlignment": {
+          "marketCapitalRotation": "TOPIX主力・バリュー",
+          "themeSectorRotation": "対象外",
+          "creditSupply": "中立",
+          "creditExpiry": "中"
+        },
+        "daily": {
+          "timeframe": "日足",
+          "direction": "down",
+          "status": "算出済み",
+          "confidence": "中",
+          "anchor": {
+            "a": {
+              "label": "A 起点高値",
+              "date": "2026-09-04",
+              "price": 305
+            },
+            "b": {
+              "label": "B 主要安値",
+              "date": "2026-11-25",
+              "price": 151
+            },
+            "c": {
+              "label": "C 戻り高値",
+              "date": "2026-12-03",
+              "price": 243
+            },
+            "status": "confirmed",
+            "selectedReason": "日足直近120本の主要高安を時系列で選定。C形成後は新高値・新安値で再計算。",
+            "recalculatedAt": "2026-12-07"
+          },
+          "retracement": {
+            "23.6": {
+              "price": 187.3,
+              "distancePct": -13.7,
+              "role": "resistance"
+            },
+            "38.2": {
+              "price": 209.8,
+              "distancePct": -3.3,
+              "role": "resistance"
+            },
+            "50.0": {
+              "price": 228,
+              "distancePct": 5.1,
+              "role": "resistance"
+            },
+            "61.8": {
+              "price": 246.2,
+              "distancePct": 13.4,
+              "role": "resistance"
+            },
+            "78.6": {
+              "price": 272,
+              "distancePct": 25.4,
+              "role": "resistance"
+            }
+          },
+          "extension": {
+            "100.0": {
+              "price": 89,
+              "distancePct": -59,
+              "role": "target"
+            },
+            "127.2": {
+              "price": 47.1,
+              "distancePct": -78.3,
+              "role": "target"
+            },
+            "161.8": {
+              "price": -6.2,
+              "distancePct": -102.8,
+              "role": "target"
+            },
+            "200.0": {
+              "price": -65,
+              "distancePct": -130,
+              "role": "target"
+            },
+            "261.8": {
+              "price": -160.2,
+              "distancePct": -173.8,
+              "role": "target"
+            }
+          },
+          "nearestLevel": {
+            "type": "retracement",
+            "ratio": "38.2%",
+            "price": 209.8,
+            "distancePct": -3.3
+          },
+          "atr14": 23.2,
+          "notes": [
+            "新しい高値・安値、波動変更、壁ドン、信用期日後の安値形成で再計算します。"
+          ]
+        },
+        "weekly": {
+          "timeframe": "週足",
+          "direction": "down",
+          "status": "算出済み",
+          "confidence": "低",
+          "anchor": {
+            "a": {
+              "label": "A 起点高値",
+              "date": "2024-09-13",
+              "price": 590
+            },
+            "b": {
+              "label": "B 主要安値",
+              "date": "2026-11-27",
+              "price": 151
+            },
+            "c": {
+              "label": "C 戻り高値",
+              "date": "2026-12-04",
+              "price": 243
+            },
+            "status": "provisional",
+            "selectedReason": "週足直近120本の主要高安を時系列で選定。C形成後は新高値・新安値で再計算。",
+            "recalculatedAt": "2026-12-07"
+          },
+          "retracement": {
+            "23.6": {
+              "price": 254.6,
+              "distancePct": 17.3,
+              "role": "resistance"
+            },
+            "38.2": {
+              "price": 318.7,
+              "distancePct": 46.9,
+              "role": "resistance"
+            },
+            "50.0": {
+              "price": 370.5,
+              "distancePct": 70.7,
+              "role": "resistance"
+            },
+            "61.8": {
+              "price": 422.3,
+              "distancePct": 94.6,
+              "role": "resistance"
+            },
+            "78.6": {
+              "price": 496.1,
+              "distancePct": 128.6,
+              "role": "resistance"
+            }
+          },
+          "extension": {
+            "100.0": {
+              "price": -196,
+              "distancePct": -190.3,
+              "role": "target"
+            },
+            "127.2": {
+              "price": -315.4,
+              "distancePct": -245.3,
+              "role": "target"
+            },
+            "161.8": {
+              "price": -467.3,
+              "distancePct": -315.3,
+              "role": "target"
+            },
+            "200.0": {
+              "price": -635,
+              "distancePct": -392.6,
+              "role": "target"
+            },
+            "261.8": {
+              "price": -906.3,
+              "distancePct": -517.7,
+              "role": "target"
+            }
+          },
+          "nearestLevel": {
+            "type": "retracement",
+            "ratio": "23.6%",
+            "price": 254.6,
+            "distancePct": 17.3
+          },
+          "atr14": 31.4,
+          "notes": [
+            "最新のC点が未確定のため信頼度を下げています。",
+            "新しい高値・安値、波動変更、壁ドン、信用期日後の安値形成で再計算します。"
+          ]
+        },
+        "sixtyMinute": {
+          "timeframe": "60分足",
+          "direction": "unclear",
+          "status": "未取得",
+          "confidence": "低",
+          "anchor": {
+            "a": null,
+            "b": null,
+            "c": null,
+            "status": "unknown",
+            "selectedReason": "60分足OHLCVは現在の自動診断で未取得。",
+            "recalculatedAt": "要確認"
+          },
+          "retracement": {},
+          "extension": {},
+          "nearestLevel": null,
+          "atr14": null,
+          "notes": [
+            "TradingView等で日足候補帯への反応を確認します。"
+          ]
+        },
+        "nearestLevel": {
+          "type": "retracement",
+          "ratio": "38.2%",
+          "price": 209.8,
+          "distancePct": -3.3
+        },
+        "nearestSupport": {
+          "price": 209.8,
+          "zoneLow": null,
+          "zoneHigh": null,
+          "role": "support",
+          "confirmed": false,
+          "importance": "要確認",
+          "evidence": [
+            "日足38.2%リトレースメント"
+          ]
+        },
+        "nearestResistance": {
+          "price": 228,
+          "zoneLow": 226.3,
+          "zoneHigh": 229.7,
+          "role": "resistance",
+          "confirmed": true,
+          "importance": "中",
+          "evidence": [
+            "日足50.0%リトレースメント",
+            "NT値"
+          ]
+        },
+        "confluenceZones": [
+          {
+            "price": 209.4,
+            "zoneLow": 207.3,
+            "zoneHigh": 211.5,
+            "role": "support",
+            "confirmed": true,
+            "importance": "中",
+            "evidence": [
+              "25日線",
+              "日足38.2%リトレースメント"
+            ]
+          },
+          {
+            "price": 228,
+            "zoneLow": 226.3,
+            "zoneHigh": 229.7,
+            "role": "resistance",
+            "confirmed": true,
+            "importance": "中",
+            "evidence": [
+              "日足50.0%リトレースメント",
+              "NT値"
+            ]
+          },
+          {
+            "price": 249.6,
+            "zoneLow": 244.5,
+            "zoneHigh": 256.3,
+            "role": "resistance",
+            "confirmed": true,
+            "importance": "高",
+            "evidence": [
+              "日足61.8%リトレースメント",
+              "75日線",
+              "週足23.6%リトレースメント"
+            ]
+          },
+          {
+            "price": 267.5,
+            "zoneLow": 262.7,
+            "zoneHigh": 273.7,
+            "role": "resistance",
+            "confirmed": true,
+            "importance": "高",
+            "evidence": [
+              "200日線",
+              "N値",
+              "日足78.6%リトレースメント"
+            ]
+          },
+          {
+            "price": -3.1,
+            "zoneLow": -7.9,
+            "zoneHigh": 1.7,
+            "role": "support",
+            "confirmed": true,
+            "importance": "中",
+            "evidence": [
+              "日足161.8%エクステンション",
+              "需給の壁"
+            ]
+          }
+        ],
+        "elliottAlignment": {
+          "wave": "波動判定の信頼度は低い",
+          "alignment": "一部一致",
+          "alternativeCount": "波動判定の信頼度は低い。新高値・新安値、出来高、25日線、一目雲、信用残の更新でカウントを見直す。"
+        },
+        "ichimokuPriceTargetAlignment": {
+          "matchedTargets": [
+            "NT値",
+            "N値"
+          ],
+          "alignment": "一致"
+        },
+        "confirmation": {
+          "movingAverage": "75日線/100日線 デッドクロス",
+          "horizontalLevel": "候補帯あり",
+          "volume": "0.00倍",
+          "bollingerBand": "該当なし",
+          "ichimoku": "NT値・N値と近接",
+          "rsiMacd": "なし",
+          "reversalCandle": "要確認",
+          "supplyWall": "要確認"
+        },
+        "riskGate": {
+          "stopped": true,
+          "reasons": [
+            "市場・資金循環の判定が見送り"
+          ]
+        }
+      }
+    },
+    {
+      "ticker": "504A",
+      "name": "イノバセル",
+      "market": "確認中",
+      "industry": "確認中",
+      "referencePrice": null,
+      "score": null,
+      "rating": "未評価",
+      "action": "判定保留",
+      "summary": "2026-12-07 基準：原日足の版と調整済み履歴が一致しないため診断保留。",
+      "elliottWaveContext": {
+        "asOf": "要確認",
+        "currentWave": "要確認",
+        "waveConfidence": "低",
+        "score": null,
+        "recommendedAction": "要確認",
+        "marketWave": {
+          "phase": "要確認",
+          "capitalRotation": "要確認",
+          "rotationStatus": "要確認"
+        },
+        "sectorWave": {
+          "sector": "要確認",
+          "role": "要確認",
+          "fundFlow": "要確認",
+          "rotationStage": "見送り",
+          "rotationScore": 53
+        },
+        "stockWave": {
+          "wave": "要確認",
+          "nextWave": "要確認",
+          "invalidation": "要確認"
+        },
+        "alternativeScenario": "要確認",
+        "creditExpiryRelation": "要確認",
+        "capitalRotationRelation": "資金循環スコア: 見送り / 段階: 見送り",
+        "technicalConsistency": "要確認",
+        "priceTargetSummary": {
+          "nValue": null,
+          "eValue": null,
+          "ntValue": null,
+          "vValue": null,
+          "upsideToNValuePct": null,
+          "upsideToEValuePct": null,
+          "upsideToNtValuePct": null,
+          "reachedTargets": [],
+          "confluenceZones": [],
+          "timeTarget": null
+        },
+        "reasons": [],
+        "note": "エリオット波動単独では判断しません。"
+      },
+      "ichimokuPriceTargetContext": null,
+      "fibonacciContext": null
     },
     {
       "ticker": "7201",
@@ -17367,7 +19597,7 @@
       "score": 0,
       "rating": "見送り",
       "action": "監視",
-      "summary": "見送り評価（総合51点 / 行動0点 / 企業78点 / 今買う0点） / 業績は中立 / 需給は中立 / 保有/注目理由は再確認 / 現物のため支持線確認で余裕を持って判断 / 属性: プライム / 輸送用機器 / TOPIX Large70 / 地合い: 様子見 / ダイバージェンス: なし / 通常監視 / 信用期日需給: 中 / 今買う評価 0点 / 信用需給・壁: やや弱気 / 追い買い禁止。需給の壁突破、信用買残減少、出来高を伴う陽線を待つ。 / 波動: 第3波初期候補 / 買い / 値幅観測: N値 3,232円 / 余地 17.7% / フィボナッチ: 上昇押し目 / 支持候補 2,670円 / 一致度 83点 / 決算: 59点（基準日 2025-12-31 / 充足 78.9%） / 押し目スクリーニング: SCREENING_ONLY / SCREENING_ONLY / FO・SB 25点 / 三段階選定: 見送り",
+      "summary": "見送り評価（総合49点 / 行動0点 / 企業78点 / 今買う0点） / 業績は中立 / 需給は中立 / 保有/注目理由は再確認 / 現物のため支持線確認で余裕を持って判断 / 属性: プライム / 輸送用機器 / TOPIX Large70 / 地合い: 様子見 / ダイバージェンス: なし / 通常監視 / 信用期日需給: 中 / 今買う評価 0点 / 信用需給・壁: 弱気 / 新規買い見送り。保有株は戻り売り、支持線割れ、出来高増の陰線で縮小を検討。 / 波動: 第3波初期候補 / 買い / 値幅観測: N値 3,232円 / 余地 17.7% / フィボナッチ: 上昇押し目 / 支持候補 2,670円 / 一致度 83点 / 決算: 59点（基準日 2025-12-31 / 充足 78.9%） / 押し目スクリーニング: SCREENING_ONLY / SCREENING_ONLY / FO・SB 25点 / 三段階選定: 見送り",
       "elliottWaveContext": {
         "asOf": "2026-12-07",
         "currentWave": "第3波初期候補",
@@ -17384,7 +19614,7 @@
           "role": "要確認",
           "fundFlow": "対象外",
           "rotationStage": "見送り",
-          "rotationScore": 49
+          "rotationScore": 47
         },
         "stockWave": {
           "wave": "第3波初期候補",
@@ -17394,7 +19624,7 @@
         "alternativeScenario": "25日線割れ、雲下抜け、出来高増の陰線が出ればA波入りを優先して見直す。",
         "creditExpiryRelation": "2026-05-16〜2026-07-16",
         "capitalRotationRelation": "対象外 / 要確認 / 資金循環スコア: 見送り / 段階: 見送り",
-        "technicalConsistency": "BB: バンドウォーク候補 / MA: 上向きの並びを維持 / ダイバージェンス: なし / 信用需給: やや弱気",
+        "technicalConsistency": "BB: バンドウォーク候補 / MA: 上向きの並びを維持 / ダイバージェンス: なし / 信用需給: 弱気",
         "priceTargetSummary": {
           "nValue": 3232,
           "eValue": 3467,
@@ -17566,7 +19796,7 @@
         "upstreamAlignment": {
           "marketCapitalRotation": "TOPIX主力・バリュー",
           "themeSectorRotation": "対象外",
-          "creditSupply": "やや弱気",
+          "creditSupply": "弱気",
           "creditExpiry": "中"
         },
         "daily": {
@@ -17903,2234 +20133,6 @@
           ]
         }
       }
-    },
-    {
-      "ticker": "2875",
-      "name": "東洋水産",
-      "market": "確認中",
-      "industry": "食料品",
-      "referencePrice": null,
-      "score": 1,
-      "rating": "見送り",
-      "action": "監視",
-      "summary": "見送り評価（行動1点 / 企業55点 / 今買う1点） / 需給は中立 / 保有/注目理由は再確認 / 現物のため支持線確認で余裕を持って判断 / 属性: プライム / 食料品 / TOPIX Mid400 / 地合い: 様子見 / ダイバージェンス: 弱気 / 高値追い禁止 / 信用期日需給: 要確認 / 今買う評価 1点 / 信用需給・壁: やや強気 / 出来高を伴い需給の壁を維持できるなら押し目候補。高値追いは避ける。 / 波動: 第1波〜第3波移行候補 / 保有 / 値幅観測: N値 13,890円 / 余地 15.3% / フィボナッチ: 上昇延長 / 支持候補 11,250円 / 一致度 83点 / 決算: EDINETデータ待ちのため総合スコアへ未反映 / 押し目スクリーニング: SCREENING_ONLY / SCREENING_ONLY / FO・SB 23点 / 三段階選定: 見送り",
-      "elliottWaveContext": {
-        "asOf": "2026-12-07",
-        "currentWave": "第1波〜第3波移行候補",
-        "waveConfidence": "低",
-        "score": 20,
-        "recommendedAction": "保有",
-        "marketWave": {
-          "phase": "戻り売り優勢",
-          "capitalRotation": "TOPIX主力・バリュー",
-          "rotationStatus": "要確認"
-        },
-        "sectorWave": {
-          "sector": "日次方針 守り・現金厚め",
-          "role": "要確認",
-          "fundFlow": "対象外",
-          "rotationStage": "見送り",
-          "rotationScore": 54
-        },
-        "stockWave": {
-          "wave": "第1波〜第3波移行候補",
-          "nextWave": "第4波または第5波",
-          "invalidation": "第1波始点またはC点を明確に割った場合は波動カウントを見直す。"
-        },
-        "alternativeScenario": "波動判定の信頼度は低い。新高値・新安値、出来高、25日線、一目雲、信用残の更新でカウントを見直す。",
-        "creditExpiryRelation": "2026-08-02〜2026-10-02",
-        "capitalRotationRelation": "対象外 / 要確認 / 資金循環スコア: 見送り / 段階: 見送り",
-        "technicalConsistency": "BB: 上昇バンドウォーク / MA: 75日線/100日線 ゴールデンクロス接近 / ダイバージェンス: 弱気 / 信用需給: やや強気",
-        "priceTargetSummary": {
-          "nValue": 13890,
-          "eValue": 14230,
-          "ntValue": 13560,
-          "vValue": 12160,
-          "upsideToNValuePct": 15.3,
-          "upsideToEValuePct": null,
-          "upsideToNtValuePct": null,
-          "reachedTargets": [],
-          "confluenceZones": [
-            {
-              "price": 13960,
-              "label": "N値と週足N値が近接",
-              "diffPct": 1,
-              "importance": "高"
-            },
-            {
-              "price": 14130,
-              "label": "E値と週足N値が近接",
-              "diffPct": 1.4,
-              "importance": "高"
-            }
-          ],
-          "timeTarget": "2027-02-08〜2027-02-14（中心 2027-02-11）"
-        },
-        "reasons": [
-          "市場: TOPIX主力・バリュー",
-          "セクター: 日次方針 守り・現金厚め / 要確認",
-          "バンドウォーク: 上昇バンドウォーク",
-          "N値まで15.3%",
-          "弱気ダイバージェンス（弱気7点）"
-        ],
-        "note": "エリオット波動単独では判断しない。市場・資金循環、信用需給、信用期日、値幅観測、ボリンジャーバンド、一目均衡表、RSI/MACD/出来高を統合して確認する。"
-      },
-      "ichimokuPriceTargetContext": {
-        "asOf": "2026-12-07",
-        "status": "算出済み",
-        "currentPrice": 12050,
-        "nValue": 13890,
-        "eValue": 14230,
-        "ntValue": 13560,
-        "vValue": 12160,
-        "upsideToNValuePct": 15.3,
-        "upsideToEValuePct": 18,
-        "upsideToNtValuePct": 12.5,
-        "downsideToCValuePct": -4.7,
-        "riskReward": 3.26,
-        "targetRating": "★★★★★",
-        "reachedTargets": [],
-        "profitTakingCandidate": false,
-        "buyCandidate": true,
-        "daily": {
-          "timeframe": "日足",
-          "status": "算出済み",
-          "confidence": "低",
-          "anchors": {
-            "a": {
-              "date": "2026-10-02",
-              "price": 9415
-            },
-            "b": {
-              "date": "2026-12-07",
-              "price": 11820
-            },
-            "c": {
-              "date": "2026-12-07",
-              "price": 11490
-            },
-            "incompletePullback": {
-              "date": "要確認",
-              "price": null
-            }
-          },
-          "targets": {
-            "n": {
-              "price": 13890,
-              "formula": "C + (B - A)",
-              "reached": false
-            },
-            "e": {
-              "price": 14230,
-              "formula": "B + (B - A)",
-              "reached": false
-            },
-            "nt": {
-              "price": 13560,
-              "formula": "C + (C - A)",
-              "reached": false
-            },
-            "v": {
-              "price": 12160,
-              "formula": "B + (B - C)",
-              "reached": false
-            }
-          },
-          "upside": {
-            "n": 15.3,
-            "e": 18,
-            "nt": 12.5,
-            "v": 0.9
-          },
-          "timeTarget": {
-            "status": "暫定算出",
-            "window": "2027-02-08〜2027-02-14（中心 2027-02-11）",
-            "note": "一目均衡表の時間論は日柄の目安。価格到達を保証せず、出来高・需給・市場構造で再確認する。"
-          }
-        },
-        "weekly": {
-          "timeframe": "週足",
-          "status": "算出済み",
-          "confidence": "中",
-          "anchors": {
-            "a": {
-              "date": "2025-04-11",
-              "price": 7535
-            },
-            "b": {
-              "date": "2026-03-06",
-              "price": 12150
-            },
-            "c": {
-              "date": "2026-10-02",
-              "price": 9415
-            },
-            "incompletePullback": null
-          },
-          "targets": {
-            "n": {
-              "price": 14030,
-              "formula": "C + (B - A)",
-              "reached": false
-            },
-            "e": {
-              "price": 16760,
-              "formula": "B + (B - A)",
-              "reached": false
-            },
-            "nt": {
-              "price": 11300,
-              "formula": "C + (C - A)",
-              "reached": true
-            },
-            "v": {
-              "price": 14880,
-              "formula": "B + (B - C)",
-              "reached": false
-            }
-          },
-          "upside": {
-            "n": 16.4,
-            "e": 39.1,
-            "nt": -6.3,
-            "v": 23.5
-          },
-          "timeTarget": {
-            "status": "暫定算出",
-            "window": "2027-08-24〜2027-08-30（中心 2027-08-27）",
-            "note": "一目均衡表の時間論は日柄の目安。価格到達を保証せず、出来高・需給・市場構造で再確認する。"
-          }
-        },
-        "sixtyMinute": {
-          "timeframe": "60分足",
-          "status": "未取得",
-          "note": "現在の自動診断データは日足中心のため、60分足の値幅観測はTradingView等で別途確認。"
-        },
-        "confluenceZones": [
-          {
-            "price": 13960,
-            "label": "N値と週足N値が近接",
-            "diffPct": 1,
-            "importance": "高"
-          },
-          {
-            "price": 14130,
-            "label": "E値と週足N値が近接",
-            "diffPct": 1.4,
-            "importance": "高"
-          }
-        ],
-        "timeTarget": {
-          "status": "暫定算出",
-          "window": "2027-02-08〜2027-02-14（中心 2027-02-11）",
-          "note": "一目均衡表の時間論は日柄の目安。価格到達を保証せず、出来高・需給・市場構造で再確認する。"
-        },
-        "updateRule": "新しい高値・安値が形成されたらN値・E値・NT値・V値を再計算する。"
-      },
-      "fibonacciContext": {
-        "asOf": "2026-12-07",
-        "status": "算出済み",
-        "directionalBias": "上昇延長",
-        "considerationStatus": "見送り",
-        "confluenceScore": 83,
-        "confidence": "高",
-        "currentPrice": {
-          "value": 12050,
-          "quoteDate": "2026-12-07",
-          "stale": false
-        },
-        "upstreamAlignment": {
-          "marketCapitalRotation": "TOPIX主力・バリュー",
-          "themeSectorRotation": "対象外",
-          "creditSupply": "やや強気",
-          "creditExpiry": "要確認"
-        },
-        "daily": {
-          "timeframe": "日足",
-          "direction": "up",
-          "status": "算出済み",
-          "confidence": "低",
-          "anchor": {
-            "a": {
-              "label": "A 起点安値",
-              "date": "2026-10-02",
-              "price": 9415
-            },
-            "b": {
-              "label": "B 主要高値",
-              "date": "2026-12-07",
-              "price": 11820
-            },
-            "c": null,
-            "status": "provisional",
-            "selectedReason": "日足直近120本の主要高安を時系列で選定。C未形成のため拡張値は暫定停止。",
-            "recalculatedAt": "2026-12-07"
-          },
-          "retracement": {
-            "23.6": {
-              "price": 11250,
-              "distancePct": -6.6,
-              "role": "support"
-            },
-            "38.2": {
-              "price": 10900,
-              "distancePct": -9.5,
-              "role": "support"
-            },
-            "50.0": {
-              "price": 10620,
-              "distancePct": -11.9,
-              "role": "support"
-            },
-            "61.8": {
-              "price": 10330,
-              "distancePct": -14.2,
-              "role": "support"
-            },
-            "78.6": {
-              "price": 9930,
-              "distancePct": -17.6,
-              "role": "support"
-            }
-          },
-          "extension": {},
-          "nearestLevel": {
-            "type": "retracement",
-            "ratio": "23.6%",
-            "price": 11250,
-            "distancePct": -6.6
-          },
-          "atr14": 279.6,
-          "notes": [
-            "最新のC点が未確定のため信頼度を下げています。",
-            "新しい高値・安値、波動変更、壁ドン、信用期日後の安値形成で再計算します。"
-          ]
-        },
-        "weekly": {
-          "timeframe": "週足",
-          "direction": "up",
-          "status": "算出済み",
-          "confidence": "中",
-          "anchor": {
-            "a": {
-              "label": "A 起点安値",
-              "date": "2025-04-11",
-              "price": 7535
-            },
-            "b": {
-              "label": "B 主要高値",
-              "date": "2026-03-06",
-              "price": 12150
-            },
-            "c": {
-              "label": "C 押し目安値",
-              "date": "2026-10-02",
-              "price": 9415
-            },
-            "status": "confirmed",
-            "selectedReason": "週足直近120本の主要高安を時系列で選定。C形成後は新高値・新安値で再計算。",
-            "recalculatedAt": "2026-12-07"
-          },
-          "retracement": {
-            "23.6": {
-              "price": 11060,
-              "distancePct": -8.2,
-              "role": "support"
-            },
-            "38.2": {
-              "price": 10380,
-              "distancePct": -13.8,
-              "role": "support"
-            },
-            "50.0": {
-              "price": 9840,
-              "distancePct": -18.3,
-              "role": "support"
-            },
-            "61.8": {
-              "price": 9296,
-              "distancePct": -22.9,
-              "role": "support"
-            },
-            "78.6": {
-              "price": 8522,
-              "distancePct": -29.3,
-              "role": "support"
-            }
-          },
-          "extension": {
-            "100.0": {
-              "price": 14030,
-              "distancePct": 16.4,
-              "role": "target"
-            },
-            "127.2": {
-              "price": 15280,
-              "distancePct": 26.8,
-              "role": "target"
-            },
-            "161.8": {
-              "price": 16880,
-              "distancePct": 40.1,
-              "role": "target"
-            },
-            "200.0": {
-              "price": 18640,
-              "distancePct": 54.7,
-              "role": "target"
-            },
-            "261.8": {
-              "price": 21490,
-              "distancePct": 78.3,
-              "role": "target"
-            }
-          },
-          "nearestLevel": {
-            "type": "retracement",
-            "ratio": "23.6%",
-            "price": 11060,
-            "distancePct": -8.2
-          },
-          "atr14": 597.1,
-          "notes": [
-            "新しい高値・安値、波動変更、壁ドン、信用期日後の安値形成で再計算します。"
-          ]
-        },
-        "sixtyMinute": {
-          "timeframe": "60分足",
-          "direction": "unclear",
-          "status": "未取得",
-          "confidence": "低",
-          "anchor": {
-            "a": null,
-            "b": null,
-            "c": null,
-            "status": "unknown",
-            "selectedReason": "60分足OHLCVは現在の自動診断で未取得。",
-            "recalculatedAt": "要確認"
-          },
-          "retracement": {},
-          "extension": {},
-          "nearestLevel": null,
-          "atr14": null,
-          "notes": [
-            "TradingView等で日足候補帯への反応を確認します。"
-          ]
-        },
-        "nearestLevel": {
-          "type": "retracement",
-          "ratio": "23.6%",
-          "price": 11250,
-          "distancePct": -6.6
-        },
-        "nearestSupport": {
-          "price": 11250,
-          "zoneLow": null,
-          "zoneHigh": null,
-          "role": "support",
-          "confirmed": false,
-          "importance": "要確認",
-          "evidence": [
-            "日足23.6%リトレースメント"
-          ]
-        },
-        "nearestResistance": {
-          "price": 13960,
-          "zoneLow": 13860,
-          "zoneHigh": 14060,
-          "role": "target",
-          "confirmed": true,
-          "importance": "中",
-          "evidence": [
-            "N値",
-            "週足100.0%エクステンション"
-          ]
-        },
-        "confluenceZones": [
-          {
-            "price": 10950,
-            "zoneLow": 10860,
-            "zoneHigh": 11090,
-            "role": "support",
-            "confirmed": true,
-            "importance": "高",
-            "evidence": [
-              "25日線",
-              "日足38.2%リトレースメント",
-              "週足23.6%リトレースメント"
-            ]
-          },
-          {
-            "price": 10620,
-            "zoneLow": 10590,
-            "zoneHigh": 10660,
-            "role": "support",
-            "confirmed": true,
-            "importance": "中",
-            "evidence": [
-              "日足50.0%リトレースメント",
-              "200日線"
-            ]
-          },
-          {
-            "price": 10350,
-            "zoneLow": 10200,
-            "zoneHigh": 10490,
-            "role": "support",
-            "confirmed": true,
-            "importance": "高",
-            "evidence": [
-              "需給撤退ライン",
-              "日足61.8%リトレースメント",
-              "週足38.2%リトレースメント",
-              "75日線"
-            ]
-          },
-          {
-            "price": 13960,
-            "zoneLow": 13860,
-            "zoneHigh": 14060,
-            "role": "target",
-            "confirmed": true,
-            "importance": "中",
-            "evidence": [
-              "N値",
-              "週足100.0%エクステンション"
-            ]
-          },
-          {
-            "price": 9885,
-            "zoneLow": 9813,
-            "zoneHigh": 9957,
-            "role": "support",
-            "confirmed": true,
-            "importance": "中",
-            "evidence": [
-              "週足50.0%リトレースメント",
-              "日足78.6%リトレースメント"
-            ]
-          }
-        ],
-        "elliottAlignment": {
-          "wave": "第1波〜第3波移行候補",
-          "alignment": "一部一致",
-          "alternativeCount": "波動判定の信頼度は低い。新高値・新安値、出来高、25日線、一目雲、信用残の更新でカウントを見直す。"
-        },
-        "ichimokuPriceTargetAlignment": {
-          "matchedTargets": [
-            "N値"
-          ],
-          "alignment": "一部一致"
-        },
-        "confirmation": {
-          "movingAverage": "75日線/100日線 ゴールデンクロス接近",
-          "horizontalLevel": "候補帯あり",
-          "volume": "0.00倍",
-          "bollingerBand": "上昇バンドウォーク",
-          "ichimoku": "N値と近接",
-          "rsiMacd": "弱気",
-          "reversalCandle": "要確認",
-          "supplyWall": "要確認"
-        },
-        "riskGate": {
-          "stopped": true,
-          "reasons": [
-            "市場・資金循環の判定が見送り"
-          ]
-        }
-      }
-    },
-    {
-      "ticker": "4563",
-      "name": "アンジェス",
-      "market": "確認中",
-      "industry": "医薬品",
-      "referencePrice": null,
-      "score": 0,
-      "rating": "見送り",
-      "action": "監視",
-      "summary": "見送り評価（行動0点 / 企業45点 / 今買う0点） / 需給は中立 / 保有/注目理由は再確認 / 現物のため支持線確認で余裕を持って判断 / 属性: グロース / 医薬品 / 地合い: 様子見 / ダイバージェンス: 強気 / 反発確認 / 信用期日需給: 中 / 今買う評価 0点 / 波動: 第3波初期候補 / 利益確定 / 値幅観測: N値 46円 / 余地 39.4% / フィボナッチ: 下降戻り / 支持候補 31円 / 一致度 80点 / 決算: EDINETデータ待ちのため総合スコアへ未反映 / 押し目スクリーニング: SCREENING_ONLY / SCREENING_ONLY / FO・SB 10点",
-      "elliottWaveContext": {
-        "asOf": "2026-12-07",
-        "currentWave": "第3波初期候補",
-        "waveConfidence": "中",
-        "score": -10,
-        "recommendedAction": "利益確定",
-        "marketWave": {
-          "phase": "戻り売り優勢",
-          "capitalRotation": "TOPIX主力・バリュー",
-          "rotationStatus": "要確認"
-        },
-        "sectorWave": {
-          "sector": "日次方針 守り・現金厚め",
-          "role": "要確認",
-          "fundFlow": "対象外",
-          "rotationStage": "利益確定局面",
-          "rotationScore": 49
-        },
-        "stockWave": {
-          "wave": "第3波初期候補",
-          "nextWave": "第4波または第5波",
-          "invalidation": "第1波始点またはC点を明確に割った場合は波動カウントを見直す。"
-        },
-        "alternativeScenario": "25日線割れ、雲下抜け、出来高増の陰線が出ればA波入りを優先して見直す。",
-        "creditExpiryRelation": "2026-02-01〜2026-04-01",
-        "capitalRotationRelation": "対象外 / 要確認 / 資金循環スコア: 見送り / 段階: 利益確定局面",
-        "technicalConsistency": "BB: 終了警戒 / MA: 5日線/75日線 ゴールデンクロス接近 / ダイバージェンス: 強気 / 信用需給: 中立",
-        "priceTargetSummary": {
-          "nValue": 46,
-          "eValue": 55,
-          "ntValue": 37,
-          "vValue": 48,
-          "upsideToNValuePct": 39.4,
-          "upsideToEValuePct": null,
-          "upsideToNtValuePct": null,
-          "reachedTargets": [],
-          "confluenceZones": [
-            {
-              "price": 48,
-              "label": "V値と週足V値が近接",
-              "diffPct": 0,
-              "importance": "高"
-            }
-          ],
-          "timeTarget": "2026-12-17〜2026-12-23（中心 2026-12-20）"
-        },
-        "reasons": [
-          "市場: TOPIX主力・バリュー",
-          "セクター: 日次方針 守り・現金厚め / 要確認",
-          "N値まで39.4%",
-          "GMMA: 短期束上向き/縮小、長期束下向き/収束",
-          "GMMA停止: 短期束が長期束より下・株価が長期束を下回る"
-        ],
-        "note": "エリオット波動単独では判断しない。市場・資金循環、信用需給、信用期日、値幅観測、ボリンジャーバンド、一目均衡表、RSI/MACD/出来高を統合して確認する。"
-      },
-      "ichimokuPriceTargetContext": {
-        "asOf": "2026-12-07",
-        "status": "算出済み",
-        "currentPrice": 33,
-        "nValue": 46,
-        "eValue": 55,
-        "ntValue": 37,
-        "vValue": 48,
-        "upsideToNValuePct": 39.4,
-        "upsideToEValuePct": 66.7,
-        "upsideToNtValuePct": 12.1,
-        "downsideToCValuePct": -9.1,
-        "riskReward": 4.33,
-        "targetRating": "★★★★★",
-        "reachedTargets": [],
-        "profitTakingCandidate": false,
-        "buyCandidate": true,
-        "daily": {
-          "timeframe": "日足",
-          "status": "算出済み",
-          "confidence": "低",
-          "anchors": {
-            "a": {
-              "date": "2026-11-19",
-              "price": 23
-            },
-            "b": {
-              "date": "2026-12-02",
-              "price": 39
-            },
-            "c": {
-              "date": "2026-12-07",
-              "price": 30
-            },
-            "incompletePullback": null
-          },
-          "targets": {
-            "n": {
-              "price": 46,
-              "formula": "C + (B - A)",
-              "reached": false
-            },
-            "e": {
-              "price": 55,
-              "formula": "B + (B - A)",
-              "reached": false
-            },
-            "nt": {
-              "price": 37,
-              "formula": "C + (C - A)",
-              "reached": false
-            },
-            "v": {
-              "price": 48,
-              "formula": "B + (B - C)",
-              "reached": false
-            }
-          },
-          "upside": {
-            "n": 39.4,
-            "e": 66.7,
-            "nt": 12.1,
-            "v": 45.5
-          },
-          "timeTarget": {
-            "status": "暫定算出",
-            "window": "2026-12-17〜2026-12-23（中心 2026-12-20）",
-            "note": "一目均衡表の時間論は日柄の目安。価格到達を保証せず、出来高・需給・市場構造で再確認する。"
-          }
-        },
-        "weekly": {
-          "timeframe": "週足",
-          "status": "算出済み",
-          "confidence": "低",
-          "anchors": {
-            "a": {
-              "date": "2026-09-18",
-              "price": 34
-            },
-            "b": {
-              "date": "2026-12-04",
-              "price": 39
-            },
-            "c": {
-              "date": "2026-12-07",
-              "price": 30
-            },
-            "incompletePullback": {
-              "date": "要確認",
-              "price": null
-            }
-          },
-          "targets": {
-            "n": {
-              "price": 35,
-              "formula": "C + (B - A)",
-              "reached": false
-            },
-            "e": {
-              "price": 44,
-              "formula": "B + (B - A)",
-              "reached": false
-            },
-            "nt": {
-              "price": 26,
-              "formula": "C + (C - A)",
-              "reached": true
-            },
-            "v": {
-              "price": 48,
-              "formula": "B + (B - C)",
-              "reached": false
-            }
-          },
-          "upside": {
-            "n": 6.1,
-            "e": 33.3,
-            "nt": -21.2,
-            "v": 45.5
-          },
-          "timeTarget": {
-            "status": "暫定算出",
-            "window": "2027-02-19〜2027-02-25（中心 2027-02-22）",
-            "note": "一目均衡表の時間論は日柄の目安。価格到達を保証せず、出来高・需給・市場構造で再確認する。"
-          }
-        },
-        "sixtyMinute": {
-          "timeframe": "60分足",
-          "status": "未取得",
-          "note": "現在の自動診断データは日足中心のため、60分足の値幅観測はTradingView等で別途確認。"
-        },
-        "confluenceZones": [
-          {
-            "price": 48,
-            "label": "V値と週足V値が近接",
-            "diffPct": 0,
-            "importance": "高"
-          }
-        ],
-        "timeTarget": {
-          "status": "暫定算出",
-          "window": "2026-12-17〜2026-12-23（中心 2026-12-20）",
-          "note": "一目均衡表の時間論は日柄の目安。価格到達を保証せず、出来高・需給・市場構造で再確認する。"
-        },
-        "updateRule": "新しい高値・安値が形成されたらN値・E値・NT値・V値を再計算する。"
-      },
-      "fibonacciContext": {
-        "asOf": "2026-12-07",
-        "status": "算出済み",
-        "directionalBias": "下降戻り",
-        "considerationStatus": "見送り",
-        "confluenceScore": 80,
-        "confidence": "高",
-        "currentPrice": {
-          "value": 33,
-          "quoteDate": "2026-12-07",
-          "stale": false
-        },
-        "upstreamAlignment": {
-          "marketCapitalRotation": "TOPIX主力・バリュー",
-          "themeSectorRotation": "対象外",
-          "creditSupply": "中立",
-          "creditExpiry": "中"
-        },
-        "daily": {
-          "timeframe": "日足",
-          "direction": "down",
-          "status": "算出済み",
-          "confidence": "中",
-          "anchor": {
-            "a": {
-              "label": "A 起点高値",
-              "date": "2026-07-17",
-              "price": 56
-            },
-            "b": {
-              "label": "B 主要安値",
-              "date": "2026-11-19",
-              "price": 23
-            },
-            "c": {
-              "label": "C 戻り高値",
-              "date": "2026-12-02",
-              "price": 39
-            },
-            "status": "confirmed",
-            "selectedReason": "日足直近120本の主要高安を時系列で選定。C形成後は新高値・新安値で再計算。",
-            "recalculatedAt": "2026-12-07"
-          },
-          "retracement": {
-            "23.6": {
-              "price": 30.8,
-              "distancePct": -6.7,
-              "role": "resistance"
-            },
-            "38.2": {
-              "price": 35.6,
-              "distancePct": 7.9,
-              "role": "resistance"
-            },
-            "50.0": {
-              "price": 39.5,
-              "distancePct": 19.7,
-              "role": "resistance"
-            },
-            "61.8": {
-              "price": 43.4,
-              "distancePct": 31.5,
-              "role": "resistance"
-            },
-            "78.6": {
-              "price": 48.9,
-              "distancePct": 48.3,
-              "role": "resistance"
-            }
-          },
-          "extension": {
-            "100.0": {
-              "price": 6,
-              "distancePct": -81.8,
-              "role": "target"
-            },
-            "127.2": {
-              "price": -3,
-              "distancePct": -109,
-              "role": "target"
-            },
-            "161.8": {
-              "price": -14.4,
-              "distancePct": -143.6,
-              "role": "target"
-            },
-            "200.0": {
-              "price": -27,
-              "distancePct": -181.8,
-              "role": "target"
-            },
-            "261.8": {
-              "price": -47.4,
-              "distancePct": -243.6,
-              "role": "target"
-            }
-          },
-          "nearestLevel": {
-            "type": "retracement",
-            "ratio": "23.6%",
-            "price": 30.8,
-            "distancePct": -6.7
-          },
-          "atr14": 3,
-          "notes": [
-            "新しい高値・安値、波動変更、壁ドン、信用期日後の安値形成で再計算します。"
-          ]
-        },
-        "weekly": {
-          "timeframe": "週足",
-          "direction": "down",
-          "status": "算出済み",
-          "confidence": "中",
-          "anchor": {
-            "a": {
-              "label": "A 起点高値",
-              "date": "2025-09-05",
-              "price": 120
-            },
-            "b": {
-              "label": "B 主要安値",
-              "date": "2026-11-20",
-              "price": 23
-            },
-            "c": {
-              "label": "C 戻り高値",
-              "date": "2026-12-04",
-              "price": 39
-            },
-            "status": "confirmed",
-            "selectedReason": "週足直近120本の主要高安を時系列で選定。C形成後は新高値・新安値で再計算。",
-            "recalculatedAt": "2026-12-07"
-          },
-          "retracement": {
-            "23.6": {
-              "price": 45.9,
-              "distancePct": 39.1,
-              "role": "resistance"
-            },
-            "38.2": {
-              "price": 60.1,
-              "distancePct": 82,
-              "role": "resistance"
-            },
-            "50.0": {
-              "price": 71.5,
-              "distancePct": 116.7,
-              "role": "resistance"
-            },
-            "61.8": {
-              "price": 82.9,
-              "distancePct": 151.4,
-              "role": "resistance"
-            },
-            "78.6": {
-              "price": 99.2,
-              "distancePct": 200.7,
-              "role": "resistance"
-            }
-          },
-          "extension": {
-            "100.0": {
-              "price": -58,
-              "distancePct": -275.8,
-              "role": "target"
-            },
-            "127.2": {
-              "price": -84.4,
-              "distancePct": -355.7,
-              "role": "target"
-            },
-            "161.8": {
-              "price": -117.9,
-              "distancePct": -457.4,
-              "role": "target"
-            },
-            "200.0": {
-              "price": -155,
-              "distancePct": -569.7,
-              "role": "target"
-            },
-            "261.8": {
-              "price": -214.9,
-              "distancePct": -751.4,
-              "role": "target"
-            }
-          },
-          "nearestLevel": {
-            "type": "retracement",
-            "ratio": "23.6%",
-            "price": 45.9,
-            "distancePct": 39.1
-          },
-          "atr14": 4.1,
-          "notes": [
-            "新しい高値・安値、波動変更、壁ドン、信用期日後の安値形成で再計算します。"
-          ]
-        },
-        "sixtyMinute": {
-          "timeframe": "60分足",
-          "direction": "unclear",
-          "status": "未取得",
-          "confidence": "低",
-          "anchor": {
-            "a": null,
-            "b": null,
-            "c": null,
-            "status": "unknown",
-            "selectedReason": "60分足OHLCVは現在の自動診断で未取得。",
-            "recalculatedAt": "要確認"
-          },
-          "retracement": {},
-          "extension": {},
-          "nearestLevel": null,
-          "atr14": null,
-          "notes": [
-            "TradingView等で日足候補帯への反応を確認します。"
-          ]
-        },
-        "nearestLevel": {
-          "type": "retracement",
-          "ratio": "23.6%",
-          "price": 30.8,
-          "distancePct": -6.7
-        },
-        "nearestSupport": {
-          "price": 30.8,
-          "zoneLow": null,
-          "zoneHigh": null,
-          "role": "support",
-          "confirmed": false,
-          "importance": "要確認",
-          "evidence": [
-            "日足23.6%リトレースメント"
-          ]
-        },
-        "nearestResistance": {
-          "price": 35.6,
-          "zoneLow": null,
-          "zoneHigh": null,
-          "role": "resistance",
-          "confirmed": false,
-          "importance": "要確認",
-          "evidence": [
-            "日足38.2%リトレースメント"
-          ]
-        },
-        "confluenceZones": [
-          {
-            "price": 36.3,
-            "zoneLow": 35.4,
-            "zoneHigh": 37.2,
-            "role": "resistance",
-            "confirmed": true,
-            "importance": "中",
-            "evidence": [
-              "日足38.2%リトレースメント",
-              "NT値"
-            ]
-          },
-          {
-            "price": 45.7,
-            "zoneLow": 45,
-            "zoneHigh": 46.2,
-            "role": "resistance",
-            "confirmed": true,
-            "importance": "高",
-            "evidence": [
-              "200日線",
-              "週足23.6%リトレースメント",
-              "N値"
-            ]
-          },
-          {
-            "price": 48.5,
-            "zoneLow": 47.8,
-            "zoneHigh": 49.1,
-            "role": "resistance",
-            "confirmed": true,
-            "importance": "中",
-            "evidence": [
-              "V値",
-              "日足78.6%リトレースメント"
-            ]
-          }
-        ],
-        "elliottAlignment": {
-          "wave": "第3波初期候補",
-          "alignment": "一致",
-          "alternativeCount": "25日線割れ、雲下抜け、出来高増の陰線が出ればA波入りを優先して見直す。"
-        },
-        "ichimokuPriceTargetAlignment": {
-          "matchedTargets": [
-            "NT値",
-            "N値",
-            "V値"
-          ],
-          "alignment": "一致"
-        },
-        "confirmation": {
-          "movingAverage": "5日線/75日線 ゴールデンクロス接近",
-          "horizontalLevel": "候補帯あり",
-          "volume": "0.00倍",
-          "bollingerBand": "終了警戒",
-          "ichimoku": "NT値・N値・V値と近接",
-          "rsiMacd": "強気",
-          "reversalCandle": "要確認",
-          "supplyWall": "要確認"
-        },
-        "riskGate": {
-          "stopped": true,
-          "reasons": [
-            "市場・資金循環の判定が見送り"
-          ]
-        }
-      }
-    },
-    {
-      "ticker": "4582",
-      "name": "シンバイオ製薬",
-      "market": "確認中",
-      "industry": "医薬品",
-      "referencePrice": null,
-      "score": 0,
-      "rating": "見送り",
-      "action": "監視",
-      "summary": "見送り評価（行動0点 / 企業45点 / 今買う0点） / 需給は中立 / 保有/注目理由は再確認 / 現物のため支持線確認で余裕を持って判断 / 属性: グロース / 医薬品 / 地合い: 様子見 / ダイバージェンス: 弱気 / 高値追い禁止 / 信用期日需給: 中 / 今買う評価 0点 / 波動: 第1波〜第3波移行候補 / 利益確定 / 値幅観測: N値 151円 / 余地 45.2% / フィボナッチ: 上昇押し目 / 支持候補 104円 / 一致度 82点 / 決算: EDINETデータ待ちのため総合スコアへ未反映 / 押し目スクリーニング: SCREENING_ONLY / SCREENING_ONLY / FO・SB 5点 / 三段階選定: 見送り",
-      "elliottWaveContext": {
-        "asOf": "2026-12-07",
-        "currentWave": "第1波〜第3波移行候補",
-        "waveConfidence": "低",
-        "score": -40,
-        "recommendedAction": "利益確定",
-        "marketWave": {
-          "phase": "戻り売り優勢",
-          "capitalRotation": "TOPIX主力・バリュー",
-          "rotationStatus": "要確認"
-        },
-        "sectorWave": {
-          "sector": "日次方針 守り・現金厚め",
-          "role": "要確認",
-          "fundFlow": "対象外",
-          "rotationStage": "見送り",
-          "rotationScore": 47
-        },
-        "stockWave": {
-          "wave": "第1波〜第3波移行候補",
-          "nextWave": "第4波または第5波",
-          "invalidation": "第1波始点またはC点を明確に割った場合は波動カウントを見直す。"
-        },
-        "alternativeScenario": "波動判定の信頼度は低い。新高値・新安値、出来高、25日線、一目雲、信用残の更新でカウントを見直す。",
-        "creditExpiryRelation": "2024-12-19〜2025-02-19",
-        "capitalRotationRelation": "対象外 / 要確認 / 資金循環スコア: 見送り / 段階: 見送り",
-        "technicalConsistency": "BB: 単発+2σ接触または勢い不足 / MA: 並びは要確認 / ダイバージェンス: 弱気 / 信用需給: 中立",
-        "priceTargetSummary": {
-          "nValue": 151,
-          "eValue": 177,
-          "ntValue": 125,
-          "vValue": 135,
-          "upsideToNValuePct": 45.2,
-          "upsideToEValuePct": null,
-          "upsideToNtValuePct": null,
-          "reachedTargets": [],
-          "confluenceZones": [
-            {
-              "price": 137,
-              "label": "V値と週足N値が近接",
-              "diffPct": 3,
-              "importance": "中"
-            },
-            {
-              "price": 135,
-              "label": "V値と週足V値が近接",
-              "diffPct": 0,
-              "importance": "高"
-            }
-          ],
-          "timeTarget": "2027-01-02〜2027-01-08（中心 2027-01-05）"
-        },
-        "reasons": [
-          "市場: TOPIX主力・バリュー",
-          "セクター: 日次方針 守り・現金厚め / 要確認",
-          "N値まで45.2%",
-          "弱気ダイバージェンス（弱気8点）",
-          "GMMA: 短期束上向き/縮小、長期束上向き/縮小"
-        ],
-        "note": "エリオット波動単独では判断しない。市場・資金循環、信用需給、信用期日、値幅観測、ボリンジャーバンド、一目均衡表、RSI/MACD/出来高を統合して確認する。"
-      },
-      "ichimokuPriceTargetContext": {
-        "asOf": "2026-12-07",
-        "status": "算出済み",
-        "currentPrice": 104,
-        "nValue": 151,
-        "eValue": 177,
-        "ntValue": 125,
-        "vValue": 135,
-        "upsideToNValuePct": 45.2,
-        "upsideToEValuePct": 70.2,
-        "upsideToNtValuePct": 20.2,
-        "downsideToCValuePct": -20.2,
-        "riskReward": 2.24,
-        "targetRating": "★★★★★",
-        "reachedTargets": [],
-        "profitTakingCandidate": false,
-        "buyCandidate": true,
-        "daily": {
-          "timeframe": "日足",
-          "status": "算出済み",
-          "confidence": "低",
-          "anchors": {
-            "a": {
-              "date": "2026-11-04",
-              "price": 41
-            },
-            "b": {
-              "date": "2026-12-03",
-              "price": 109
-            },
-            "c": {
-              "date": "2026-12-07",
-              "price": 83
-            },
-            "incompletePullback": {
-              "date": "要確認",
-              "price": null
-            }
-          },
-          "targets": {
-            "n": {
-              "price": 151,
-              "formula": "C + (B - A)",
-              "reached": false
-            },
-            "e": {
-              "price": 177,
-              "formula": "B + (B - A)",
-              "reached": false
-            },
-            "nt": {
-              "price": 125,
-              "formula": "C + (C - A)",
-              "reached": false
-            },
-            "v": {
-              "price": 135,
-              "formula": "B + (B - C)",
-              "reached": false
-            }
-          },
-          "upside": {
-            "n": 45.2,
-            "e": 70.2,
-            "nt": 20.2,
-            "v": 29.8
-          },
-          "timeTarget": {
-            "status": "暫定算出",
-            "window": "2027-01-02〜2027-01-08（中心 2027-01-05）",
-            "note": "一目均衡表の時間論は日柄の目安。価格到達を保証せず、出来高・需給・市場構造で再確認する。"
-          }
-        },
-        "weekly": {
-          "timeframe": "週足",
-          "status": "算出済み",
-          "confidence": "低",
-          "anchors": {
-            "a": {
-              "date": "2026-09-18",
-              "price": 53
-            },
-            "b": {
-              "date": "2026-12-04",
-              "price": 109
-            },
-            "c": {
-              "date": "2026-12-07",
-              "price": 83
-            },
-            "incompletePullback": {
-              "date": "要確認",
-              "price": null
-            }
-          },
-          "targets": {
-            "n": {
-              "price": 139,
-              "formula": "C + (B - A)",
-              "reached": false
-            },
-            "e": {
-              "price": 165,
-              "formula": "B + (B - A)",
-              "reached": false
-            },
-            "nt": {
-              "price": 113,
-              "formula": "C + (C - A)",
-              "reached": false
-            },
-            "v": {
-              "price": 135,
-              "formula": "B + (B - C)",
-              "reached": false
-            }
-          },
-          "upside": {
-            "n": 33.7,
-            "e": 58.7,
-            "nt": 8.7,
-            "v": 29.8
-          },
-          "timeTarget": {
-            "status": "暫定算出",
-            "window": "2027-02-19〜2027-02-25（中心 2027-02-22）",
-            "note": "一目均衡表の時間論は日柄の目安。価格到達を保証せず、出来高・需給・市場構造で再確認する。"
-          }
-        },
-        "sixtyMinute": {
-          "timeframe": "60分足",
-          "status": "未取得",
-          "note": "現在の自動診断データは日足中心のため、60分足の値幅観測はTradingView等で別途確認。"
-        },
-        "confluenceZones": [
-          {
-            "price": 137,
-            "label": "V値と週足N値が近接",
-            "diffPct": 3,
-            "importance": "中"
-          },
-          {
-            "price": 135,
-            "label": "V値と週足V値が近接",
-            "diffPct": 0,
-            "importance": "高"
-          }
-        ],
-        "timeTarget": {
-          "status": "暫定算出",
-          "window": "2027-01-02〜2027-01-08（中心 2027-01-05）",
-          "note": "一目均衡表の時間論は日柄の目安。価格到達を保証せず、出来高・需給・市場構造で再確認する。"
-        },
-        "updateRule": "新しい高値・安値が形成されたらN値・E値・NT値・V値を再計算する。"
-      },
-      "fibonacciContext": {
-        "asOf": "2026-12-07",
-        "status": "算出済み",
-        "directionalBias": "上昇押し目",
-        "considerationStatus": "見送り",
-        "confluenceScore": 82,
-        "confidence": "高",
-        "currentPrice": {
-          "value": 104,
-          "quoteDate": "2026-12-07",
-          "stale": false
-        },
-        "upstreamAlignment": {
-          "marketCapitalRotation": "TOPIX主力・バリュー",
-          "themeSectorRotation": "対象外",
-          "creditSupply": "中立",
-          "creditExpiry": "中"
-        },
-        "daily": {
-          "timeframe": "日足",
-          "direction": "up",
-          "status": "算出済み",
-          "confidence": "低",
-          "anchor": {
-            "a": {
-              "label": "A 起点安値",
-              "date": "2026-11-04",
-              "price": 41
-            },
-            "b": {
-              "label": "B 主要高値",
-              "date": "2026-12-03",
-              "price": 109
-            },
-            "c": {
-              "label": "C 押し目安値",
-              "date": "2026-12-07",
-              "price": 83
-            },
-            "status": "provisional",
-            "selectedReason": "日足直近120本の主要高安を時系列で選定。C形成後は新高値・新安値で再計算。",
-            "recalculatedAt": "2026-12-07"
-          },
-          "retracement": {
-            "23.6": {
-              "price": 93,
-              "distancePct": -10.6,
-              "role": "support"
-            },
-            "38.2": {
-              "price": 83,
-              "distancePct": -20.2,
-              "role": "support"
-            },
-            "50.0": {
-              "price": 75,
-              "distancePct": -27.9,
-              "role": "support"
-            },
-            "61.8": {
-              "price": 67,
-              "distancePct": -35.6,
-              "role": "support"
-            },
-            "78.6": {
-              "price": 55.6,
-              "distancePct": -46.6,
-              "role": "support"
-            }
-          },
-          "extension": {
-            "100.0": {
-              "price": 151,
-              "distancePct": 45.2,
-              "role": "target"
-            },
-            "127.2": {
-              "price": 169.5,
-              "distancePct": 63,
-              "role": "target"
-            },
-            "161.8": {
-              "price": 193,
-              "distancePct": 85.6,
-              "role": "target"
-            },
-            "200.0": {
-              "price": 219,
-              "distancePct": 110.6,
-              "role": "target"
-            },
-            "261.8": {
-              "price": 261,
-              "distancePct": 151,
-              "role": "target"
-            }
-          },
-          "nearestLevel": {
-            "type": "retracement",
-            "ratio": "23.6%",
-            "price": 93,
-            "distancePct": -10.6
-          },
-          "atr14": 14.5,
-          "notes": [
-            "最新のC点が未確定のため信頼度を下げています。",
-            "新しい高値・安値、波動変更、壁ドン、信用期日後の安値形成で再計算します。"
-          ]
-        },
-        "weekly": {
-          "timeframe": "週足",
-          "direction": "down",
-          "status": "算出済み",
-          "confidence": "中",
-          "anchor": {
-            "a": {
-              "label": "A 起点高値",
-              "date": "2024-08-30",
-              "price": 307
-            },
-            "b": {
-              "label": "B 主要安値",
-              "date": "2026-11-06",
-              "price": 41
-            },
-            "c": {
-              "label": "C 戻り高値",
-              "date": "2026-12-04",
-              "price": 109
-            },
-            "status": "confirmed",
-            "selectedReason": "週足直近120本の主要高安を時系列で選定。C形成後は新高値・新安値で再計算。",
-            "recalculatedAt": "2026-12-07"
-          },
-          "retracement": {
-            "23.6": {
-              "price": 103.8,
-              "distancePct": -0.2,
-              "role": "resistance"
-            },
-            "38.2": {
-              "price": 142.6,
-              "distancePct": 37.1,
-              "role": "resistance"
-            },
-            "50.0": {
-              "price": 174,
-              "distancePct": 67.3,
-              "role": "resistance"
-            },
-            "61.8": {
-              "price": 205.4,
-              "distancePct": 97.5,
-              "role": "resistance"
-            },
-            "78.6": {
-              "price": 250.1,
-              "distancePct": 140.5,
-              "role": "resistance"
-            }
-          },
-          "extension": {
-            "100.0": {
-              "price": -157,
-              "distancePct": -251,
-              "role": "target"
-            },
-            "127.2": {
-              "price": -229.4,
-              "distancePct": -320.5,
-              "role": "target"
-            },
-            "161.8": {
-              "price": -321.4,
-              "distancePct": -409,
-              "role": "target"
-            },
-            "200.0": {
-              "price": -423,
-              "distancePct": -506.7,
-              "role": "target"
-            },
-            "261.8": {
-              "price": -587.4,
-              "distancePct": -664.8,
-              "role": "target"
-            }
-          },
-          "nearestLevel": {
-            "type": "retracement",
-            "ratio": "23.6%",
-            "price": 103.8,
-            "distancePct": -0.2
-          },
-          "atr14": 15.4,
-          "notes": [
-            "新しい高値・安値、波動変更、壁ドン、信用期日後の安値形成で再計算します。"
-          ]
-        },
-        "sixtyMinute": {
-          "timeframe": "60分足",
-          "direction": "unclear",
-          "status": "未取得",
-          "confidence": "低",
-          "anchor": {
-            "a": null,
-            "b": null,
-            "c": null,
-            "status": "unknown",
-            "selectedReason": "60分足OHLCVは現在の自動診断で未取得。",
-            "recalculatedAt": "要確認"
-          },
-          "retracement": {},
-          "extension": {},
-          "nearestLevel": null,
-          "atr14": null,
-          "notes": [
-            "TradingView等で日足候補帯への反応を確認します。"
-          ]
-        },
-        "nearestLevel": {
-          "type": "retracement",
-          "ratio": "23.6%",
-          "price": 93,
-          "distancePct": -10.6
-        },
-        "nearestSupport": {
-          "price": 103.8,
-          "zoneLow": null,
-          "zoneHigh": null,
-          "role": "support",
-          "confirmed": false,
-          "importance": "要確認",
-          "evidence": [
-            "週足23.6%リトレースメント"
-          ]
-        },
-        "nearestResistance": {
-          "price": 142.6,
-          "zoneLow": null,
-          "zoneHigh": null,
-          "role": "resistance",
-          "confirmed": false,
-          "importance": "要確認",
-          "evidence": [
-            "週足38.2%リトレースメント"
-          ]
-        },
-        "confluenceZones": [
-          {
-            "price": 79.4,
-            "zoneLow": 73.9,
-            "zoneHigh": 84.1,
-            "role": "support",
-            "confirmed": true,
-            "importance": "高",
-            "evidence": [
-              "日足50.0%リトレースメント",
-              "200日線",
-              "日足38.2%リトレースメント"
-            ]
-          },
-          {
-            "price": 66.2,
-            "zoneLow": 60.2,
-            "zoneHigh": 71.3,
-            "role": "support",
-            "confirmed": true,
-            "importance": "高",
-            "evidence": [
-              "75日線",
-              "日足61.8%リトレースメント",
-              "25日線"
-            ]
-          },
-          {
-            "price": 151,
-            "zoneLow": 149.9,
-            "zoneHigh": 152.1,
-            "role": "target",
-            "confirmed": true,
-            "importance": "中",
-            "evidence": [
-              "日足100.0%エクステンション",
-              "N値"
-            ]
-          },
-          {
-            "price": 53.3,
-            "zoneLow": 49.9,
-            "zoneHigh": 56.7,
-            "role": "support",
-            "confirmed": true,
-            "importance": "中",
-            "evidence": [
-              "需給撤退ライン",
-              "日足78.6%リトレースメント"
-            ]
-          },
-          {
-            "price": 173.5,
-            "zoneLow": 168.4,
-            "zoneHigh": 178.1,
-            "role": "target",
-            "confirmed": true,
-            "importance": "高",
-            "evidence": [
-              "日足127.2%エクステンション",
-              "週足50.0%リトレースメント",
-              "E値"
-            ]
-          }
-        ],
-        "elliottAlignment": {
-          "wave": "第1波〜第3波移行候補",
-          "alignment": "一致",
-          "alternativeCount": "波動判定の信頼度は低い。新高値・新安値、出来高、25日線、一目雲、信用残の更新でカウントを見直す。"
-        },
-        "ichimokuPriceTargetAlignment": {
-          "matchedTargets": [
-            "N値",
-            "E値"
-          ],
-          "alignment": "一致"
-        },
-        "confirmation": {
-          "movingAverage": "並びは要確認",
-          "horizontalLevel": "候補帯あり",
-          "volume": "0.00倍",
-          "bollingerBand": "単発+2σ接触または勢い不足",
-          "ichimoku": "N値・E値と近接",
-          "rsiMacd": "弱気",
-          "reversalCandle": "要確認",
-          "supplyWall": "要確認"
-        },
-        "riskGate": {
-          "stopped": true,
-          "reasons": [
-            "市場・資金循環の判定が見送り"
-          ]
-        }
-      }
-    },
-    {
-      "ticker": "4890",
-      "name": "坪田ラボ",
-      "market": "確認中",
-      "industry": "医薬品",
-      "referencePrice": null,
-      "score": 0,
-      "rating": "見送り",
-      "action": "監視",
-      "summary": "見送り評価（行動0点 / 企業45点 / 今買う0点） / 需給は中立 / 保有/注目理由は再確認 / 現物のため支持線確認で余裕を持って判断 / 属性: グロース / 医薬品 / 地合い: 様子見 / ダイバージェンス: なし / 通常監視 / 信用期日需給: 中 / 今買う評価 0点 / 波動: 波動判定の信頼度は低い / 利益確定 / 値幅観測: N値 266円 / 余地 22.6% / フィボナッチ: 下降戻り / 支持候補 210円 / 一致度 80点 / 決算: EDINETデータ待ちのため総合スコアへ未反映 / 押し目スクリーニング: SCREENING_ONLY / SCREENING_ONLY / FO・SB 5点",
-      "elliottWaveContext": {
-        "asOf": "2026-12-07",
-        "currentWave": "波動判定の信頼度は低い",
-        "waveConfidence": "低",
-        "score": -40,
-        "recommendedAction": "利益確定",
-        "marketWave": {
-          "phase": "戻り売り優勢",
-          "capitalRotation": "TOPIX主力・バリュー",
-          "rotationStatus": "要確認"
-        },
-        "sectorWave": {
-          "sector": "日次方針 守り・現金厚め",
-          "role": "要確認",
-          "fundFlow": "対象外",
-          "rotationStage": "見送り",
-          "rotationScore": 46
-        },
-        "stockWave": {
-          "wave": "波動判定の信頼度は低い",
-          "nextWave": "次の高値・安値更新で再判定",
-          "invalidation": "第1波始点またはC点を明確に割った場合は波動カウントを見直す。"
-        },
-        "alternativeScenario": "波動判定の信頼度は低い。新高値・新安値、出来高、25日線、一目雲、信用残の更新でカウントを見直す。",
-        "creditExpiryRelation": "2024-12-30〜2025-03-02",
-        "capitalRotationRelation": "対象外 / 要確認 / 資金循環スコア: 見送り / 段階: 見送り",
-        "technicalConsistency": "BB: 該当なし / MA: 75日線/100日線 デッドクロス / ダイバージェンス: なし / 信用需給: 中立",
-        "priceTargetSummary": {
-          "nValue": 266,
-          "eValue": 304,
-          "ntValue": 228,
-          "vValue": 281,
-          "upsideToNValuePct": 22.6,
-          "upsideToEValuePct": null,
-          "upsideToNtValuePct": null,
-          "reachedTargets": [],
-          "confluenceZones": [],
-          "timeTarget": "2026-12-17〜2026-12-23（中心 2026-12-20）"
-        },
-        "reasons": [
-          "市場: TOPIX主力・バリュー",
-          "セクター: 日次方針 守り・現金厚め / 要確認",
-          "N値まで22.6%",
-          "GMMA: 短期束上向き/縮小、長期束下向き/収束",
-          "GMMA停止: 短期束が長期束より下・株価が長期束を下回る"
-        ],
-        "note": "エリオット波動単独では判断しない。市場・資金循環、信用需給、信用期日、値幅観測、ボリンジャーバンド、一目均衡表、RSI/MACD/出来高を統合して確認する。"
-      },
-      "ichimokuPriceTargetContext": {
-        "asOf": "2026-12-07",
-        "status": "算出済み",
-        "currentPrice": 217,
-        "nValue": 266,
-        "eValue": 304,
-        "ntValue": 228,
-        "vValue": 281,
-        "upsideToNValuePct": 22.6,
-        "upsideToEValuePct": 40.1,
-        "upsideToNtValuePct": 5.1,
-        "downsideToCValuePct": -5.5,
-        "riskReward": 4.11,
-        "targetRating": "★★★★★",
-        "reachedTargets": [],
-        "profitTakingCandidate": false,
-        "buyCandidate": true,
-        "daily": {
-          "timeframe": "日足",
-          "status": "算出済み",
-          "confidence": "低",
-          "anchors": {
-            "a": {
-              "date": "2026-11-20",
-              "price": 182
-            },
-            "b": {
-              "date": "2026-12-03",
-              "price": 243
-            },
-            "c": {
-              "date": "2026-12-07",
-              "price": 205
-            },
-            "incompletePullback": {
-              "date": "要確認",
-              "price": null
-            }
-          },
-          "targets": {
-            "n": {
-              "price": 266,
-              "formula": "C + (B - A)",
-              "reached": false
-            },
-            "e": {
-              "price": 304,
-              "formula": "B + (B - A)",
-              "reached": false
-            },
-            "nt": {
-              "price": 228,
-              "formula": "C + (C - A)",
-              "reached": false
-            },
-            "v": {
-              "price": 281,
-              "formula": "B + (B - C)",
-              "reached": false
-            }
-          },
-          "upside": {
-            "n": 22.6,
-            "e": 40.1,
-            "nt": 5.1,
-            "v": 29.5
-          },
-          "timeTarget": {
-            "status": "暫定算出",
-            "window": "2026-12-17〜2026-12-23（中心 2026-12-20）",
-            "note": "一目均衡表の時間論は日柄の目安。価格到達を保証せず、出来高・需給・市場構造で再確認する。"
-          }
-        },
-        "weekly": {
-          "timeframe": "週足",
-          "status": "算出済み",
-          "confidence": "中",
-          "anchors": {
-            "a": {
-              "date": "2026-06-12",
-              "price": 210
-            },
-            "b": {
-              "date": "2026-09-04",
-              "price": 305
-            },
-            "c": {
-              "date": "2026-11-27",
-              "price": 151
-            },
-            "incompletePullback": null
-          },
-          "targets": {
-            "n": {
-              "price": 246,
-              "formula": "C + (B - A)",
-              "reached": false
-            },
-            "e": {
-              "price": 400,
-              "formula": "B + (B - A)",
-              "reached": false
-            },
-            "nt": {
-              "price": 92,
-              "formula": "C + (C - A)",
-              "reached": true
-            },
-            "v": {
-              "price": 459,
-              "formula": "B + (B - C)",
-              "reached": false
-            }
-          },
-          "upside": {
-            "n": 13.4,
-            "e": 84.3,
-            "nt": -57.6,
-            "v": 111.5
-          },
-          "timeTarget": {
-            "status": "暫定算出",
-            "window": "2027-02-16〜2027-02-22（中心 2027-02-19）",
-            "note": "一目均衡表の時間論は日柄の目安。価格到達を保証せず、出来高・需給・市場構造で再確認する。"
-          }
-        },
-        "sixtyMinute": {
-          "timeframe": "60分足",
-          "status": "未取得",
-          "note": "現在の自動診断データは日足中心のため、60分足の値幅観測はTradingView等で別途確認。"
-        },
-        "confluenceZones": [],
-        "timeTarget": {
-          "status": "暫定算出",
-          "window": "2026-12-17〜2026-12-23（中心 2026-12-20）",
-          "note": "一目均衡表の時間論は日柄の目安。価格到達を保証せず、出来高・需給・市場構造で再確認する。"
-        },
-        "updateRule": "新しい高値・安値が形成されたらN値・E値・NT値・V値を再計算する。"
-      },
-      "fibonacciContext": {
-        "asOf": "2026-12-07",
-        "status": "算出済み",
-        "directionalBias": "下降戻り",
-        "considerationStatus": "見送り",
-        "confluenceScore": 80,
-        "confidence": "高",
-        "currentPrice": {
-          "value": 217,
-          "quoteDate": "2026-12-07",
-          "stale": false
-        },
-        "upstreamAlignment": {
-          "marketCapitalRotation": "TOPIX主力・バリュー",
-          "themeSectorRotation": "対象外",
-          "creditSupply": "中立",
-          "creditExpiry": "中"
-        },
-        "daily": {
-          "timeframe": "日足",
-          "direction": "down",
-          "status": "算出済み",
-          "confidence": "中",
-          "anchor": {
-            "a": {
-              "label": "A 起点高値",
-              "date": "2026-09-04",
-              "price": 305
-            },
-            "b": {
-              "label": "B 主要安値",
-              "date": "2026-11-25",
-              "price": 151
-            },
-            "c": {
-              "label": "C 戻り高値",
-              "date": "2026-12-03",
-              "price": 243
-            },
-            "status": "confirmed",
-            "selectedReason": "日足直近120本の主要高安を時系列で選定。C形成後は新高値・新安値で再計算。",
-            "recalculatedAt": "2026-12-07"
-          },
-          "retracement": {
-            "23.6": {
-              "price": 187.3,
-              "distancePct": -13.7,
-              "role": "resistance"
-            },
-            "38.2": {
-              "price": 209.8,
-              "distancePct": -3.3,
-              "role": "resistance"
-            },
-            "50.0": {
-              "price": 228,
-              "distancePct": 5.1,
-              "role": "resistance"
-            },
-            "61.8": {
-              "price": 246.2,
-              "distancePct": 13.4,
-              "role": "resistance"
-            },
-            "78.6": {
-              "price": 272,
-              "distancePct": 25.4,
-              "role": "resistance"
-            }
-          },
-          "extension": {
-            "100.0": {
-              "price": 89,
-              "distancePct": -59,
-              "role": "target"
-            },
-            "127.2": {
-              "price": 47.1,
-              "distancePct": -78.3,
-              "role": "target"
-            },
-            "161.8": {
-              "price": -6.2,
-              "distancePct": -102.8,
-              "role": "target"
-            },
-            "200.0": {
-              "price": -65,
-              "distancePct": -130,
-              "role": "target"
-            },
-            "261.8": {
-              "price": -160.2,
-              "distancePct": -173.8,
-              "role": "target"
-            }
-          },
-          "nearestLevel": {
-            "type": "retracement",
-            "ratio": "38.2%",
-            "price": 209.8,
-            "distancePct": -3.3
-          },
-          "atr14": 23.2,
-          "notes": [
-            "新しい高値・安値、波動変更、壁ドン、信用期日後の安値形成で再計算します。"
-          ]
-        },
-        "weekly": {
-          "timeframe": "週足",
-          "direction": "down",
-          "status": "算出済み",
-          "confidence": "低",
-          "anchor": {
-            "a": {
-              "label": "A 起点高値",
-              "date": "2024-09-13",
-              "price": 590
-            },
-            "b": {
-              "label": "B 主要安値",
-              "date": "2026-11-27",
-              "price": 151
-            },
-            "c": {
-              "label": "C 戻り高値",
-              "date": "2026-12-04",
-              "price": 243
-            },
-            "status": "provisional",
-            "selectedReason": "週足直近120本の主要高安を時系列で選定。C形成後は新高値・新安値で再計算。",
-            "recalculatedAt": "2026-12-07"
-          },
-          "retracement": {
-            "23.6": {
-              "price": 254.6,
-              "distancePct": 17.3,
-              "role": "resistance"
-            },
-            "38.2": {
-              "price": 318.7,
-              "distancePct": 46.9,
-              "role": "resistance"
-            },
-            "50.0": {
-              "price": 370.5,
-              "distancePct": 70.7,
-              "role": "resistance"
-            },
-            "61.8": {
-              "price": 422.3,
-              "distancePct": 94.6,
-              "role": "resistance"
-            },
-            "78.6": {
-              "price": 496.1,
-              "distancePct": 128.6,
-              "role": "resistance"
-            }
-          },
-          "extension": {
-            "100.0": {
-              "price": -196,
-              "distancePct": -190.3,
-              "role": "target"
-            },
-            "127.2": {
-              "price": -315.4,
-              "distancePct": -245.3,
-              "role": "target"
-            },
-            "161.8": {
-              "price": -467.3,
-              "distancePct": -315.3,
-              "role": "target"
-            },
-            "200.0": {
-              "price": -635,
-              "distancePct": -392.6,
-              "role": "target"
-            },
-            "261.8": {
-              "price": -906.3,
-              "distancePct": -517.7,
-              "role": "target"
-            }
-          },
-          "nearestLevel": {
-            "type": "retracement",
-            "ratio": "23.6%",
-            "price": 254.6,
-            "distancePct": 17.3
-          },
-          "atr14": 31.4,
-          "notes": [
-            "最新のC点が未確定のため信頼度を下げています。",
-            "新しい高値・安値、波動変更、壁ドン、信用期日後の安値形成で再計算します。"
-          ]
-        },
-        "sixtyMinute": {
-          "timeframe": "60分足",
-          "direction": "unclear",
-          "status": "未取得",
-          "confidence": "低",
-          "anchor": {
-            "a": null,
-            "b": null,
-            "c": null,
-            "status": "unknown",
-            "selectedReason": "60分足OHLCVは現在の自動診断で未取得。",
-            "recalculatedAt": "要確認"
-          },
-          "retracement": {},
-          "extension": {},
-          "nearestLevel": null,
-          "atr14": null,
-          "notes": [
-            "TradingView等で日足候補帯への反応を確認します。"
-          ]
-        },
-        "nearestLevel": {
-          "type": "retracement",
-          "ratio": "38.2%",
-          "price": 209.8,
-          "distancePct": -3.3
-        },
-        "nearestSupport": {
-          "price": 209.8,
-          "zoneLow": null,
-          "zoneHigh": null,
-          "role": "support",
-          "confirmed": false,
-          "importance": "要確認",
-          "evidence": [
-            "日足38.2%リトレースメント"
-          ]
-        },
-        "nearestResistance": {
-          "price": 228,
-          "zoneLow": 226.3,
-          "zoneHigh": 229.7,
-          "role": "resistance",
-          "confirmed": true,
-          "importance": "中",
-          "evidence": [
-            "日足50.0%リトレースメント",
-            "NT値"
-          ]
-        },
-        "confluenceZones": [
-          {
-            "price": 209.4,
-            "zoneLow": 207.3,
-            "zoneHigh": 211.5,
-            "role": "support",
-            "confirmed": true,
-            "importance": "中",
-            "evidence": [
-              "25日線",
-              "日足38.2%リトレースメント"
-            ]
-          },
-          {
-            "price": 228,
-            "zoneLow": 226.3,
-            "zoneHigh": 229.7,
-            "role": "resistance",
-            "confirmed": true,
-            "importance": "中",
-            "evidence": [
-              "日足50.0%リトレースメント",
-              "NT値"
-            ]
-          },
-          {
-            "price": 249.6,
-            "zoneLow": 244.5,
-            "zoneHigh": 256.3,
-            "role": "resistance",
-            "confirmed": true,
-            "importance": "高",
-            "evidence": [
-              "日足61.8%リトレースメント",
-              "75日線",
-              "週足23.6%リトレースメント"
-            ]
-          },
-          {
-            "price": 267.5,
-            "zoneLow": 262.7,
-            "zoneHigh": 273.7,
-            "role": "resistance",
-            "confirmed": true,
-            "importance": "高",
-            "evidence": [
-              "200日線",
-              "N値",
-              "日足78.6%リトレースメント"
-            ]
-          },
-          {
-            "price": -3.1,
-            "zoneLow": -7.9,
-            "zoneHigh": 1.7,
-            "role": "support",
-            "confirmed": true,
-            "importance": "中",
-            "evidence": [
-              "日足161.8%エクステンション",
-              "需給の壁"
-            ]
-          }
-        ],
-        "elliottAlignment": {
-          "wave": "波動判定の信頼度は低い",
-          "alignment": "一部一致",
-          "alternativeCount": "波動判定の信頼度は低い。新高値・新安値、出来高、25日線、一目雲、信用残の更新でカウントを見直す。"
-        },
-        "ichimokuPriceTargetAlignment": {
-          "matchedTargets": [
-            "NT値",
-            "N値"
-          ],
-          "alignment": "一致"
-        },
-        "confirmation": {
-          "movingAverage": "75日線/100日線 デッドクロス",
-          "horizontalLevel": "候補帯あり",
-          "volume": "0.00倍",
-          "bollingerBand": "該当なし",
-          "ichimoku": "NT値・N値と近接",
-          "rsiMacd": "なし",
-          "reversalCandle": "要確認",
-          "supplyWall": "要確認"
-        },
-        "riskGate": {
-          "stopped": true,
-          "reasons": [
-            "市場・資金循環の判定が見送り"
-          ]
-        }
-      }
-    },
-    {
-      "ticker": "504A",
-      "name": "イノバセル",
-      "market": "確認中",
-      "industry": "確認中",
-      "referencePrice": null,
-      "score": null,
-      "rating": "未評価",
-      "action": "判定保留",
-      "summary": "2026-12-07 基準：原日足の版と調整済み履歴が一致しないため診断保留。",
-      "elliottWaveContext": {
-        "asOf": "要確認",
-        "currentWave": "要確認",
-        "waveConfidence": "低",
-        "score": null,
-        "recommendedAction": "要確認",
-        "marketWave": {
-          "phase": "要確認",
-          "capitalRotation": "要確認",
-          "rotationStatus": "要確認"
-        },
-        "sectorWave": {
-          "sector": "要確認",
-          "role": "要確認",
-          "fundFlow": "要確認",
-          "rotationStage": "見送り",
-          "rotationScore": 53
-        },
-        "stockWave": {
-          "wave": "要確認",
-          "nextWave": "要確認",
-          "invalidation": "要確認"
-        },
-        "alternativeScenario": "要確認",
-        "creditExpiryRelation": "要確認",
-        "capitalRotationRelation": "資金循環スコア: 見送り / 段階: 見送り",
-        "technicalConsistency": "要確認",
-        "priceTargetSummary": {
-          "nValue": null,
-          "eValue": null,
-          "ntValue": null,
-          "vValue": null,
-          "upsideToNValuePct": null,
-          "upsideToEValuePct": null,
-          "upsideToNtValuePct": null,
-          "reachedTargets": [],
-          "confluenceZones": [],
-          "timeTarget": null
-        },
-        "reasons": [],
-        "note": "エリオット波動単独では判断しません。"
-      },
-      "ichimokuPriceTargetContext": null,
-      "fibonacciContext": null
     },
     {
       "ticker": "1447",
@@ -22946,7 +22948,7 @@
       "score": 0,
       "rating": "見送り",
       "action": "監視",
-      "summary": "見送り評価（総合50点 / 行動0点 / 企業78点 / 今買う0点） / 業績は中立 / 需給は中立 / 保有/注目理由は再確認 / 現物のため支持線確認で余裕を持って判断 / 属性: プライム / 建設業 / TOPIX Large70 / 地合い: 様子見 / ダイバージェンス: なし / 通常監視 / 信用期日需給: 中 / 今買う評価 0点 / 信用需給・壁: やや弱気 / 追い買い禁止。需給の壁突破、信用買残減少、出来高を伴う陽線を待つ。 / 波動: A波〜C波移行警戒 / 利益確定 / 値幅観測: N値 3,902円 / 余地 16.6% / フィボナッチ: 上昇押し目 / 支持候補 3,347円 / 一致度 84点 / 決算: 69点（基準日 2026-03-31 / 充足 73.7%） / 押し目スクリーニング: SCREENING_ONLY / SCREENING_ONLY / FO・SB 10点 / 三段階選定: 見送り",
+      "summary": "見送り評価（総合53点 / 行動0点 / 企業78点 / 今買う0点） / 業績は中立 / 需給は中立 / 保有/注目理由は再確認 / 現物のため支持線確認で余裕を持って判断 / 属性: プライム / 建設業 / TOPIX Large70 / 地合い: 様子見 / ダイバージェンス: なし / 通常監視 / 信用期日需給: 中 / 今買う評価 0点 / 波動: A波〜C波移行警戒 / 利益確定 / 値幅観測: N値 3,902円 / 余地 16.6% / フィボナッチ: 上昇押し目 / 支持候補 3,347円 / 一致度 84点 / 決算: 69点（基準日 2026-03-31 / 充足 73.7%） / 押し目スクリーニング: SCREENING_ONLY / SCREENING_ONLY / FO・SB 10点",
       "elliottWaveContext": {
         "asOf": "2026-12-07",
         "currentWave": "A波〜C波移行警戒",
@@ -22963,7 +22965,7 @@
           "role": "要確認",
           "fundFlow": "対象外",
           "rotationStage": "見送り",
-          "rotationScore": 40
+          "rotationScore": 42
         },
         "stockWave": {
           "wave": "A波〜C波移行警戒",
@@ -22973,7 +22975,7 @@
         "alternativeScenario": "25日線割れ、雲下抜け、出来高増の陰線が出ればA波入りを優先して見直す。",
         "creditExpiryRelation": "2025-02-27〜2025-04-27",
         "capitalRotationRelation": "対象外 / 要確認 / 資金循環スコア: 見送り / 段階: 見送り",
-        "technicalConsistency": "BB: 該当なし / MA: 並びは要確認 / ダイバージェンス: なし / 信用需給: やや弱気",
+        "technicalConsistency": "BB: 該当なし / MA: 並びは要確認 / ダイバージェンス: なし / 信用需給: 中立",
         "priceTargetSummary": {
           "nValue": 3902,
           "eValue": 4273,
@@ -23196,7 +23198,7 @@
         "upstreamAlignment": {
           "marketCapitalRotation": "TOPIX主力・バリュー",
           "themeSectorRotation": "対象外",
-          "creditSupply": "やや弱気",
+          "creditSupply": "中立",
           "creditExpiry": "中"
         },
         "daily": {
@@ -23561,8 +23563,8 @@
           "sector": "日次方針 守り・現金厚め",
           "role": "要確認",
           "fundFlow": "対象外",
-          "rotationStage": "見送り",
-          "rotationScore": 47
+          "rotationStage": "資金流入前",
+          "rotationScore": 59
         },
         "stockWave": {
           "wave": "第1波〜第3波移行候補",
@@ -23571,7 +23573,7 @@
         },
         "alternativeScenario": "波動判定の信頼度は低い。新高値・新安値、出来高、25日線、一目雲、信用残の更新でカウントを見直す。",
         "creditExpiryRelation": "2027-04-25〜2027-06-25",
-        "capitalRotationRelation": "対象外 / 要確認 / 資金循環スコア: 見送り / 段階: 見送り",
+        "capitalRotationRelation": "対象外 / 要確認 / 資金循環スコア: 見送り / 段階: 資金流入前",
         "technicalConsistency": "BB: 単発+2σ接触または勢い不足 / MA: 上向きの並びを維持 / ダイバージェンス: なし / 信用需給: やや弱気",
         "priceTargetSummary": {
           "nValue": 845,
@@ -24149,7 +24151,7 @@
           "role": "要確認",
           "fundFlow": "対象外",
           "rotationStage": "見送り",
-          "rotationScore": 38
+          "rotationScore": 50
         },
         "stockWave": {
           "wave": "波動判定の信頼度は低い",
