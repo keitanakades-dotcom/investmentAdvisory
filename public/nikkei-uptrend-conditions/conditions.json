@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T03:12:57.104Z",
+  "generatedAt": "2026-12-09T05:48:06.451Z",
   "asOf": "2026-12-09",
-  "updatedAt": "2026/12/9 11:33:15",
+  "updatedAt": "2026/12/9 14:24:42",
   "matched": 1,
   "total": 6,
   "summary": "自動取得できた範囲では、上昇条件の積み上がりはまだ限定的。",
@@ -72,7 +72,7 @@
       "買い理由が曖昧な銘柄"
     ],
     "watch": [
-      "日経平均先物(CME円建て): 59,465.00 / -0.26% / 下落",
+      "日経平均先物(CME円建て): 59,355.00 / -0.44% / 下落",
       "NASDAQ: 24,026.11 / +0.84% / 上昇",
       "SOX指数: 8,933.82 / -0.65% / 下落",
       "イベント通過後に、主役が続くのか対角へ資金が移るのかを確認。",
@@ -81,7 +81,7 @@
   },
   "bondYieldEquityContext": {
     "asOfDate": "2026-12-09",
-    "updatedAt": "2026/12/9 11:33:15",
+    "updatedAt": "2026/12/9 14:24:42",
     "status": "ready",
     "mode": "shadow",
     "scoreApplied": false,
@@ -230,8 +230,8 @@
       }
     },
     "currency": {
-      "usdJpy": 160.91,
-      "changePct": 0.36,
+      "usdJpy": 160.95,
+      "changePct": 0.39,
       "direction": "円安"
     },
     "marketImpact": {
