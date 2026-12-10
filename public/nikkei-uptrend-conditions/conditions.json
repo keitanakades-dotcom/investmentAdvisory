@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T21:22:41.591Z",
+  "generatedAt": "2026-12-10T03:23:38.993Z",
   "asOf": "2026-12-10",
-  "updatedAt": "2026/12/10 6:04:50",
+  "updatedAt": "2026/12/10 11:33:10",
   "matched": 0,
   "total": 6,
   "summary": "自動取得できた範囲では、上昇条件の積み上がりはまだ限定的。",
@@ -52,7 +52,7 @@
   },
   "strategy": {
     "policy": "守り・現金厚め",
-    "target": "TOPIX主力・バリュー",
+    "target": "中立・現金優先",
     "eventRisk": "高",
     "overheating": "低",
     "prefer": [
@@ -71,7 +71,7 @@
       "買い理由が曖昧な銘柄"
     ],
     "watch": [
-      "日経平均先物(CME円建て): 60,170.00 / +0.92% / 上昇",
+      "日経平均先物(CME円建て): 59,595.00 / -1.33% / 下落",
       "NASDAQ: 24,063.38 / +0.16% / 上昇",
       "SOX指数: 9,228.14 / +3.29% / 上昇",
       "イベント通過後に、主役が続くのか対角へ資金が移るのかを確認。",
@@ -80,15 +80,15 @@
   },
   "bondYieldEquityContext": {
     "asOfDate": "2026-12-10",
-    "updatedAt": "2026/12/10 6:04:50",
+    "updatedAt": "2026/12/10 11:33:10",
     "status": "ready",
     "mode": "shadow",
     "scoreApplied": false,
-    "summary": "金利方向は中立。5営業日の変化は限定的。株価・出来高・業種別反応を優先。",
+    "summary": "日米金利低下。日米10年金利が5営業日でともに低下。低下理由が景気懸念かを確認。",
     "stance": {
-      "label": "金利方向は中立",
-      "riskLevel": "low",
-      "reason": "5営業日の変化は限定的。株価・出来高・業種別反応を優先。"
+      "label": "日米金利低下",
+      "riskLevel": "medium",
+      "reason": "日米10年金利が5営業日でともに低下。低下理由が景気懸念かを確認。"
     },
     "rates": {
       "us": {
@@ -125,53 +125,53 @@
       },
       "japan": {
         "2y": {
-          "value": 1.837,
-          "observationDate": "2026-12-08",
+          "value": 1.822,
+          "observationDate": "2026-12-09",
           "direction": "横ばい",
           "changeBp": {
-            "oneDay": -2.1,
-            "fiveDay": 2.7,
-            "twentyDay": 5.9
-          }
-        },
-        "5y": {
-          "value": 2.117,
-          "observationDate": "2026-12-08",
-          "direction": "横ばい",
-          "changeBp": {
-            "oneDay": -5,
-            "fiveDay": 0,
-            "twentyDay": 0.2
-          }
-        },
-        "10y": {
-          "value": 2.72,
-          "observationDate": "2026-12-08",
-          "direction": "横ばい",
-          "changeBp": {
-            "oneDay": -5.1,
-            "fiveDay": -0.4,
-            "twentyDay": -0.4
-          }
-        },
-        "20y": {
-          "value": 3.642,
-          "observationDate": "2026-12-08",
-          "direction": "横ばい",
-          "changeBp": {
-            "oneDay": -5.9,
-            "fiveDay": 1.7,
+            "oneDay": -1.5,
+            "fiveDay": -2.9,
             "twentyDay": 3.8
           }
         },
+        "5y": {
+          "value": 2.088,
+          "observationDate": "2026-12-09",
+          "direction": "低下",
+          "changeBp": {
+            "oneDay": -2.9,
+            "fiveDay": -8.2,
+            "twentyDay": -3.6
+          }
+        },
+        "10y": {
+          "value": 2.694,
+          "observationDate": "2026-12-09",
+          "direction": "低下",
+          "changeBp": {
+            "oneDay": -2.6,
+            "fiveDay": -8.9,
+            "twentyDay": -5.4
+          }
+        },
+        "20y": {
+          "value": 3.623,
+          "observationDate": "2026-12-09",
+          "direction": "低下",
+          "changeBp": {
+            "oneDay": -1.9,
+            "fiveDay": -6,
+            "twentyDay": -0.6
+          }
+        },
         "30y": {
-          "value": 3.959,
-          "observationDate": "2026-12-08",
+          "value": 3.951,
+          "observationDate": "2026-12-09",
           "direction": "横ばい",
           "changeBp": {
-            "oneDay": -6,
-            "fiveDay": 2.2,
-            "twentyDay": 4.8
+            "oneDay": -0.8,
+            "fiveDay": -4.5,
+            "twentyDay": 1.6
           }
         }
       }
@@ -199,49 +199,55 @@
       },
       "japan2y10y": {
         "label": "日本2年-10年",
-        "spreadBp": 88.3,
-        "direction": "横ばい",
+        "spreadBp": 87.2,
+        "direction": "フラット化",
         "changeBp": {
-          "oneDay": -3,
-          "fiveDay": -3.1,
-          "twentyDay": -6.3
+          "oneDay": -1.1,
+          "fiveDay": -6,
+          "twentyDay": -9.2
         }
       },
       "japan10y20y": {
         "label": "日本10年-20年",
-        "spreadBp": 92.2,
+        "spreadBp": 92.9,
         "direction": "横ばい",
         "changeBp": {
-          "oneDay": -0.8,
-          "fiveDay": 2.1,
-          "twentyDay": 4.2
+          "oneDay": 0.7,
+          "fiveDay": 2.9,
+          "twentyDay": 4.8
         }
       },
       "japan10y30y": {
         "label": "日本10年-30年",
-        "spreadBp": 123.9,
+        "spreadBp": 125.7,
         "direction": "横ばい",
         "changeBp": {
-          "oneDay": -0.9,
-          "fiveDay": 2.6,
-          "twentyDay": 5.2
+          "oneDay": 1.8,
+          "fiveDay": 4.4,
+          "twentyDay": 7
         }
       }
     },
     "currency": {
-      "usdJpy": 161.11,
-      "changePct": 0.49,
+      "usdJpy": 161.07,
+      "changePct": 0.21,
       "direction": "円安"
     },
     "marketImpact": {
       "tailwind": [
+        "REIT",
+        "高PERグロース",
         "AI・半導体",
         "成長株",
         "自動車・電機など輸出大型株",
         "半導体・AI"
       ],
-      "headwind": [],
+      "headwind": [
+        "銀行",
+        "銀行・保険の利ざや改善期待は後退（日本2年-10年がフラット化）"
+      ],
       "watch": [
+        "日本金利低下が景気悪化懸念による場合は、グロース株を機械的に加点しない",
         "米長期金利低下がリスクオフ起点なら、VIXと株価反応を優先"
       ],
       "scoringPolicy": "試験運用中のため点数へ反映しません。"
@@ -1139,18 +1145,19 @@
         }
       ],
       "advanceDecline": "25日 101.42 (中立) / 15日 99.31 (中立) / 10日 120.97 (過熱) / 6日 113.35 (中立)。10日が120超で過熱。",
-      "vixSqRisk": "VIX 21.50、MACDはデッドクロス継続。メジャーSQ日を算出できず要確認。 SQ荒れ警戒は低い。"
+      "vixSqRisk": "VIX 20.73、MACDはデッドクロス継続。メジャーSQ日を算出できず要確認。 SQ荒れ警戒は低い。"
     },
     "technical": {
       "action": "見送り",
       "bandWalk": "通常",
-      "wallDon": "要確認",
-      "crashRisk": "中",
+      "wallDon": "壁ドン発生",
+      "crashRisk": "高",
       "confirmations": [
         "5日線下で短期は一服",
         "25日線下で中期は再点検",
         "NT倍率の優位性は要継続確認。",
         "6条件は 0 / 6 で追い風は限定的。",
+        "強気ダイバージェンスを確認。5日線 60,109.06円回復と出来高増の陽線を確認",
         "USD/JPYは円安方向で輸出大型の追い風を確認。"
       ],
       "cautions": [
@@ -1159,13 +1166,13 @@
         "当落レシオは過熱。25日 101.42、短期レシオも確認。",
         "投資主体別では海外投資家が売り越し（-3,948.1億円）で上値の重さを確認。",
         "バンドウォーク判定: 通常",
-        "大暴落リスク: 中。現時点の自動取得範囲では大暴落条件の重なりは限定的。",
-        "VIX/SQリスク: VIX 21.50、MACDはデッドクロス継続。メジャーSQ日を算出できず要確認。 SQ荒れ警戒は低い。",
-        "ダイバージェンス: 明確な逆行なし（弱気5点 / 強気6点）。"
+        "大暴落リスク: 高。空売り不足、信用買い圧力、評価損、テクニカル悪化が重なる大暴落条件を強く警戒。",
+        "VIX/SQリスク: VIX 20.73、MACDはデッドクロス継続。メジャーSQ日を算出できず要確認。 SQ荒れ警戒は低い。",
+        "壁ドン判定は 壁ドン発生。"
       ]
     },
     "ratio": {
-      "ntTrend": "TOPIX優位",
+      "ntTrend": "要確認",
       "bias": "弱気寄り"
     },
     "diagnosis": []
