@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10T17:37:37.205Z",
+  "generatedAt": "2026-12-10T21:26:07.468Z",
   "asOf": "2026-12-11",
-  "updatedAt": "2026/12/11 2:07:12",
+  "updatedAt": "2026/12/11 6:05:04",
   "matched": 0,
   "total": 6,
   "summary": "自動取得できた範囲では、上昇条件の積み上がりはまだ限定的。",
@@ -73,16 +73,16 @@
       "買い理由が曖昧な銘柄"
     ],
     "watch": [
-      "日経平均先物(CME円建て): 59,345.00 / -1.75% / 下落",
-      "NASDAQ: 23,642.67 / -1.75% / 下落",
-      "SOX指数: 9,004.82 / -2.42% / 下落",
+      "日経平均先物(CME円建て): 58,395.00 / -3.32% / 下落",
+      "NASDAQ: 23,334.34 / -3.03% / 下落",
+      "SOX指数: 8,794.95 / -4.69% / 下落",
       "イベント通過後に、主役が続くのか対角へ資金が移るのかを確認。",
       "グロースへ寄せる場合は、出来高増と決算通過を必須条件にする。"
     ]
   },
   "bondYieldEquityContext": {
     "asOfDate": "2026-12-11",
-    "updatedAt": "2026/12/11 2:07:12",
+    "updatedAt": "2026/12/11 6:05:04",
     "status": "ready",
     "mode": "shadow",
     "scoreApplied": false,
@@ -96,32 +96,32 @@
       "us": {
         "2y": {
           "value": 4.78,
-          "observationDate": "2026-12-09",
+          "observationDate": "2026-12-10",
           "direction": "低下",
           "changeBp": {
-            "oneDay": -5,
+            "oneDay": 0,
             "fiveDay": -8,
-            "twentyDay": 22
+            "twentyDay": 5
           }
         },
         "10y": {
-          "value": 4.92,
-          "observationDate": "2026-12-09",
+          "value": 4.93,
+          "observationDate": "2026-12-10",
           "direction": "低下",
           "changeBp": {
-            "oneDay": -9,
+            "oneDay": 1,
             "fiveDay": -15,
-            "twentyDay": 4
+            "twentyDay": -5
           }
         },
         "30y": {
-          "value": 5.31,
-          "observationDate": "2026-12-09",
+          "value": 5.3,
+          "observationDate": "2026-12-10",
           "direction": "低下",
           "changeBp": {
-            "oneDay": -7,
-            "fiveDay": -11,
-            "twentyDay": 5
+            "oneDay": -1,
+            "fiveDay": -12,
+            "twentyDay": -5
           }
         }
       },
@@ -181,22 +181,22 @@
     "curves": {
       "us2y10y": {
         "label": "米国2年-10年",
-        "spreadBp": 14,
+        "spreadBp": 15,
         "direction": "フラット化",
         "changeBp": {
-          "oneDay": -4,
+          "oneDay": 1,
           "fiveDay": -7,
-          "twentyDay": -18
+          "twentyDay": -10
         }
       },
       "us10y30y": {
         "label": "米国10年-30年",
-        "spreadBp": 39,
+        "spreadBp": 37,
         "direction": "横ばい",
         "changeBp": {
-          "oneDay": 2,
-          "fiveDay": 4,
-          "twentyDay": 1
+          "oneDay": -2,
+          "fiveDay": 3,
+          "twentyDay": 0
         }
       },
       "japan2y10y": {
@@ -231,8 +231,8 @@
       }
     },
     "currency": {
-      "usdJpy": 161.5,
-      "changePct": 0.48,
+      "usdJpy": 161.71,
+      "changePct": 0.61,
       "direction": "円安"
     },
     "marketImpact": {
@@ -1148,7 +1148,7 @@
         }
       ],
       "advanceDecline": "25日 108.99 (中立) / 15日 112.53 (中立) / 10日 133.06 (過熱) / 6日 121.42 (過熱)。10日・6日が120超で過熱。",
-      "vixSqRisk": "VIX 24.29、MACDはデッドクロス継続。メジャーSQ日を算出できず要確認。 SQ荒れ警戒は低い。"
+      "vixSqRisk": "VIX 25.73、MACDはデッドクロス継続。メジャーSQ日を算出できず要確認。 SQ荒れ警戒は低い。"
     },
     "technical": {
       "action": "見送り",
@@ -1170,7 +1170,7 @@
         "投資主体別では海外投資家が売り越し（-5,957.4億円）で上値の重さを確認。",
         "バンドウォーク判定: 通常",
         "大暴落リスク: 中。現時点の自動取得範囲では大暴落条件の重なりは限定的。",
-        "VIX/SQリスク: VIX 24.29、MACDはデッドクロス継続。メジャーSQ日を算出できず要確認。 SQ荒れ警戒は低い。",
+        "VIX/SQリスク: VIX 25.73、MACDはデッドクロス継続。メジャーSQ日を算出できず要確認。 SQ荒れ警戒は低い。",
         "壁ドン判定は 要確認。"
       ]
     },
