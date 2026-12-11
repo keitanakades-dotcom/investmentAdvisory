@@ -1979,3 +1979,102 @@ section[id] {
 .pivot-stock-position{margin:14px 0;padding:14px;border:1px solid #dbe4f0;border-radius:12px;background:#fff}
 .pivot-stock-position h4{margin:0 0 8px;font-size:.95rem}
 .pivot-stock-position .pivot-position{max-width:620px;margin:0 auto}
+
+/* 両ダッシュボード共通。ニュース欄（銘柄カード内も含む）は対象外。 */
+.dashboard-ui {
+  --du-ink: #172b47;
+  --du-action: #1d4ed8;
+  --du-action-ink: #1e40af;
+  --du-action-soft: #eff6ff;
+  --du-action-line: #bfdbfe;
+  --du-line: #d8e1ec;
+  --du-radius: .625rem;
+}
+
+.dashboard-ui > :is(.hero, .masthead) h1 {
+  color: var(--du-ink);
+  font-size: clamp(1.625rem, 3vw, 2.375rem);
+  line-height: 1.2;
+  letter-spacing: 0;
+}
+.dashboard-ui > :is(.wide-section, #market, #market-themes, #guide, #candidates, #diagnosis) > .section-head h2 {
+  color: var(--du-ink);
+  font-size: clamp(1.125rem, 2vw, 1.5rem);
+  line-height: 1.35;
+  letter-spacing: 0;
+}
+.dashboard-ui :is(.dashboard-ranking, .guide-card, .diagnosis-action-group-head, .market-sector-rotation) h3 {
+  color: var(--du-ink);
+  font-size: 1rem;
+  line-height: 1.4;
+}
+.dashboard-ui .dashboard-ranking > ol {
+  padding-inline-start: 1.5rem;
+  overflow-wrap: anywhere;
+}
+.dashboard-ui .dashboard-ranking > ol > li + li {
+  margin-block-start: .75rem;
+  padding-block-start: .75rem;
+  border-block-start: 1px solid var(--du-line);
+}
+
+.dashboard-ui :is(.dashboard-nav a, .inpage-nav a, .market-tab, .ratio-chart-tab, .horizon-tab,
+  #reload-button, #diagnosis-apply, #diagnosis .ghost-btn, #diagnosis-search-panel > summary) {
+  min-height: 2.5rem;
+  border-radius: var(--du-radius);
+  border: 1px solid var(--du-line);
+  background: #fff;
+  color: var(--du-ink);
+  font-weight: 700;
+}
+.dashboard-ui :is(.dashboard-nav a, .inpage-nav a) {
+  display: inline-flex;
+  align-items: center;
+}
+.dashboard-ui :is(.dashboard-nav a, .inpage-nav a, .market-tab, .ratio-chart-tab, .horizon-tab,
+  #reload-button, #diagnosis .ghost-btn, #diagnosis-search-panel > summary):hover,
+.dashboard-ui :is(.market-tab, .ratio-chart-tab, .horizon-tab)[aria-selected="true"] {
+  border-color: var(--du-action-line);
+  background: var(--du-action-soft);
+  color: var(--du-action-ink);
+}
+.dashboard-ui #diagnosis #diagnosis-apply {
+  color: #fff;
+  background: var(--du-action);
+  border-color: var(--du-action);
+}
+.dashboard-ui #diagnosis #diagnosis-apply:hover { background: var(--du-action-ink); }
+.dashboard-ui :is(.dashboard-nav a, .inpage-nav a, .market-tab, .ratio-chart-tab, .horizon-tab,
+  #reload-button, #diagnosis button, #diagnosis-search-panel > summary):focus-visible {
+  outline: 2px solid var(--du-action);
+  outline-offset: 2px;
+}
+
+/* 既存の文字ラベルを維持し、同じ意味の状態だけ配色を揃える。 */
+.dashboard-ui :is(.wide-section, #market, #market-themes, #guide, #candidates, #diagnosis)
+  :is(.badge, .pill):not(.news-section *, .stock-news *, .stock-news-panel *, .news-link-list *) {
+  border: 1px solid var(--du-status-line, #cbd5e1);
+  border-radius: 999px;
+  background: var(--du-status-bg, #f1f5f9);
+  color: var(--du-status-ink, #334155);
+  font-size: .75rem;
+  font-weight: 700;
+  line-height: 1.35;
+}
+.dashboard-ui :is(.badge, .pill).good {
+  --du-status-bg: #ecfdf5; --du-status-ink: #065f46; --du-status-line: #a7f3d0;
+}
+.dashboard-ui :is(.badge, .pill).warn {
+  --du-status-bg: #fffbeb; --du-status-ink: #92400e; --du-status-line: #fde68a;
+}
+.dashboard-ui :is(.badge, .pill).bad {
+  --du-status-bg: #fef2f2; --du-status-ink: #991b1b; --du-status-line: #fecaca;
+}
+.dashboard-ui :is(.badge, .pill).focus {
+  --du-status-bg: var(--du-action-soft); --du-status-ink: var(--du-action-ink); --du-status-line: var(--du-action-line);
+}
+
+@media (max-width: 640px) {
+  .dashboard-ui :is(.market-tab, .ratio-chart-tab, .horizon-tab, #diagnosis-apply,
+    .diagnosis-apply-buttons .ghost-btn, .diagnosis-strategy-buttons .ghost-btn) { min-height: 2.75rem; }
+}
