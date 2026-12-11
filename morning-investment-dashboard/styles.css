@@ -1412,7 +1412,7 @@ h1 {
 }
 #diagnosis .diagnosis-workspace .diagnosis-toolbar,
 #diagnosis .diagnosis-workspace .diagnosis-advanced-grid { grid-template-columns: minmax(0, 1fr); }
-#diagnosis .diagnosis-workspace .sort-control { grid-column: auto; }
+#diagnosis .diagnosis-workspace :is(.search-control, .sort-control) { grid-column: 1 / -1; }
 .diagnosis-match-reason {
   display: block;
   flex-basis: 100%;
