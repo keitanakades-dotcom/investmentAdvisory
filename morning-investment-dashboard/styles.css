@@ -1413,6 +1413,10 @@ h1 {
 #diagnosis .diagnosis-workspace .diagnosis-toolbar,
 #diagnosis .diagnosis-workspace .diagnosis-advanced-grid { grid-template-columns: minmax(0, 1fr); }
 #diagnosis .diagnosis-workspace :is(.search-control, .sort-control) { grid-column: 1 / -1; }
+@media (max-width: 360px) {
+  #diagnosis .diagnosis-workspace .diagnosis-toolbar { padding-inline: 4px; }
+  #diagnosis .diagnosis-workspace .diagnosis-control select { padding-inline: 8px; }
+}
 .diagnosis-match-reason {
   display: block;
   flex-basis: 100%;
