@@ -1,8 +1,81 @@
 {
   "status": "observed",
   "data_scope": "自動銘柄診断の対象銘柄のみ。全上場銘柄の網羅一覧ではありません。",
-  "as_of": "2026-12-14",
+  "as_of": "2026-12-10",
   "cross": "ALL",
-  "match_count": 0,
-  "records": []
+  "match_count": 9,
+  "records": [
+    {
+      "ticker": "2216",
+      "name": "カンロ",
+      "date": "2026-12-10",
+      "type": "GC",
+      "signal": "5日線/100日線 ゴールデンクロス",
+      "chart_url": "https://www.tradingview.com/chart/?symbol=TSE%3A2216"
+    },
+    {
+      "ticker": "4063",
+      "name": "信越化学工業",
+      "date": "2026-12-10",
+      "type": "DC",
+      "signal": "5日線/75日線 デッドクロス",
+      "chart_url": "https://www.tradingview.com/chart/?symbol=TSE%3A4063"
+    },
+    {
+      "ticker": "4572",
+      "name": "カルナバイオサイエンス",
+      "date": "2026-12-10",
+      "type": "DC",
+      "signal": "5日線/25日線 デッドクロス",
+      "chart_url": "https://www.tradingview.com/chart/?symbol=TSE%3A4572"
+    },
+    {
+      "ticker": "4883",
+      "name": "モダリス",
+      "date": "2026-12-10",
+      "type": "GC",
+      "signal": "75日線/100日線 ゴールデンクロス",
+      "chart_url": "https://www.tradingview.com/chart/?symbol=TSE%3A4883"
+    },
+    {
+      "ticker": "6857",
+      "name": "アドバンテスト",
+      "date": "2026-12-10",
+      "type": "DC",
+      "signal": "5日線/25日線 デッドクロス",
+      "chart_url": "https://www.tradingview.com/chart/?symbol=TSE%3A6857"
+    },
+    {
+      "ticker": "7182",
+      "name": "ゆうちょ銀行",
+      "date": "2026-12-10",
+      "type": "DC",
+      "signal": "5日線/200日線 デッドクロス",
+      "chart_url": "https://www.tradingview.com/chart/?symbol=TSE%3A7182"
+    },
+    {
+      "ticker": "7203",
+      "name": "トヨタ自動車",
+      "date": "2026-12-10",
+      "type": "GC",
+      "signal": "100日線/200日線 ゴールデンクロス",
+      "chart_url": "https://www.tradingview.com/chart/?symbol=TSE%3A7203"
+    },
+    {
+      "ticker": "7717",
+      "name": "ブイ・テクノロジー",
+      "date": "2026-12-10",
+      "type": "GC",
+      "signal": "5日線/100日線 ゴールデンクロス",
+      "chart_url": "https://www.tradingview.com/chart/?symbol=TSE%3A7717"
+    },
+    {
+      "ticker": "8918",
+      "name": "ランド",
+      "date": "2026-12-10",
+      "type": "DC",
+      "signal": "100日線/200日線 デッドクロス",
+      "chart_url": "https://www.tradingview.com/chart/?symbol=TSE%3A8918"
+    }
+  ]
 }
