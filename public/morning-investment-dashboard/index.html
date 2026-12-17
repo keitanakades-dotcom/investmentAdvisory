@@ -6,7 +6,7 @@
     <meta name="description" content="保有株の見直し、自動抽出候補、個別銘柄診断を1画面で確認する。" />
     <title>保有株・個別銘柄ダッシュボード</title>
       <link rel="stylesheet" href="./styles.css">
-  </head>
+  <style id="public-diagnosis-layout">@media(min-width:1024px){#diagnosis .diagnosis-workspace>.diagnosis-search-panel{grid-column:1;grid-row:1}#diagnosis .diagnosis-workspace>.diagnosis-results{grid-column:2;grid-row:1}}.inpage-nav{flex-wrap:nowrap;overflow-x:auto;overflow-y:hidden;scrollbar-width:thin;border-radius:18px}.inpage-nav a{flex:0 0 auto;white-space:nowrap}</style></head>
   <body class="bg-slate-50 text-slate-900 antialiased selection:bg-blue-100 selection:text-blue-950">
     <a class="skip-link" href="#content">本文へ移動</a>
     <main id="content" class="page morning-workbench mx-auto max-w-7xl px-4 py-6 sm:px-6 lg:px-8"><header class="masthead" aria-labelledby="page-title">
@@ -115129,14 +115129,25 @@
   if (!section || !publicData) return;
   const panel = document.createElement('details');
   panel.innerHTML = '<summary>出来高順位の変化（参考）</summary><p role="status"></p><form class="diagnosis-toolbar"><label>銘柄 <input type="search"></label> <label>市場 <select name="market"><option value="">すべて</option><option value="prime">プライム</option><option value="standard">スタンダード</option><option value="growth">グロース</option></select></label> <label>比較 <select name="period"><option value="anchor">抽出時</option><option>5</option><option>10</option><option>20</option></select>営業日</label> <label>状態 <select name="status"><option value="">すべて</option><option>順位のみ</option><option>未評価</option></select></label></form><div style="overflow-x:auto"><table><thead><tr><th>銘柄</th><th>市場</th><th>順位の変化</th><th>株価・相対出来高</th><th>状態</th></tr></thead><tbody></tbody></table></div>';
-  section.querySelector('#diagnosis-search-panel')?.before(panel);
+  const workspace = section.querySelector('.diagnosis-workspace');
+  if (workspace) workspace.before(panel);
+  else section.querySelector('#diagnosis-search-panel')?.before(panel);
   panel.querySelector('form').insertAdjacentHTML('beforeend', '<label>比較順位下限 <input name="fromMin" type="number" min="1" placeholder="指定なし"></label><label>比較順位上限 <input name="fromMax" type="number" min="1" placeholder="指定なし"></label><label>現在順位下限 <input name="toMin" type="number" min="1" placeholder="指定なし"></label><label>現在順位上限 <input name="toMax" type="number" min="1" placeholder="指定なし"></label><button type="button" name="preset">50位付近 → 30位付近</button>');
+  panel.className = 'volume-rank-panel';
+  panel.insertAdjacentHTML('afterbegin', '<style>.volume-rank-panel{box-sizing:border-box;min-width:0;max-width:100%;margin:1rem 0;padding:1rem;border:1px solid #c7d3e2;border-radius:14px;background:#f8fbff;color:#17283e}.volume-rank-panel>summary{cursor:pointer;font-weight:700;font-size:1.12rem}.volume-rank-panel [role=status]{margin:.75rem 0;color:#344963}.volume-rank-panel form.diagnosis-toolbar{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,10rem),1fr));gap:.75rem;padding:.75rem;border-radius:10px}.volume-rank-panel form label{display:grid;gap:.3rem;min-width:0;font-weight:600}.volume-rank-panel input,.volume-rank-panel select,.volume-rank-panel button{box-sizing:border-box;width:100%;min-width:0;min-height:2.5rem;padding:.4rem .55rem}.volume-rank-panel table{width:100%;min-width:42rem;border-collapse:collapse;background:#fff}.volume-rank-panel th,.volume-rank-panel td{text-align:left;vertical-align:top;padding:.6rem;border-bottom:1px solid #dce5ef}.volume-rank-panel th{background:#ebf2fa}.volume-rank-panel td details{margin-top:.3rem;font-size:.88rem}.volume-rank-panel td details p{max-width:28rem;line-height:1.6}</style>');
   panel.addEventListener('toggle', async () => {
     if (!panel.open) return;
     const status = panel.querySelector('[role=status]');
     status.textContent = '保存済みデータを読み込み中…';
     try {
       const data = publicData;
+      if (data.unavailable) {
+        status.textContent = `基準日 ${data.date || '未確認'}${data.lastVerifiedDate ? '（前回確認：' + data.lastVerifiedDate + '）' : ''}｜未評価：${data.reason}`;
+        panel.querySelector('form').hidden = true;
+        panel.querySelector('form').style.display = 'none';
+        panel.querySelector('table').hidden = true;
+        return;
+      }
       const form = panel.querySelector('form');
       const marketNames = { prime: 'プライム', standard: 'スタンダード', growth: 'グロース' };
       const render = () => {
