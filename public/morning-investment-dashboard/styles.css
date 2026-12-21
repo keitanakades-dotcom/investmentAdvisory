@@ -1433,7 +1433,13 @@ h1 {
   .diagnosis-workspace > .diagnosis-results { grid-column: 2; grid-row: 1; }
   .diagnosis-search-panel > summary { display: none; }
 }
-.dashboard-ui .inpage-nav { flex-wrap: nowrap; overflow-x: auto; overflow-y: hidden; scrollbar-width: thin; border-radius: 18px; }
+.dashboard-ui .inpage-nav {
+  flex-wrap: nowrap;
+  overflow-x: auto;
+  overflow-y: hidden;
+  scrollbar-width: thin;
+  border-radius: 18px;
+}
 .dashboard-ui .inpage-nav a { flex: 0 0 auto; white-space: nowrap; }
 .diagnosis-applied-meta .filter-chip { overflow-wrap: anywhere; max-width: 100%; }
 .diagnosis-applied-meta span.filter-chip { cursor: default; }
