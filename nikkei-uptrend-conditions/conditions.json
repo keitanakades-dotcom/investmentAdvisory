@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T02:33:58.215Z",
-  "asOf": "2026-12-23",
-  "updatedAt": "2026/12/23 11:30:10",
+  "generatedAt": "2026-12-23T21:08:25.761Z",
+  "asOf": "2026-12-24",
+  "updatedAt": "2026/12/24 6:03:07",
   "matched": 0,
   "total": 6,
   "summary": "自動取得できた範囲では、上昇条件の積み上がりはまだ限定的。",
@@ -19,7 +19,7 @@
     {
       "label": "日経レバ信用倍率",
       "status": "未達",
-      "value": "7.87倍"
+      "value": "7.90倍"
     },
     {
       "label": "日本株の相対優位",
@@ -29,7 +29,7 @@
     {
       "label": "日経平均理論値（EPS）",
       "status": "未達",
-      "value": "約3,936円"
+      "value": "約3,909円"
     },
     {
       "label": "海外投資家フロー",
@@ -45,17 +45,18 @@
   "trend": {
     "state": "レンジ",
     "phase": "方向感の再確認",
-    "shortTerm": "5日線上で短期は強め",
+    "shortTerm": "5日線下で短期は一服",
     "mediumTerm": "25日線上で中期は上向き維持",
     "longTerm": "75日線下で長期は弱含み",
     "action": "見送り"
   },
   "strategy": {
     "policy": "守り・現金厚め",
-    "target": "中立・現金優先",
+    "target": "TOPIX主力・バリュー",
     "eventRisk": "高",
-    "overheating": "中",
+    "overheating": "低",
     "prefer": [
+      "輸出大型・自動車・電機",
       "銀行・保険",
       "現金厚め",
       "高流動性",
@@ -64,25 +65,23 @@
       "イベント通過待ち"
     ],
     "avoid": [
-      "グロース・高PER",
       "半導体・電子部品",
-      "輸出大型・自動車・電機",
       "新規大玉",
       "信用でのイベント跨ぎ",
       "薄商い銘柄",
       "買い理由が曖昧な銘柄"
     ],
     "watch": [
-      "日経平均先物(CME円建て): 60,555.00 / -0.17% / 下落",
-      "NASDAQ: 24,745.98 / -1.08% / 下落",
-      "SOX指数: 9,662.63 / -4.57% / 下落",
+      "日経平均先物(CME円建て): 60,960.00 / +0.49% / 上昇",
+      "NASDAQ: 25,028.96 / +0.05% / 上昇",
+      "SOX指数: 9,831.26 / -2.91% / 下落",
       "イベント通過後に、主役が続くのか対角へ資金が移るのかを確認。",
       "グロースへ寄せる場合は、出来高増と決算通過を必須条件にする。"
     ]
   },
   "bondYieldEquityContext": {
-    "asOfDate": "2026-12-23",
-    "updatedAt": "2026/12/23 11:30:10",
+    "asOfDate": "2026-12-24",
+    "updatedAt": "2026/12/24 6:03:07",
     "status": "ready",
     "mode": "shadow",
     "scoreApplied": false,
@@ -95,32 +94,32 @@
     "rates": {
       "us": {
         "2y": {
-          "value": 4.85,
-          "observationDate": "2026-12-22",
+          "value": 4.86,
+          "observationDate": "2026-12-23",
           "direction": "上昇",
           "changeBp": {
-            "oneDay": -1,
-            "fiveDay": 18,
-            "twentyDay": 22
+            "oneDay": 1,
+            "fiveDay": 15,
+            "twentyDay": 23
           }
         },
         "10y": {
-          "value": 5.02,
-          "observationDate": "2026-12-22",
+          "value": 5.03,
+          "observationDate": "2026-12-23",
           "direction": "上昇",
           "changeBp": {
-            "oneDay": 0,
-            "fiveDay": 18,
-            "twentyDay": 10
+            "oneDay": 1,
+            "fiveDay": 13,
+            "twentyDay": 12
           }
         },
         "30y": {
-          "value": 5.41,
-          "observationDate": "2026-12-22",
+          "value": 5.42,
+          "observationDate": "2026-12-23",
           "direction": "上昇",
           "changeBp": {
-            "oneDay": 0,
-            "fiveDay": 17,
+            "oneDay": 1,
+            "fiveDay": 12,
             "twentyDay": 12
           }
         }
@@ -184,9 +183,9 @@
         "spreadBp": 17,
         "direction": "横ばい",
         "changeBp": {
-          "oneDay": 1,
-          "fiveDay": 0,
-          "twentyDay": -12
+          "oneDay": 0,
+          "fiveDay": -2,
+          "twentyDay": -11
         }
       },
       "us10y30y": {
@@ -196,7 +195,7 @@
         "changeBp": {
           "oneDay": 0,
           "fiveDay": -1,
-          "twentyDay": 2
+          "twentyDay": 0
         }
       },
       "japan2y10y": {
@@ -231,16 +230,16 @@
       }
     },
     "currency": {
-      "usdJpy": 161.63,
-      "changePct": -0.04,
-      "direction": "円高"
+      "usdJpy": 161.81,
+      "changePct": 0.07,
+      "direction": "円安"
     },
     "marketImpact": {
       "tailwind": [
         "銀行",
         "保険",
         "銀行・保険の利ざや改善期待",
-        "内需・小売・電力ガス"
+        "自動車・電機など輸出大型株"
       ],
       "headwind": [
         "REIT",
@@ -248,7 +247,6 @@
         "半導体高PER銘柄",
         "赤字グロース",
         "長期デュレーション株",
-        "自動車・電機など輸出大型株",
         "半導体・AI"
       ],
       "watch": [
@@ -258,7 +256,7 @@
       "scoringPolicy": "試験運用中のため点数へ反映しません。"
     },
     "shadowValidation": {
-      "observations": 149,
+      "observations": 150,
       "minimumObservations": 10
     },
     "sources": [
@@ -1108,8 +1106,8 @@
           }
         }
       ],
-      "advanceDecline": "25日 103.22 (中立) / 15日 122.28 (過熱) / 10日 127.07 (過熱) / 6日 125.79 (過熱)。15日・10日・6日が120超で過熱。",
-      "vixSqRisk": "VIX 17.35、MACDはデッドクロス継続。メジャーSQ（2026-12-11）通過後。 SQ荒れ警戒は低い。"
+      "advanceDecline": "25日 108.67 (中立) / 15日 117.51 (中立) / 10日 124.63 (過熱) / 6日 124.37 (過熱)。10日・6日が120超で過熱。",
+      "vixSqRisk": "VIX 15.85、MACDはデッドクロス継続。メジャーSQ（2026-12-11）通過後。 SQ荒れ警戒は低い。"
     },
     "technical": {
       "action": "見送り",
@@ -1117,24 +1115,25 @@
       "wallDon": "要確認",
       "crashRisk": "中",
       "confirmations": [
-        "5日線上で短期は強め",
+        "5日線下で短期は一服",
         "25日線上で中期は上向き維持",
         "NT倍率の優位性は要継続確認。",
-        "6条件は 0 / 6 で追い風は限定的。"
+        "6条件は 0 / 6 で追い風は限定的。",
+        "USD/JPYは円安方向で輸出大型の追い風を確認。"
       ],
       "cautions": [
         "25日線乖離は極端ではないが継続確認。",
         "行動方針は 見送り。追い買いより押し目や支持確認を優先。",
-        "当落レシオは過熱。25日 103.22、短期レシオも確認。",
+        "当落レシオは過熱。25日 108.67、短期レシオも確認。",
         "投資主体別では海外投資家が売り越し（-5,313.1億円）で上値の重さを確認。",
-        "USD/JPYは円高方向。輸出大型の戻りの弱さを確認。",
         "バンドウォーク判定: 通常",
         "大暴落リスク: 中。現時点の自動取得範囲では大暴落条件の重なりは限定的。",
-        "VIX/SQリスク: VIX 17.35、MACDはデッドクロス継続。メジャーSQ（2026-12-11）通過後。 SQ荒れ警戒は低い。"
+        "VIX/SQリスク: VIX 15.85、MACDはデッドクロス継続。メジャーSQ（2026-12-11）通過後。 SQ荒れ警戒は低い。",
+        "ダイバージェンス: 明確な逆行なし（弱気2点 / 強気2点）。"
       ]
     },
     "ratio": {
-      "ntTrend": "要確認",
+      "ntTrend": "TOPIX優位",
       "bias": "弱気寄り"
     },
     "diagnosis": []
