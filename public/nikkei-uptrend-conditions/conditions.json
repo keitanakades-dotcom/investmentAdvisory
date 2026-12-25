@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T21:07:35.966Z",
+  "generatedAt": "2026-12-25T02:34:04.735Z",
   "asOf": "2026-12-25",
-  "updatedAt": "2026/12/25 6:02:25",
+  "updatedAt": "2026/12/25 11:30:14",
   "matched": 1,
   "total": 6,
   "summary": "自動取得できた範囲では、上昇条件の積み上がりはまだ限定的。",
@@ -52,7 +52,7 @@
   },
   "strategy": {
     "policy": "守り・現金厚め",
-    "target": "TOPIX主力・バリュー",
+    "target": "中立・現金優先",
     "eventRisk": "高",
     "overheating": "低",
     "prefer": [
@@ -81,7 +81,7 @@
   },
   "bondYieldEquityContext": {
     "asOfDate": "2026-12-25",
-    "updatedAt": "2026/12/25 6:02:25",
+    "updatedAt": "2026/12/25 11:30:14",
     "status": "ready",
     "mode": "shadow",
     "scoreApplied": false,
@@ -126,53 +126,53 @@
       },
       "japan": {
         "2y": {
-          "value": 1.883,
-          "observationDate": "2026-12-23",
-          "direction": "上昇",
+          "value": 1.892,
+          "observationDate": "2026-12-24",
+          "direction": "横ばい",
           "changeBp": {
-            "oneDay": 1.1,
-            "fiveDay": 6.1,
-            "twentyDay": 15.2
+            "oneDay": 0.9,
+            "fiveDay": 2.7,
+            "twentyDay": 14.5
           }
         },
         "5y": {
-          "value": 2.164,
-          "observationDate": "2026-12-23",
-          "direction": "上昇",
+          "value": 2.169,
+          "observationDate": "2026-12-24",
+          "direction": "横ばい",
           "changeBp": {
-            "oneDay": 2,
-            "fiveDay": 10.8,
-            "twentyDay": 9.4
+            "oneDay": 0.5,
+            "fiveDay": 2.8,
+            "twentyDay": 9.6
           }
         },
         "10y": {
           "value": 2.774,
-          "observationDate": "2026-12-23",
+          "observationDate": "2026-12-24",
           "direction": "上昇",
           "changeBp": {
-            "oneDay": 2,
-            "fiveDay": 16,
-            "twentyDay": 6.1
+            "oneDay": 0,
+            "fiveDay": 7.3,
+            "twentyDay": 7
           }
         },
         "20y": {
-          "value": 3.686,
-          "observationDate": "2026-12-23",
+          "value": 3.69,
+          "observationDate": "2026-12-24",
           "direction": "上昇",
           "changeBp": {
-            "oneDay": 1.7,
-            "fiveDay": 17.2,
-            "twentyDay": 5.1
+            "oneDay": 0.4,
+            "fiveDay": 9.7,
+            "twentyDay": 7.5
           }
         },
         "30y": {
-          "value": 4.014,
-          "observationDate": "2026-12-23",
+          "value": 4.023,
+          "observationDate": "2026-12-24",
           "direction": "上昇",
           "changeBp": {
-            "oneDay": 1.6,
-            "fiveDay": 14.7,
-            "twentyDay": 1.6
+            "oneDay": 0.9,
+            "fiveDay": 8.4,
+            "twentyDay": 6.7
           }
         }
       }
@@ -200,54 +200,49 @@
       },
       "japan2y10y": {
         "label": "日本2年-10年",
-        "spreadBp": 89.1,
-        "direction": "スティープ化",
+        "spreadBp": 88.2,
+        "direction": "横ばい",
         "changeBp": {
-          "oneDay": 0.9,
-          "fiveDay": 9.9,
-          "twentyDay": -9.1
+          "oneDay": -0.9,
+          "fiveDay": 4.6,
+          "twentyDay": -7.5
         }
       },
       "japan10y20y": {
         "label": "日本10年-20年",
-        "spreadBp": 91.2,
+        "spreadBp": 91.6,
         "direction": "横ばい",
         "changeBp": {
-          "oneDay": -0.3,
-          "fiveDay": 1.2,
-          "twentyDay": -1
+          "oneDay": 0.4,
+          "fiveDay": 2.4,
+          "twentyDay": 0.5
         }
       },
       "japan10y30y": {
         "label": "日本10年-30年",
-        "spreadBp": 124,
+        "spreadBp": 124.9,
         "direction": "横ばい",
         "changeBp": {
-          "oneDay": -0.4,
-          "fiveDay": -1.3,
-          "twentyDay": -4.5
+          "oneDay": 0.9,
+          "fiveDay": 1.1,
+          "twentyDay": -0.3
         }
       }
     },
     "currency": {
-      "usdJpy": 161.91,
-      "changePct": 0.19,
+      "usdJpy": 161.89,
+      "changePct": 0.05,
       "direction": "円安"
     },
     "marketImpact": {
       "tailwind": [
-        "銀行",
-        "保険",
-        "銀行・保険の利ざや改善期待",
         "自動車・電機など輸出大型株"
       ],
       "headwind": [
-        "REIT",
-        "高PERグロース",
         "半導体・AI"
       ],
       "watch": [
-        "日本金利上昇を銀行株の追い風とみる前に、長短金利差と株価反応を確認"
+        "金利変化が小さいため、指数・業種別の実際の資金移動を優先"
       ],
       "scoringPolicy": "試験運用中のため点数へ反映しません。"
     },
@@ -1129,7 +1124,7 @@
       ]
     },
     "ratio": {
-      "ntTrend": "TOPIX優位",
+      "ntTrend": "要確認",
       "bias": "弱気寄り"
     },
     "diagnosis": []
