@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T21:06:34.294Z",
+  "generatedAt": "2026-12-28T02:34:58.146Z",
   "asOf": "2026-12-28",
-  "updatedAt": "2026/12/28 6:02:14",
+  "updatedAt": "2026/12/28 11:30:12",
   "matched": 0,
   "total": 6,
   "summary": "自動取得できた範囲では、上昇条件の積み上がりはまだ限定的。",
@@ -52,7 +52,7 @@
   },
   "strategy": {
     "policy": "守り・現金厚め",
-    "target": "TOPIX主力・バリュー",
+    "target": "中立・現金優先",
     "eventRisk": "高",
     "overheating": "低",
     "prefer": [
@@ -72,7 +72,7 @@
       "買い理由が曖昧な銘柄"
     ],
     "watch": [
-      "日経平均先物(CME円建て): 60,835.00 / -0.18% / 下落",
+      "日経平均先物(CME円建て): 60,115.00 / -1.02% / 下落",
       "NASDAQ: 25,187.15 / +0.63% / 上昇",
       "SOX指数: 9,743.25 / -0.90% / 下落",
       "イベント通過後に、主役が続くのか対角へ資金が移るのかを確認。",
@@ -81,7 +81,7 @@
   },
   "bondYieldEquityContext": {
     "asOfDate": "2026-12-28",
-    "updatedAt": "2026/12/28 6:02:14",
+    "updatedAt": "2026/12/28 11:30:12",
     "status": "ready",
     "mode": "shadow",
     "scoreApplied": false,
@@ -127,52 +127,52 @@
       "japan": {
         "2y": {
           "value": 1.892,
-          "observationDate": "2026-12-24",
+          "observationDate": "2026-12-25",
           "direction": "横ばい",
           "changeBp": {
-            "oneDay": 0.9,
-            "fiveDay": 2.7,
-            "twentyDay": 14.5
+            "oneDay": 0,
+            "fiveDay": 2.2,
+            "twentyDay": 13.1
           }
         },
         "5y": {
-          "value": 2.169,
-          "observationDate": "2026-12-24",
+          "value": 2.164,
+          "observationDate": "2026-12-25",
           "direction": "横ばい",
           "changeBp": {
-            "oneDay": 0.5,
-            "fiveDay": 2.8,
-            "twentyDay": 9.6
+            "oneDay": -0.5,
+            "fiveDay": 0.6,
+            "twentyDay": 7.8
           }
         },
         "10y": {
-          "value": 2.774,
-          "observationDate": "2026-12-24",
-          "direction": "上昇",
+          "value": 2.765,
+          "observationDate": "2026-12-25",
+          "direction": "横ばい",
           "changeBp": {
-            "oneDay": 0,
-            "fiveDay": 7.3,
-            "twentyDay": 7
+            "oneDay": -0.9,
+            "fiveDay": 3.2,
+            "twentyDay": 5.6
           }
         },
         "20y": {
-          "value": 3.69,
-          "observationDate": "2026-12-24",
+          "value": 3.695,
+          "observationDate": "2026-12-25",
           "direction": "上昇",
           "changeBp": {
-            "oneDay": 0.4,
-            "fiveDay": 9.7,
-            "twentyDay": 7.5
+            "oneDay": 0.5,
+            "fiveDay": 6.7,
+            "twentyDay": 8
           }
         },
         "30y": {
-          "value": 4.023,
-          "observationDate": "2026-12-24",
+          "value": 4.032,
+          "observationDate": "2026-12-25",
           "direction": "上昇",
           "changeBp": {
             "oneDay": 0.9,
-            "fiveDay": 8.4,
-            "twentyDay": 6.7
+            "fiveDay": 7.9,
+            "twentyDay": 10.1
           }
         }
       }
@@ -200,38 +200,38 @@
       },
       "japan2y10y": {
         "label": "日本2年-10年",
-        "spreadBp": 88.2,
+        "spreadBp": 87.3,
         "direction": "横ばい",
         "changeBp": {
           "oneDay": -0.9,
-          "fiveDay": 4.6,
+          "fiveDay": 1,
           "twentyDay": -7.5
         }
       },
       "japan10y20y": {
         "label": "日本10年-20年",
-        "spreadBp": 91.6,
+        "spreadBp": 93,
         "direction": "横ばい",
         "changeBp": {
-          "oneDay": 0.4,
-          "fiveDay": 2.4,
-          "twentyDay": 0.5
+          "oneDay": 1.4,
+          "fiveDay": 3.5,
+          "twentyDay": 2.4
         }
       },
       "japan10y30y": {
         "label": "日本10年-30年",
-        "spreadBp": 124.9,
+        "spreadBp": 126.7,
         "direction": "横ばい",
         "changeBp": {
-          "oneDay": 0.9,
-          "fiveDay": 1.1,
-          "twentyDay": -0.3
+          "oneDay": 1.8,
+          "fiveDay": 4.7,
+          "twentyDay": 4.5
         }
       }
     },
     "currency": {
-      "usdJpy": 161.81,
-      "changePct": 0.12,
+      "usdJpy": 162.06,
+      "changePct": 0.15,
       "direction": "円安"
     },
     "marketImpact": {
@@ -1166,7 +1166,7 @@
       ]
     },
     "ratio": {
-      "ntTrend": "TOPIX優位",
+      "ntTrend": "要確認",
       "bias": "弱気寄り"
     },
     "diagnosis": []
