@@ -1762,10 +1762,10 @@
 
         <div class="diagnosis-detail wide">
           <span class="detail-label">時間軸別評価</span>
-          <div class="horizon-assessment">
+          <div class="horizon-assessment" data-horizon-tabs-root="">
     <p class="horizon-summary"><strong>利確・縮小検討</strong> / 時間軸の大きな矛盾なし<br>時間軸の評価を分けて確認し、実際の購入は超短期・短期・スイングの条件がそろった場合だけ検討する。<br><span>次回確認: 保有開始から2か月前後と6か月前後で仮説を再点検。開始日未登録なら保有期間は要確認。</span></p>
-    <div class="horizon-tabs" role="tablist" aria-label="時間軸別評価"><button type="button" class="horizon-tab" role="tab" id="horizon-7416-base-tab-ultraShort" aria-controls="horizon-7416-base-panel-ultraShort" aria-selected="false" tabindex="-1">超短期 0〜5営業日</button><button type="button" class="horizon-tab" role="tab" id="horizon-7416-base-tab-shortTerm" aria-controls="horizon-7416-base-panel-shortTerm" aria-selected="false" tabindex="-1">短期 1〜4週間</button><button type="button" class="horizon-tab" role="tab" id="horizon-7416-base-tab-swing" aria-controls="horizon-7416-base-panel-swing" aria-selected="false" tabindex="-1">スイング 1〜2か月</button><button type="button" class="horizon-tab active" role="tab" id="horizon-7416-base-tab-mediumTerm" aria-controls="horizon-7416-base-panel-mediumTerm" aria-selected="true" tabindex="0">中期 2〜6か月</button><button type="button" class="horizon-tab" role="tab" id="horizon-7416-base-tab-longTerm" aria-controls="horizon-7416-base-panel-longTerm" aria-selected="false" tabindex="-1">長期 6か月〜3年</button><button type="button" class="horizon-tab" role="tab" id="horizon-7416-base-tab-ultraLong" aria-controls="horizon-7416-base-panel-ultraLong" aria-selected="false" tabindex="-1">超長期 3年超</button></div>
-    <div class="horizon-tab-panel" id="horizon-7416-base-panel-ultraShort" role="tabpanel" aria-labelledby="horizon-7416-base-tab-ultraShort">
+    <div class="horizon-tabs" role="tablist" aria-label="時間軸別評価"><button type="button" class="horizon-tab" role="tab" id="horizon-7416-base-tab-ultraShort" aria-controls="horizon-7416-base-panel-ultraShort" aria-selected="false" tabindex="-1" data-horizon-tab="ultraShort">超短期 0〜5営業日</button><button type="button" class="horizon-tab" role="tab" id="horizon-7416-base-tab-shortTerm" aria-controls="horizon-7416-base-panel-shortTerm" aria-selected="false" tabindex="-1" data-horizon-tab="shortTerm">短期 1〜4週間</button><button type="button" class="horizon-tab" role="tab" id="horizon-7416-base-tab-swing" aria-controls="horizon-7416-base-panel-swing" aria-selected="false" tabindex="-1" data-horizon-tab="swing">スイング 1〜2か月</button><button type="button" class="horizon-tab active" role="tab" id="horizon-7416-base-tab-mediumTerm" aria-controls="horizon-7416-base-panel-mediumTerm" aria-selected="true" tabindex="0" data-horizon-tab="mediumTerm">中期 2〜6か月</button><button type="button" class="horizon-tab" role="tab" id="horizon-7416-base-tab-longTerm" aria-controls="horizon-7416-base-panel-longTerm" aria-selected="false" tabindex="-1" data-horizon-tab="longTerm">長期 6か月〜3年</button><button type="button" class="horizon-tab" role="tab" id="horizon-7416-base-tab-ultraLong" aria-controls="horizon-7416-base-panel-ultraLong" aria-selected="false" tabindex="-1" data-horizon-tab="ultraLong">超長期 3年超</button></div>
+    <div class="horizon-tab-panel" id="horizon-7416-base-panel-ultraShort" role="tabpanel" aria-labelledby="horizon-7416-base-tab-ultraShort" data-horizon-panel="ultraShort">
     <div class="table-wrap compact-table-wrap">
       <table class="diagnosis-table compact-diagnosis-table">
         <tbody>
@@ -1784,7 +1784,7 @@
             </tr>
         </tbody>
       </table>
-    </div></div><div class="horizon-tab-panel" id="horizon-7416-base-panel-shortTerm" role="tabpanel" aria-labelledby="horizon-7416-base-tab-shortTerm">
+    </div></div><div class="horizon-tab-panel" id="horizon-7416-base-panel-shortTerm" role="tabpanel" aria-labelledby="horizon-7416-base-tab-shortTerm" data-horizon-panel="shortTerm">
     <div class="table-wrap compact-table-wrap">
       <table class="diagnosis-table compact-diagnosis-table">
         <tbody>
@@ -1803,7 +1803,7 @@
             </tr>
         </tbody>
       </table>
-    </div></div><div class="horizon-tab-panel" id="horizon-7416-base-panel-swing" role="tabpanel" aria-labelledby="horizon-7416-base-tab-swing">
+    </div></div><div class="horizon-tab-panel" id="horizon-7416-base-panel-swing" role="tabpanel" aria-labelledby="horizon-7416-base-tab-swing" data-horizon-panel="swing">
     <div class="table-wrap compact-table-wrap">
       <table class="diagnosis-table compact-diagnosis-table">
         <tbody>
@@ -1822,7 +1822,7 @@
             </tr>
         </tbody>
       </table>
-    </div></div><div class="horizon-tab-panel" id="horizon-7416-base-panel-mediumTerm" role="tabpanel" aria-labelledby="horizon-7416-base-tab-mediumTerm">
+    </div></div><div class="horizon-tab-panel" id="horizon-7416-base-panel-mediumTerm" role="tabpanel" aria-labelledby="horizon-7416-base-tab-mediumTerm" data-horizon-panel="mediumTerm">
     <div class="table-wrap compact-table-wrap">
       <table class="diagnosis-table compact-diagnosis-table">
         <tbody>
@@ -1841,7 +1841,7 @@
             </tr>
         </tbody>
       </table>
-    </div></div><div class="horizon-tab-panel" id="horizon-7416-base-panel-longTerm" role="tabpanel" aria-labelledby="horizon-7416-base-tab-longTerm">
+    </div></div><div class="horizon-tab-panel" id="horizon-7416-base-panel-longTerm" role="tabpanel" aria-labelledby="horizon-7416-base-tab-longTerm" data-horizon-panel="longTerm">
     <div class="table-wrap compact-table-wrap">
       <table class="diagnosis-table compact-diagnosis-table">
         <tbody>
@@ -1860,7 +1860,7 @@
             </tr>
         </tbody>
       </table>
-    </div></div><div class="horizon-tab-panel" id="horizon-7416-base-panel-ultraLong" role="tabpanel" aria-labelledby="horizon-7416-base-tab-ultraLong">
+    </div></div><div class="horizon-tab-panel" id="horizon-7416-base-panel-ultraLong" role="tabpanel" aria-labelledby="horizon-7416-base-tab-ultraLong" data-horizon-panel="ultraLong">
     <div class="table-wrap compact-table-wrap">
       <table class="diagnosis-table compact-diagnosis-table">
         <tbody>
@@ -2885,10 +2885,10 @@
 
         <div class="diagnosis-detail wide">
           <span class="detail-label">時間軸別評価</span>
-          <div class="horizon-assessment">
+          <div class="horizon-assessment" data-horizon-tabs-root="">
     <p class="horizon-summary"><strong>利確・縮小検討</strong> / 時間軸の大きな矛盾なし<br>時間軸の評価を分けて確認し、実際の購入は超短期・短期・スイングの条件がそろった場合だけ検討する。<br><span>次回確認: 保有開始から2か月前後と6か月前後で仮説を再点検。開始日未登録なら保有期間は要確認。</span></p>
-    <div class="horizon-tabs" role="tablist" aria-label="時間軸別評価"><button type="button" class="horizon-tab" role="tab" id="horizon-6501-base-tab-ultraShort" aria-controls="horizon-6501-base-panel-ultraShort" aria-selected="false" tabindex="-1">超短期 0〜5営業日</button><button type="button" class="horizon-tab" role="tab" id="horizon-6501-base-tab-shortTerm" aria-controls="horizon-6501-base-panel-shortTerm" aria-selected="false" tabindex="-1">短期 1〜4週間</button><button type="button" class="horizon-tab" role="tab" id="horizon-6501-base-tab-swing" aria-controls="horizon-6501-base-panel-swing" aria-selected="false" tabindex="-1">スイング 1〜2か月</button><button type="button" class="horizon-tab active" role="tab" id="horizon-6501-base-tab-mediumTerm" aria-controls="horizon-6501-base-panel-mediumTerm" aria-selected="true" tabindex="0">中期 2〜6か月</button><button type="button" class="horizon-tab" role="tab" id="horizon-6501-base-tab-longTerm" aria-controls="horizon-6501-base-panel-longTerm" aria-selected="false" tabindex="-1">長期 6か月〜3年</button><button type="button" class="horizon-tab" role="tab" id="horizon-6501-base-tab-ultraLong" aria-controls="horizon-6501-base-panel-ultraLong" aria-selected="false" tabindex="-1">超長期 3年超</button></div>
-    <div class="horizon-tab-panel" id="horizon-6501-base-panel-ultraShort" role="tabpanel" aria-labelledby="horizon-6501-base-tab-ultraShort">
+    <div class="horizon-tabs" role="tablist" aria-label="時間軸別評価"><button type="button" class="horizon-tab" role="tab" id="horizon-6501-base-tab-ultraShort" aria-controls="horizon-6501-base-panel-ultraShort" aria-selected="false" tabindex="-1" data-horizon-tab="ultraShort">超短期 0〜5営業日</button><button type="button" class="horizon-tab" role="tab" id="horizon-6501-base-tab-shortTerm" aria-controls="horizon-6501-base-panel-shortTerm" aria-selected="false" tabindex="-1" data-horizon-tab="shortTerm">短期 1〜4週間</button><button type="button" class="horizon-tab" role="tab" id="horizon-6501-base-tab-swing" aria-controls="horizon-6501-base-panel-swing" aria-selected="false" tabindex="-1" data-horizon-tab="swing">スイング 1〜2か月</button><button type="button" class="horizon-tab active" role="tab" id="horizon-6501-base-tab-mediumTerm" aria-controls="horizon-6501-base-panel-mediumTerm" aria-selected="true" tabindex="0" data-horizon-tab="mediumTerm">中期 2〜6か月</button><button type="button" class="horizon-tab" role="tab" id="horizon-6501-base-tab-longTerm" aria-controls="horizon-6501-base-panel-longTerm" aria-selected="false" tabindex="-1" data-horizon-tab="longTerm">長期 6か月〜3年</button><button type="button" class="horizon-tab" role="tab" id="horizon-6501-base-tab-ultraLong" aria-controls="horizon-6501-base-panel-ultraLong" aria-selected="false" tabindex="-1" data-horizon-tab="ultraLong">超長期 3年超</button></div>
+    <div class="horizon-tab-panel" id="horizon-6501-base-panel-ultraShort" role="tabpanel" aria-labelledby="horizon-6501-base-tab-ultraShort" data-horizon-panel="ultraShort">
     <div class="table-wrap compact-table-wrap">
       <table class="diagnosis-table compact-diagnosis-table">
         <tbody>
@@ -2907,7 +2907,7 @@
             </tr>
         </tbody>
       </table>
-    </div></div><div class="horizon-tab-panel" id="horizon-6501-base-panel-shortTerm" role="tabpanel" aria-labelledby="horizon-6501-base-tab-shortTerm">
+    </div></div><div class="horizon-tab-panel" id="horizon-6501-base-panel-shortTerm" role="tabpanel" aria-labelledby="horizon-6501-base-tab-shortTerm" data-horizon-panel="shortTerm">
     <div class="table-wrap compact-table-wrap">
       <table class="diagnosis-table compact-diagnosis-table">
         <tbody>
@@ -2926,7 +2926,7 @@
             </tr>
         </tbody>
       </table>
-    </div></div><div class="horizon-tab-panel" id="horizon-6501-base-panel-swing" role="tabpanel" aria-labelledby="horizon-6501-base-tab-swing">
+    </div></div><div class="horizon-tab-panel" id="horizon-6501-base-panel-swing" role="tabpanel" aria-labelledby="horizon-6501-base-tab-swing" data-horizon-panel="swing">
     <div class="table-wrap compact-table-wrap">
       <table class="diagnosis-table compact-diagnosis-table">
         <tbody>
@@ -2945,7 +2945,7 @@
             </tr>
         </tbody>
       </table>
-    </div></div><div class="horizon-tab-panel" id="horizon-6501-base-panel-mediumTerm" role="tabpanel" aria-labelledby="horizon-6501-base-tab-mediumTerm">
+    </div></div><div class="horizon-tab-panel" id="horizon-6501-base-panel-mediumTerm" role="tabpanel" aria-labelledby="horizon-6501-base-tab-mediumTerm" data-horizon-panel="mediumTerm">
     <div class="table-wrap compact-table-wrap">
       <table class="diagnosis-table compact-diagnosis-table">
         <tbody>
@@ -2964,7 +2964,7 @@
             </tr>
         </tbody>
       </table>
-    </div></div><div class="horizon-tab-panel" id="horizon-6501-base-panel-longTerm" role="tabpanel" aria-labelledby="horizon-6501-base-tab-longTerm">
+    </div></div><div class="horizon-tab-panel" id="horizon-6501-base-panel-longTerm" role="tabpanel" aria-labelledby="horizon-6501-base-tab-longTerm" data-horizon-panel="longTerm">
     <div class="table-wrap compact-table-wrap">
       <table class="diagnosis-table compact-diagnosis-table">
         <tbody>
@@ -2983,7 +2983,7 @@
             </tr>
         </tbody>
       </table>
-    </div></div><div class="horizon-tab-panel" id="horizon-6501-base-panel-ultraLong" role="tabpanel" aria-labelledby="horizon-6501-base-tab-ultraLong">
+    </div></div><div class="horizon-tab-panel" id="horizon-6501-base-panel-ultraLong" role="tabpanel" aria-labelledby="horizon-6501-base-tab-ultraLong" data-horizon-panel="ultraLong">
     <div class="table-wrap compact-table-wrap">
       <table class="diagnosis-table compact-diagnosis-table">
         <tbody>
@@ -4001,10 +4001,10 @@
 
         <div class="diagnosis-detail wide">
           <span class="detail-label">時間軸別評価</span>
-          <div class="horizon-assessment">
+          <div class="horizon-assessment" data-horizon-tabs-root="">
     <p class="horizon-summary"><strong>利確・縮小検討</strong> / 時間軸の大きな矛盾なし<br>時間軸の評価を分けて確認し、実際の購入は超短期・短期・スイングの条件がそろった場合だけ検討する。<br><span>次回確認: 保有開始から2か月前後と6か月前後で仮説を再点検。開始日未登録なら保有期間は要確認。</span></p>
-    <div class="horizon-tabs" role="tablist" aria-label="時間軸別評価"><button type="button" class="horizon-tab" role="tab" id="horizon-6762-base-tab-ultraShort" aria-controls="horizon-6762-base-panel-ultraShort" aria-selected="false" tabindex="-1">超短期 0〜5営業日</button><button type="button" class="horizon-tab" role="tab" id="horizon-6762-base-tab-shortTerm" aria-controls="horizon-6762-base-panel-shortTerm" aria-selected="false" tabindex="-1">短期 1〜4週間</button><button type="button" class="horizon-tab" role="tab" id="horizon-6762-base-tab-swing" aria-controls="horizon-6762-base-panel-swing" aria-selected="false" tabindex="-1">スイング 1〜2か月</button><button type="button" class="horizon-tab active" role="tab" id="horizon-6762-base-tab-mediumTerm" aria-controls="horizon-6762-base-panel-mediumTerm" aria-selected="true" tabindex="0">中期 2〜6か月</button><button type="button" class="horizon-tab" role="tab" id="horizon-6762-base-tab-longTerm" aria-controls="horizon-6762-base-panel-longTerm" aria-selected="false" tabindex="-1">長期 6か月〜3年</button><button type="button" class="horizon-tab" role="tab" id="horizon-6762-base-tab-ultraLong" aria-controls="horizon-6762-base-panel-ultraLong" aria-selected="false" tabindex="-1">超長期 3年超</button></div>
-    <div class="horizon-tab-panel" id="horizon-6762-base-panel-ultraShort" role="tabpanel" aria-labelledby="horizon-6762-base-tab-ultraShort">
+    <div class="horizon-tabs" role="tablist" aria-label="時間軸別評価"><button type="button" class="horizon-tab" role="tab" id="horizon-6762-base-tab-ultraShort" aria-controls="horizon-6762-base-panel-ultraShort" aria-selected="false" tabindex="-1" data-horizon-tab="ultraShort">超短期 0〜5営業日</button><button type="button" class="horizon-tab" role="tab" id="horizon-6762-base-tab-shortTerm" aria-controls="horizon-6762-base-panel-shortTerm" aria-selected="false" tabindex="-1" data-horizon-tab="shortTerm">短期 1〜4週間</button><button type="button" class="horizon-tab" role="tab" id="horizon-6762-base-tab-swing" aria-controls="horizon-6762-base-panel-swing" aria-selected="false" tabindex="-1" data-horizon-tab="swing">スイング 1〜2か月</button><button type="button" class="horizon-tab active" role="tab" id="horizon-6762-base-tab-mediumTerm" aria-controls="horizon-6762-base-panel-mediumTerm" aria-selected="true" tabindex="0" data-horizon-tab="mediumTerm">中期 2〜6か月</button><button type="button" class="horizon-tab" role="tab" id="horizon-6762-base-tab-longTerm" aria-controls="horizon-6762-base-panel-longTerm" aria-selected="false" tabindex="-1" data-horizon-tab="longTerm">長期 6か月〜3年</button><button type="button" class="horizon-tab" role="tab" id="horizon-6762-base-tab-ultraLong" aria-controls="horizon-6762-base-panel-ultraLong" aria-selected="false" tabindex="-1" data-horizon-tab="ultraLong">超長期 3年超</button></div>
+    <div class="horizon-tab-panel" id="horizon-6762-base-panel-ultraShort" role="tabpanel" aria-labelledby="horizon-6762-base-tab-ultraShort" data-horizon-panel="ultraShort">
     <div class="table-wrap compact-table-wrap">
       <table class="diagnosis-table compact-diagnosis-table">
         <tbody>
@@ -4023,7 +4023,7 @@
             </tr>
         </tbody>
       </table>
-    </div></div><div class="horizon-tab-panel" id="horizon-6762-base-panel-shortTerm" role="tabpanel" aria-labelledby="horizon-6762-base-tab-shortTerm">
+    </div></div><div class="horizon-tab-panel" id="horizon-6762-base-panel-shortTerm" role="tabpanel" aria-labelledby="horizon-6762-base-tab-shortTerm" data-horizon-panel="shortTerm">
     <div class="table-wrap compact-table-wrap">
       <table class="diagnosis-table compact-diagnosis-table">
         <tbody>
@@ -4042,7 +4042,7 @@
             </tr>
         </tbody>
       </table>
-    </div></div><div class="horizon-tab-panel" id="horizon-6762-base-panel-swing" role="tabpanel" aria-labelledby="horizon-6762-base-tab-swing">
+    </div></div><div class="horizon-tab-panel" id="horizon-6762-base-panel-swing" role="tabpanel" aria-labelledby="horizon-6762-base-tab-swing" data-horizon-panel="swing">
     <div class="table-wrap compact-table-wrap">
       <table class="diagnosis-table compact-diagnosis-table">
         <tbody>
@@ -4061,7 +4061,7 @@
             </tr>
         </tbody>
       </table>
-    </div></div><div class="horizon-tab-panel" id="horizon-6762-base-panel-mediumTerm" role="tabpanel" aria-labelledby="horizon-6762-base-tab-mediumTerm">
+    </div></div><div class="horizon-tab-panel" id="horizon-6762-base-panel-mediumTerm" role="tabpanel" aria-labelledby="horizon-6762-base-tab-mediumTerm" data-horizon-panel="mediumTerm">
     <div class="table-wrap compact-table-wrap">
       <table class="diagnosis-table compact-diagnosis-table">
         <tbody>
@@ -4080,7 +4080,7 @@
             </tr>
         </tbody>
       </table>
-    </div></div><div class="horizon-tab-panel" id="horizon-6762-base-panel-longTerm" role="tabpanel" aria-labelledby="horizon-6762-base-tab-longTerm">
+    </div></div><div class="horizon-tab-panel" id="horizon-6762-base-panel-longTerm" role="tabpanel" aria-labelledby="horizon-6762-base-tab-longTerm" data-horizon-panel="longTerm">
     <div class="table-wrap compact-table-wrap">
       <table class="diagnosis-table compact-diagnosis-table">
         <tbody>
@@ -4099,7 +4099,7 @@
             </tr>
         </tbody>
       </table>
-    </div></div><div class="horizon-tab-panel" id="horizon-6762-base-panel-ultraLong" role="tabpanel" aria-labelledby="horizon-6762-base-tab-ultraLong">
+    </div></div><div class="horizon-tab-panel" id="horizon-6762-base-panel-ultraLong" role="tabpanel" aria-labelledby="horizon-6762-base-tab-ultraLong" data-horizon-panel="ultraLong">
     <div class="table-wrap compact-table-wrap">
       <table class="diagnosis-table compact-diagnosis-table">
         <tbody>
@@ -5124,10 +5124,10 @@
 
         <div class="diagnosis-detail wide">
           <span class="detail-label">時間軸別評価</span>
-          <div class="horizon-assessment">
+          <div class="horizon-assessment" data-horizon-tabs-root="">
     <p class="horizon-summary"><strong>保有中</strong> / 時間軸の大きな矛盾なし<br>時間軸の評価を分けて確認し、実際の購入は超短期・短期・スイングの条件がそろった場合だけ検討する。<br><span>次回確認: 保有開始から2か月前後と6か月前後で仮説を再点検。開始日未登録なら保有期間は要確認。</span></p>
-    <div class="horizon-tabs" role="tablist" aria-label="時間軸別評価"><button type="button" class="horizon-tab" role="tab" id="horizon-1802-base-tab-ultraShort" aria-controls="horizon-1802-base-panel-ultraShort" aria-selected="false" tabindex="-1">超短期 0〜5営業日</button><button type="button" class="horizon-tab" role="tab" id="horizon-1802-base-tab-shortTerm" aria-controls="horizon-1802-base-panel-shortTerm" aria-selected="false" tabindex="-1">短期 1〜4週間</button><button type="button" class="horizon-tab" role="tab" id="horizon-1802-base-tab-swing" aria-controls="horizon-1802-base-panel-swing" aria-selected="false" tabindex="-1">スイング 1〜2か月</button><button type="button" class="horizon-tab active" role="tab" id="horizon-1802-base-tab-mediumTerm" aria-controls="horizon-1802-base-panel-mediumTerm" aria-selected="true" tabindex="0">中期 2〜6か月</button><button type="button" class="horizon-tab" role="tab" id="horizon-1802-base-tab-longTerm" aria-controls="horizon-1802-base-panel-longTerm" aria-selected="false" tabindex="-1">長期 6か月〜3年</button><button type="button" class="horizon-tab" role="tab" id="horizon-1802-base-tab-ultraLong" aria-controls="horizon-1802-base-panel-ultraLong" aria-selected="false" tabindex="-1">超長期 3年超</button></div>
-    <div class="horizon-tab-panel" id="horizon-1802-base-panel-ultraShort" role="tabpanel" aria-labelledby="horizon-1802-base-tab-ultraShort">
+    <div class="horizon-tabs" role="tablist" aria-label="時間軸別評価"><button type="button" class="horizon-tab" role="tab" id="horizon-1802-base-tab-ultraShort" aria-controls="horizon-1802-base-panel-ultraShort" aria-selected="false" tabindex="-1" data-horizon-tab="ultraShort">超短期 0〜5営業日</button><button type="button" class="horizon-tab" role="tab" id="horizon-1802-base-tab-shortTerm" aria-controls="horizon-1802-base-panel-shortTerm" aria-selected="false" tabindex="-1" data-horizon-tab="shortTerm">短期 1〜4週間</button><button type="button" class="horizon-tab" role="tab" id="horizon-1802-base-tab-swing" aria-controls="horizon-1802-base-panel-swing" aria-selected="false" tabindex="-1" data-horizon-tab="swing">スイング 1〜2か月</button><button type="button" class="horizon-tab active" role="tab" id="horizon-1802-base-tab-mediumTerm" aria-controls="horizon-1802-base-panel-mediumTerm" aria-selected="true" tabindex="0" data-horizon-tab="mediumTerm">中期 2〜6か月</button><button type="button" class="horizon-tab" role="tab" id="horizon-1802-base-tab-longTerm" aria-controls="horizon-1802-base-panel-longTerm" aria-selected="false" tabindex="-1" data-horizon-tab="longTerm">長期 6か月〜3年</button><button type="button" class="horizon-tab" role="tab" id="horizon-1802-base-tab-ultraLong" aria-controls="horizon-1802-base-panel-ultraLong" aria-selected="false" tabindex="-1" data-horizon-tab="ultraLong">超長期 3年超</button></div>
+    <div class="horizon-tab-panel" id="horizon-1802-base-panel-ultraShort" role="tabpanel" aria-labelledby="horizon-1802-base-tab-ultraShort" data-horizon-panel="ultraShort">
     <div class="table-wrap compact-table-wrap">
       <table class="diagnosis-table compact-diagnosis-table">
         <tbody>
@@ -5146,7 +5146,7 @@
             </tr>
         </tbody>
       </table>
-    </div></div><div class="horizon-tab-panel" id="horizon-1802-base-panel-shortTerm" role="tabpanel" aria-labelledby="horizon-1802-base-tab-shortTerm">
+    </div></div><div class="horizon-tab-panel" id="horizon-1802-base-panel-shortTerm" role="tabpanel" aria-labelledby="horizon-1802-base-tab-shortTerm" data-horizon-panel="shortTerm">
     <div class="table-wrap compact-table-wrap">
       <table class="diagnosis-table compact-diagnosis-table">
         <tbody>
@@ -5165,7 +5165,7 @@
             </tr>
         </tbody>
       </table>
-    </div></div><div class="horizon-tab-panel" id="horizon-1802-base-panel-swing" role="tabpanel" aria-labelledby="horizon-1802-base-tab-swing">
+    </div></div><div class="horizon-tab-panel" id="horizon-1802-base-panel-swing" role="tabpanel" aria-labelledby="horizon-1802-base-tab-swing" data-horizon-panel="swing">
     <div class="table-wrap compact-table-wrap">
       <table class="diagnosis-table compact-diagnosis-table">
         <tbody>
@@ -5184,7 +5184,7 @@
             </tr>
         </tbody>
       </table>
-    </div></div><div class="horizon-tab-panel" id="horizon-1802-base-panel-mediumTerm" role="tabpanel" aria-labelledby="horizon-1802-base-tab-mediumTerm">
+    </div></div><div class="horizon-tab-panel" id="horizon-1802-base-panel-mediumTerm" role="tabpanel" aria-labelledby="horizon-1802-base-tab-mediumTerm" data-horizon-panel="mediumTerm">
     <div class="table-wrap compact-table-wrap">
       <table class="diagnosis-table compact-diagnosis-table">
         <tbody>
@@ -5203,7 +5203,7 @@
             </tr>
         </tbody>
       </table>
-    </div></div><div class="horizon-tab-panel" id="horizon-1802-base-panel-longTerm" role="tabpanel" aria-labelledby="horizon-1802-base-tab-longTerm">
+    </div></div><div class="horizon-tab-panel" id="horizon-1802-base-panel-longTerm" role="tabpanel" aria-labelledby="horizon-1802-base-tab-longTerm" data-horizon-panel="longTerm">
     <div class="table-wrap compact-table-wrap">
       <table class="diagnosis-table compact-diagnosis-table">
         <tbody>
@@ -5222,7 +5222,7 @@
             </tr>
         </tbody>
       </table>
-    </div></div><div class="horizon-tab-panel" id="horizon-1802-base-panel-ultraLong" role="tabpanel" aria-labelledby="horizon-1802-base-tab-ultraLong">
+    </div></div><div class="horizon-tab-panel" id="horizon-1802-base-panel-ultraLong" role="tabpanel" aria-labelledby="horizon-1802-base-tab-ultraLong" data-horizon-panel="ultraLong">
     <div class="table-wrap compact-table-wrap">
       <table class="diagnosis-table compact-diagnosis-table">
         <tbody>
@@ -6247,10 +6247,10 @@
 
         <div class="diagnosis-detail wide">
           <span class="detail-label">時間軸別評価</span>
-          <div class="horizon-assessment">
+          <div class="horizon-assessment" data-horizon-tabs-root="">
     <p class="horizon-summary"><strong>利確・縮小検討</strong> / 短期は待機・中長期監視<br>中期・長期の投資仮説は残る一方、超短期から短期の反転確認が不足。5日線・25日線、出来高、信用需給の改善を待つ。<br><span>次回確認: 保有開始から2か月前後と6か月前後で仮説を再点検。開始日未登録なら保有期間は要確認。</span></p>
-    <div class="horizon-tabs" role="tablist" aria-label="時間軸別評価"><button type="button" class="horizon-tab" role="tab" id="horizon-6326-base-tab-ultraShort" aria-controls="horizon-6326-base-panel-ultraShort" aria-selected="false" tabindex="-1">超短期 0〜5営業日</button><button type="button" class="horizon-tab" role="tab" id="horizon-6326-base-tab-shortTerm" aria-controls="horizon-6326-base-panel-shortTerm" aria-selected="false" tabindex="-1">短期 1〜4週間</button><button type="button" class="horizon-tab" role="tab" id="horizon-6326-base-tab-swing" aria-controls="horizon-6326-base-panel-swing" aria-selected="false" tabindex="-1">スイング 1〜2か月</button><button type="button" class="horizon-tab active" role="tab" id="horizon-6326-base-tab-mediumTerm" aria-controls="horizon-6326-base-panel-mediumTerm" aria-selected="true" tabindex="0">中期 2〜6か月</button><button type="button" class="horizon-tab" role="tab" id="horizon-6326-base-tab-longTerm" aria-controls="horizon-6326-base-panel-longTerm" aria-selected="false" tabindex="-1">長期 6か月〜3年</button><button type="button" class="horizon-tab" role="tab" id="horizon-6326-base-tab-ultraLong" aria-controls="horizon-6326-base-panel-ultraLong" aria-selected="false" tabindex="-1">超長期 3年超</button></div>
-    <div class="horizon-tab-panel" id="horizon-6326-base-panel-ultraShort" role="tabpanel" aria-labelledby="horizon-6326-base-tab-ultraShort">
+    <div class="horizon-tabs" role="tablist" aria-label="時間軸別評価"><button type="button" class="horizon-tab" role="tab" id="horizon-6326-base-tab-ultraShort" aria-controls="horizon-6326-base-panel-ultraShort" aria-selected="false" tabindex="-1" data-horizon-tab="ultraShort">超短期 0〜5営業日</button><button type="button" class="horizon-tab" role="tab" id="horizon-6326-base-tab-shortTerm" aria-controls="horizon-6326-base-panel-shortTerm" aria-selected="false" tabindex="-1" data-horizon-tab="shortTerm">短期 1〜4週間</button><button type="button" class="horizon-tab" role="tab" id="horizon-6326-base-tab-swing" aria-controls="horizon-6326-base-panel-swing" aria-selected="false" tabindex="-1" data-horizon-tab="swing">スイング 1〜2か月</button><button type="button" class="horizon-tab active" role="tab" id="horizon-6326-base-tab-mediumTerm" aria-controls="horizon-6326-base-panel-mediumTerm" aria-selected="true" tabindex="0" data-horizon-tab="mediumTerm">中期 2〜6か月</button><button type="button" class="horizon-tab" role="tab" id="horizon-6326-base-tab-longTerm" aria-controls="horizon-6326-base-panel-longTerm" aria-selected="false" tabindex="-1" data-horizon-tab="longTerm">長期 6か月〜3年</button><button type="button" class="horizon-tab" role="tab" id="horizon-6326-base-tab-ultraLong" aria-controls="horizon-6326-base-panel-ultraLong" aria-selected="false" tabindex="-1" data-horizon-tab="ultraLong">超長期 3年超</button></div>
+    <div class="horizon-tab-panel" id="horizon-6326-base-panel-ultraShort" role="tabpanel" aria-labelledby="horizon-6326-base-tab-ultraShort" data-horizon-panel="ultraShort">
     <div class="table-wrap compact-table-wrap">
       <table class="diagnosis-table compact-diagnosis-table">
         <tbody>
@@ -6269,7 +6269,7 @@
             </tr>
         </tbody>
       </table>
-    </div></div><div class="horizon-tab-panel" id="horizon-6326-base-panel-shortTerm" role="tabpanel" aria-labelledby="horizon-6326-base-tab-shortTerm">
+    </div></div><div class="horizon-tab-panel" id="horizon-6326-base-panel-shortTerm" role="tabpanel" aria-labelledby="horizon-6326-base-tab-shortTerm" data-horizon-panel="shortTerm">
     <div class="table-wrap compact-table-wrap">
       <table class="diagnosis-table compact-diagnosis-table">
         <tbody>
@@ -6288,7 +6288,7 @@
             </tr>
         </tbody>
       </table>
-    </div></div><div class="horizon-tab-panel" id="horizon-6326-base-panel-swing" role="tabpanel" aria-labelledby="horizon-6326-base-tab-swing">
+    </div></div><div class="horizon-tab-panel" id="horizon-6326-base-panel-swing" role="tabpanel" aria-labelledby="horizon-6326-base-tab-swing" data-horizon-panel="swing">
     <div class="table-wrap compact-table-wrap">
       <table class="diagnosis-table compact-diagnosis-table">
         <tbody>
@@ -6307,7 +6307,7 @@
             </tr>
         </tbody>
       </table>
-    </div></div><div class="horizon-tab-panel" id="horizon-6326-base-panel-mediumTerm" role="tabpanel" aria-labelledby="horizon-6326-base-tab-mediumTerm">
+    </div></div><div class="horizon-tab-panel" id="horizon-6326-base-panel-mediumTerm" role="tabpanel" aria-labelledby="horizon-6326-base-tab-mediumTerm" data-horizon-panel="mediumTerm">
     <div class="table-wrap compact-table-wrap">
       <table class="diagnosis-table compact-diagnosis-table">
         <tbody>
@@ -6326,7 +6326,7 @@
             </tr>
         </tbody>
       </table>
-    </div></div><div class="horizon-tab-panel" id="horizon-6326-base-panel-longTerm" role="tabpanel" aria-labelledby="horizon-6326-base-tab-longTerm">
+    </div></div><div class="horizon-tab-panel" id="horizon-6326-base-panel-longTerm" role="tabpanel" aria-labelledby="horizon-6326-base-tab-longTerm" data-horizon-panel="longTerm">
     <div class="table-wrap compact-table-wrap">
       <table class="diagnosis-table compact-diagnosis-table">
         <tbody>
@@ -6345,7 +6345,7 @@
             </tr>
         </tbody>
       </table>
-    </div></div><div class="horizon-tab-panel" id="horizon-6326-base-panel-ultraLong" role="tabpanel" aria-labelledby="horizon-6326-base-tab-ultraLong">
+    </div></div><div class="horizon-tab-panel" id="horizon-6326-base-panel-ultraLong" role="tabpanel" aria-labelledby="horizon-6326-base-tab-ultraLong" data-horizon-panel="ultraLong">
     <div class="table-wrap compact-table-wrap">
       <table class="diagnosis-table compact-diagnosis-table">
         <tbody>
@@ -7370,10 +7370,10 @@
 
         <div class="diagnosis-detail wide">
           <span class="detail-label">時間軸別評価</span>
-          <div class="horizon-assessment">
+          <div class="horizon-assessment" data-horizon-tabs-root="">
     <p class="horizon-summary"><strong>利確・縮小検討</strong> / 時間軸の大きな矛盾なし<br>時間軸の評価を分けて確認し、実際の購入は超短期・短期・スイングの条件がそろった場合だけ検討する。<br><span>次回確認: 保有開始から2か月前後と6か月前後で仮説を再点検。開始日未登録なら保有期間は要確認。</span></p>
-    <div class="horizon-tabs" role="tablist" aria-label="時間軸別評価"><button type="button" class="horizon-tab" role="tab" id="horizon-7011-base-tab-ultraShort" aria-controls="horizon-7011-base-panel-ultraShort" aria-selected="false" tabindex="-1">超短期 0〜5営業日</button><button type="button" class="horizon-tab" role="tab" id="horizon-7011-base-tab-shortTerm" aria-controls="horizon-7011-base-panel-shortTerm" aria-selected="false" tabindex="-1">短期 1〜4週間</button><button type="button" class="horizon-tab" role="tab" id="horizon-7011-base-tab-swing" aria-controls="horizon-7011-base-panel-swing" aria-selected="false" tabindex="-1">スイング 1〜2か月</button><button type="button" class="horizon-tab active" role="tab" id="horizon-7011-base-tab-mediumTerm" aria-controls="horizon-7011-base-panel-mediumTerm" aria-selected="true" tabindex="0">中期 2〜6か月</button><button type="button" class="horizon-tab" role="tab" id="horizon-7011-base-tab-longTerm" aria-controls="horizon-7011-base-panel-longTerm" aria-selected="false" tabindex="-1">長期 6か月〜3年</button><button type="button" class="horizon-tab" role="tab" id="horizon-7011-base-tab-ultraLong" aria-controls="horizon-7011-base-panel-ultraLong" aria-selected="false" tabindex="-1">超長期 3年超</button></div>
-    <div class="horizon-tab-panel" id="horizon-7011-base-panel-ultraShort" role="tabpanel" aria-labelledby="horizon-7011-base-tab-ultraShort">
+    <div class="horizon-tabs" role="tablist" aria-label="時間軸別評価"><button type="button" class="horizon-tab" role="tab" id="horizon-7011-base-tab-ultraShort" aria-controls="horizon-7011-base-panel-ultraShort" aria-selected="false" tabindex="-1" data-horizon-tab="ultraShort">超短期 0〜5営業日</button><button type="button" class="horizon-tab" role="tab" id="horizon-7011-base-tab-shortTerm" aria-controls="horizon-7011-base-panel-shortTerm" aria-selected="false" tabindex="-1" data-horizon-tab="shortTerm">短期 1〜4週間</button><button type="button" class="horizon-tab" role="tab" id="horizon-7011-base-tab-swing" aria-controls="horizon-7011-base-panel-swing" aria-selected="false" tabindex="-1" data-horizon-tab="swing">スイング 1〜2か月</button><button type="button" class="horizon-tab active" role="tab" id="horizon-7011-base-tab-mediumTerm" aria-controls="horizon-7011-base-panel-mediumTerm" aria-selected="true" tabindex="0" data-horizon-tab="mediumTerm">中期 2〜6か月</button><button type="button" class="horizon-tab" role="tab" id="horizon-7011-base-tab-longTerm" aria-controls="horizon-7011-base-panel-longTerm" aria-selected="false" tabindex="-1" data-horizon-tab="longTerm">長期 6か月〜3年</button><button type="button" class="horizon-tab" role="tab" id="horizon-7011-base-tab-ultraLong" aria-controls="horizon-7011-base-panel-ultraLong" aria-selected="false" tabindex="-1" data-horizon-tab="ultraLong">超長期 3年超</button></div>
+    <div class="horizon-tab-panel" id="horizon-7011-base-panel-ultraShort" role="tabpanel" aria-labelledby="horizon-7011-base-tab-ultraShort" data-horizon-panel="ultraShort">
     <div class="table-wrap compact-table-wrap">
       <table class="diagnosis-table compact-diagnosis-table">
         <tbody>
@@ -7392,7 +7392,7 @@
             </tr>
         </tbody>
       </table>
-    </div></div><div class="horizon-tab-panel" id="horizon-7011-base-panel-shortTerm" role="tabpanel" aria-labelledby="horizon-7011-base-tab-shortTerm">
+    </div></div><div class="horizon-tab-panel" id="horizon-7011-base-panel-shortTerm" role="tabpanel" aria-labelledby="horizon-7011-base-tab-shortTerm" data-horizon-panel="shortTerm">
     <div class="table-wrap compact-table-wrap">
       <table class="diagnosis-table compact-diagnosis-table">
         <tbody>
@@ -7411,7 +7411,7 @@
             </tr>
         </tbody>
       </table>
-    </div></div><div class="horizon-tab-panel" id="horizon-7011-base-panel-swing" role="tabpanel" aria-labelledby="horizon-7011-base-tab-swing">
+    </div></div><div class="horizon-tab-panel" id="horizon-7011-base-panel-swing" role="tabpanel" aria-labelledby="horizon-7011-base-tab-swing" data-horizon-panel="swing">
     <div class="table-wrap compact-table-wrap">
       <table class="diagnosis-table compact-diagnosis-table">
         <tbody>
@@ -7430,7 +7430,7 @@
             </tr>
         </tbody>
       </table>
-    </div></div><div class="horizon-tab-panel" id="horizon-7011-base-panel-mediumTerm" role="tabpanel" aria-labelledby="horizon-7011-base-tab-mediumTerm">
+    </div></div><div class="horizon-tab-panel" id="horizon-7011-base-panel-mediumTerm" role="tabpanel" aria-labelledby="horizon-7011-base-tab-mediumTerm" data-horizon-panel="mediumTerm">
     <div class="table-wrap compact-table-wrap">
       <table class="diagnosis-table compact-diagnosis-table">
         <tbody>
@@ -7449,7 +7449,7 @@
             </tr>
         </tbody>
       </table>
-    </div></div><div class="horizon-tab-panel" id="horizon-7011-base-panel-longTerm" role="tabpanel" aria-labelledby="horizon-7011-base-tab-longTerm">
+    </div></div><div class="horizon-tab-panel" id="horizon-7011-base-panel-longTerm" role="tabpanel" aria-labelledby="horizon-7011-base-tab-longTerm" data-horizon-panel="longTerm">
     <div class="table-wrap compact-table-wrap">
       <table class="diagnosis-table compact-diagnosis-table">
         <tbody>
@@ -7468,7 +7468,7 @@
             </tr>
         </tbody>
       </table>
-    </div></div><div class="horizon-tab-panel" id="horizon-7011-base-panel-ultraLong" role="tabpanel" aria-labelledby="horizon-7011-base-tab-ultraLong">
+    </div></div><div class="horizon-tab-panel" id="horizon-7011-base-panel-ultraLong" role="tabpanel" aria-labelledby="horizon-7011-base-tab-ultraLong" data-horizon-panel="ultraLong">
     <div class="table-wrap compact-table-wrap">
       <table class="diagnosis-table compact-diagnosis-table">
         <tbody>
